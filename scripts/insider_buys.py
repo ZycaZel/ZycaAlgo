@@ -47,6 +47,36 @@ MIN_SECONDS_BETWEEN_REQUESTS = 0.15   # ~6.5 requests/second
 MIN_DOLLAR_VALUE = 100_000
 CLUSTER_LOOKBACK_DAYS = 30
 
+# A Form 4 is due within two business days, so a transaction dated long before
+# its filing is either a late amendment or bad data from the filer - and either
+# way it is not a fresh signal. SHMD's 2026-11-25 filing reported a purchase
+# dated 2006-11-25 at $1,731,429 per share, which the scanner published as a
+# $103.9bn insider buy. Generous window: this is a plausibility floor, not a
+# recency rule.
+MAX_FILING_LAG_DAYS = 90
+
+# Filers occasionally put a nonsense price or share count in the XML, and the
+# scanner used to publish the product of it. Three such records got through:
+# SLBT at $2,272,653/share ($10.3tn), SHMD at $1,731,429/share ($103.9bn) and
+# REBN at $180,000/share ($23.6bn). Across 846 published signals the largest
+# real purchase was MGM at $44.7m, so this ceiling sits ~11x above anything
+# genuine and ~47x below the smallest bad record. A ceiling on the total rather
+# than the price catches it whichever field is wrong - and avoids rejecting
+# NVR, which really does trade above $6,000 a share.
+MAX_DOLLAR_VALUE = 500_000_000
+
+
+def _filing_lag_days(txn_date, date_filed):
+    """Days between a transaction and its filing, or None if either date is
+    unparseable. Negative means the transaction is dated after the filing."""
+    try:
+        traded = datetime.strptime(str(txn_date)[:10], "%Y-%m-%d")
+        filed = datetime.strptime(str(date_filed)[:10], "%Y-%m-%d")
+    except (TypeError, ValueError):
+        return None
+    return (filed - traded).days
+
+
 _last_request_time = [0.0]
 
 
@@ -468,6 +498,17 @@ def qualifying_buys_from_filing(filing):
             continue
         total = shares * price
         if total < MIN_DOLLAR_VALUE:
+            continue
+        if total > MAX_DOLLAR_VALUE:
+            print(f"  [skip] {issuer['ticker']}: reported purchase of "
+                  f"${total:,.0f} ({shares:,.0f} sh at ${price:,.2f}) is not "
+                  f"credible - treating as filer error, not a signal")
+            continue
+        lag = _filing_lag_days(txn["txn_date"], filing["date_filed"])
+        if lag is not None and not -2 <= lag <= MAX_FILING_LAG_DAYS:
+            print(f"  [skip] {issuer['ticker']}: transaction dated "
+                  f"{txn['txn_date']} but filed {filing['date_filed']} "
+                  f"({lag}d) - treating as filer error, not a signal")
             continue
         if not is_allowed_ticker(issuer["ticker"]):
             continue

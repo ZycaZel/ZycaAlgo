@@ -40,7 +40,17 @@ API_KEY = os.environ.get("APCA_API_KEY_ID")
 API_SECRET = os.environ.get("APCA_API_SECRET_KEY")
 
 POSITION_PCT_OF_EQUITY = 0.02
-MAX_OPEN_POSITIONS = 15
+# At 15 the book stayed full from mid-August onwards and the scanner became
+# decorative: 390 qualifying signals were logged "at cap" without ever being
+# considered, because exits only happen when a 15% stop fires. 30 slots at 2%
+# each is 60% invested with 40% still in cash. Override with ZYCA_MAX_POSITIONS
+# to re-tune without a code change.
+#
+# This raises capacity; it does not cure the cause. Positions leave this book
+# almost exclusively via the 15% stop (21 of the first 22 exits), so any fixed
+# cap fills eventually. The real fix is a shorter holding period - see
+# data/backtest/exit_rule_report.md.
+MAX_OPEN_POSITIONS = int(os.environ.get("ZYCA_MAX_POSITIONS", "30"))
 MIN_MARKET_CAP = 1_000_000_000
 MIN_AVG_DAILY_VOLUME = 500_000
 STOP_LOSS_PCT = 0.15          # flat stop at entry
@@ -229,6 +239,21 @@ def passes_liquidity_filter(ticker, cik):
 # ENTRIES
 # ---------------------------------------------------------------------------
 
+def _conviction(signal):
+    """The published 1-10 signal grade, used here to rank competing entries.
+
+    Imported lazily and guarded: grading lives with the watchlist code, and a
+    problem over there must never be able to stop the trading run. If it is
+    unavailable the ranking falls back to dollar size, which is the larger of
+    the two effects the ablation study measured anyway.
+    """
+    try:
+        from notion_client import conviction_score
+        return conviction_score(signal)
+    except Exception:  # noqa: BLE001 - ranking must not break entries
+        return 0
+
+
 def get_account():
     return _get(TRADING_BASE, "/v2/account")
 
@@ -251,24 +276,45 @@ def enter_new_signals(signals_path):
     open_count = len(positions)
 
     state = load_state()
+    clusters = payload.get("cluster_tickers") or {}
+
+    # One candidate per ticker. The largest purchase wins rather than whichever
+    # happened to be parsed first - the day's biggest buy is the one the
+    # conviction grade is about, and "first in the file" is meaningless.
     per_ticker = {}
     for b in buys:
-        per_ticker.setdefault(b["ticker"], b)  # first occurrence wins per ticker
+        prior = per_ticker.get(b["ticker"])
+        if prior is None or (b.get("total") or 0) > (prior.get("total") or 0):
+            per_ticker[b["ticker"]] = b
+    for ticker, b in per_ticker.items():
+        insiders = clusters.get(ticker)
+        b["is_cluster"] = bool(insiders)
+        b["insider_count"] = len(insiders) if insiders else 1
+
+    # Slots are scarce, so spend them on the strongest signals instead of
+    # whatever the SEC feed listed first. The grade is the same evidence-based
+    # one the watchlist publishes: cluster buys and larger purchases, the only
+    # two dimensions the ablation study could separate.
+    candidates = sorted(
+        per_ticker.values(),
+        key=lambda b: (_conviction(b), b.get("total") or 0),
+        reverse=True,
+    )
 
     results = []
     order_errors = []
-    for ticker, b in per_ticker.items():
+    deferred = []
+    for b in candidates:
+        ticker = b["ticker"]
         if ticker in held_symbols:
             results.append({"ticker": ticker, "action": "skip", "reason": "already held"})
             continue
-        if open_count >= MAX_OPEN_POSITIONS:
-            results.append({"ticker": ticker, "action": "skip", "reason": "at 15-position cap"})
-            append_trade_log({
-                "date": date, "ticker": ticker, "insider": b["insider"],
-                "event": "SKIPPED - at 15-position cap", "filing_url": b["filing_url"],
-            })
-            continue
 
+        # Liquidity is checked before the cap, not after. The other way round,
+        # a full book logged every signal as "at cap" - including ones that
+        # were never tradeable - which made the cap look like the binding
+        # constraint on days when it was not. It costs a few extra lookups on
+        # a full day and buys an honest log.
         liq = passes_liquidity_filter(ticker, b.get("cik"))
         if not liq["passes"]:
             reason = "; ".join(liq["reasons"])
@@ -276,6 +322,17 @@ def enter_new_signals(signals_path):
             append_trade_log({
                 "date": date, "ticker": ticker, "insider": b["insider"],
                 "event": f"SKIPPED - {reason}", "filing_url": b["filing_url"],
+            })
+            continue
+
+        if open_count >= MAX_OPEN_POSITIONS:
+            reason = f"at {MAX_OPEN_POSITIONS}-position cap"
+            deferred.append(ticker)
+            results.append({"ticker": ticker, "action": "skip", "reason": reason})
+            append_trade_log({
+                "date": date, "ticker": ticker, "insider": b["insider"],
+                "event": f"SKIPPED - {reason} (conviction {_conviction(b)}/10)",
+                "filing_url": b["filing_url"],
             })
             continue
 
@@ -342,6 +399,18 @@ def enter_new_signals(signals_path):
         })
 
     save_state(state)
+
+    # A full book is the quiet failure mode: the scan succeeds, finds real
+    # signals, and discards every one of them. Say so loudly in the log rather
+    # than leaving it to be noticed weeks later.
+    if deferred:
+        print(f"  [warn] book is full at {MAX_OPEN_POSITIONS} positions - "
+              f"{len(deferred)} tradeable signal(s) turned away today: "
+              + ", ".join(deferred[:10])
+              + (f" (+{len(deferred) - 10} more)" if len(deferred) > 10 else ""))
+        print("  [warn] these passed every filter and were rejected only for "
+              "lack of a slot. Positions here leave almost exclusively via the "
+              "15% stop, so this will recur until the holding period changes.")
 
     # Every ticker has now had its turn, and anything that did succeed is
     # saved above - so failing here still lets the good entries stand, while

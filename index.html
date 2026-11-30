@@ -168,7 +168,8 @@
               <th>Insider</th>
               <th class="il-num">Entry</th>
               <th class="il-num">Size</th>
-              <th class="il-num">Stop&nbsp;(&minus;15%)</th>
+              <th class="il-num">Last</th>
+              <th class="il-num">Stop</th>
             </tr>
           </thead>
           <tbody id="signals-tbody" data-live="false">
@@ -178,6 +179,7 @@
               <td>Blaylock, Buckley — directors</td>
               <td class="il-num">$25.79</td>
               <td class="il-num">$1,986</td>
+              <td class="il-num">$25.98</td>
               <td class="il-num">$21.92</td>
             </tr>
             <tr>
@@ -186,6 +188,7 @@
               <td>Mahoney — Chair/CEO</td>
               <td class="il-num">$47.74</td>
               <td class="il-num">$1,957</td>
+              <td class="il-num">$49.17</td>
               <td class="il-num">$40.58</td>
             </tr>
             <tr>
@@ -194,6 +197,7 @@
               <td>Florance — Founder/CEO</td>
               <td class="il-num">$30.22</td>
               <td class="il-num">$1,994</td>
+              <td class="il-num">$29.98</td>
               <td class="il-num">$25.68</td>
             </tr>
             <tr>
@@ -202,6 +206,7 @@
               <td>Lawton — President/CEO</td>
               <td class="il-num">$33.41</td>
               <td class="il-num">$1,971</td>
+              <td class="il-num">$33.71</td>
               <td class="il-num">$28.40</td>
             </tr>
             <tr>
@@ -210,6 +215,7 @@
               <td>Satpathy — Director</td>
               <td class="il-num">$90.00</td>
               <td class="il-num">$1,980</td>
+              <td class="il-num">$76.31</td>
               <td class="il-num">$76.50</td>
             </tr>
             <tr>
@@ -218,6 +224,7 @@
               <td>Tyagarajan — Director</td>
               <td class="il-num">$338.48</td>
               <td class="il-num">$1,692</td>
+              <td class="il-num">$287.55</td>
               <td class="il-num">$287.70</td>
             </tr>
           </tbody>
@@ -532,11 +539,16 @@ function ilAnimateCount(el, end, fmt, duration) {
     fetch('/api/positions').then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; }),
     fetch('/api/account').then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; }),
     fetch('/api/trades').then(function (r) { return r.ok ? r.json() : []; }).catch(function () { return []; }),
+    // The real stop, including a trailing one that has already ratcheted up.
+    // Alpaca's position payload doesn't carry it, and deriving entry x 0.85
+    // would be wrong for any position whose trail has armed.
+    fetch('/data/positions_state.json').then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; }),
   ]).then(function (results) {
     var signals = results[0];
     var positions = results[1];
     var account = results[2];
     var trades = Array.isArray(results[3]) ? results[3] : [];
+    var state = results[4] || {};
     if (!signals || !signals.date) return; // no successful run yet - keep the specimen
 
     var stamp = document.getElementById('il-docstamp');
@@ -614,13 +626,23 @@ function ilAnimateCount(el, end, fmt, duration) {
           var isCluster = cluster[p.symbol];
           var entry = parseFloat(p.avg_entry_price);
           var qty = parseFloat(p.qty);
+          var held = state[p.symbol] || {};
+          var stop = parseFloat(held.stop_price);
+          var insider = held.insider || 'Live position';
+          // A trailed stop can sit above entry - that means the position is up
+          // more than 15% and the gain is now locked in, so say so rather than
+          // showing a bare number that reads like a mistake.
+          var stopCell = isFinite(stop)
+            ? fmtMoney(stop) + (stop > entry ? '<span class="il-flag">trailing</span>' : '')
+            : '&mdash;';
           return '<tr>' +
             '<td class="il-ticker-cell">' + p.symbol + (isCluster ? '<span class="il-flag">&#9679; cluster</span>' : '') + '</td>' +
             '<td>' + p.symbol + '</td>' +
-            '<td>Live position</td>' +
+            '<td>' + insider + '</td>' +
             '<td class="il-num">' + fmtMoney(entry) + '</td>' +
             '<td class="il-num">' + qty + ' sh</td>' +
             '<td class="il-num">' + fmtMoney(parseFloat(p.current_price)) + '</td>' +
+            '<td class="il-num">' + stopCell + '</td>' +
             '</tr>';
         }).join('');
       }

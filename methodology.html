@@ -141,7 +141,7 @@
     </ul>
 
     <h2>Sizing and exits</h2>
-    <p>Every qualifying signal is sized at 2% of current account equity, capped at 15 simultaneously open positions, and never added to a ticker already held. On entry, a plain stop-sell order is placed at 15% below the fill price.</p>
+    <p>Every qualifying signal is sized at 2% of current account equity, capped at 30 simultaneously open positions, and never added to a ticker already held. When more signals qualify than there are free slots, the strongest are taken first: cluster buys and larger purchases, the two dimensions the ablation study found to matter. On entry, a plain stop-sell order is placed at 15% below the fill price.</p>
     <p>The exit logic isn't a single order type, because no broker order natively expresses "flat stop, then switch to trailing once profitable enough." It's a small state machine, re-evaluated daily:</p>
     <ul class="il-plain">
       <li>Below +15% gain: the original 15% stop-loss stands, unchanged.</li>

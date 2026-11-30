@@ -140,7 +140,7 @@
         <div class="il-step">
           <span class="il-step-no">04 / Mirror</span>
           <h3>Sized, stopped, logged</h3>
-          <p>2% of equity per name, max 15 open positions, a 15% stop that trails once you're up 15%, and a 90-day exit if nothing happens.</p>
+          <p>2% of equity per name, max 30 open positions, a 15% stop that trails once you're up 15%, and a 90-day exit if nothing happens.</p>
         </div>
       </div>
     </div>
@@ -575,7 +575,7 @@ function ilAnimateCount(el, end, fmt, duration) {
     var tradeable = document.getElementById('stat-tradeable');
     var mirrored = document.getElementById('stat-mirrored');
     // "Passed the liquidity floor" is not the same as "was entered". Once the
-    // account is at its 15-position cap a signal can clear every filter and
+    // account is at its position cap a signal can clear every filter and
     // still be turned away, and counting entries alone would report those as
     // having failed the floor - which they didn't.
     var cappedToday = todaysTrades.filter(function (t) { return /position cap/i.test(t.event); });
@@ -599,7 +599,7 @@ function ilAnimateCount(el, end, fmt, duration) {
       // equity chart below reports the account's own position count.
       var pctText = equity ? ((intendedDollars / equity) * 100).toFixed(1) + '% of equity' : 'orders placed';
       var suffix = cappedToday.length
-        ? ' · ' + cappedToday.length + ' held back at the 15-position cap'
+        ? ' · ' + cappedToday.length + ' held back at the position cap'
         : '';
       mirrored.textContent = entriesToday.length + ' position' +
         (entriesToday.length === 1 ? '' : 's') + ' · ' + pctText + suffix;

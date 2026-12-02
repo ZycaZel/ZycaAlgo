@@ -22,7 +22,7 @@ Both a paired t-test (on the mean) and a Wilcoxon signed-rank test (on the media
 |---|---|---|---|---|---|---|---|
 | Full sample | 5248 | +1.39% | -1.13% | 45.9% | 4.56 | 0.0000 | 0.0035 |
 | In-sample | 3652 | +0.78% | -1.69% | 44.3% | 2.18 | 0.0295 | 0.0000 |
-| Out-of-sample | 1596 | +2.78% | -0.11% | 49.5% | 4.85 | 0.0000 | 0.2750 |
+| Out-of-sample | 1596 | +2.78% | -0.11% | 49.5% | 4.85 | 0.0000 | 0.2751 |
 
 ## 90-trading-day horizon
 

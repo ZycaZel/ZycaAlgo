@@ -6160,5 +6160,115 @@
     "stop": "",
     "event": "SKIPPED - at 15-position cap",
     "filing_url": "https://www.sec.gov/Archives/edgar/data/2112540/000110465926132362/0001104659-26-132362-index.htm"
+  },
+  {
+    "timestamp": "2026-12-02T05:15:21.266613+00:00",
+    "date": "2026-12-02",
+    "ticker": "WELL",
+    "insider": "Gundlach Andrew",
+    "entry": "",
+    "size": "",
+    "stop": "",
+    "event": "TIME STOP - flat after 97d (+1.7%)",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/2031329/000119312526371418/0001193125-26-371418-index.htm"
+  },
+  {
+    "timestamp": "2026-12-02T05:15:23.196199+00:00",
+    "date": "2026-12-01",
+    "ticker": "APLD",
+    "insider": "MILLER DOUGLAS S",
+    "entry": "$15.29",
+    "size": "126 sh ($1,927)",
+    "stop": "$13.00",
+    "event": "ENTRY",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1144879/000162828026076532/0001628280-26-076532-index.htm"
+  },
+  {
+    "timestamp": "2026-12-02T05:15:23.695612+00:00",
+    "date": "2026-12-01",
+    "ticker": "TMS",
+    "insider": "Shiiba Kevin Rikio",
+    "entry": "",
+    "size": "",
+    "stop": "",
+    "event": "SKIPPED - market cap $341,467,761 < $1B; avg volume 100,063 < 500K",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/2134151/000162828026076517/0001628280-26-076517-index.htm"
+  },
+  {
+    "timestamp": "2026-12-02T05:15:24.523029+00:00",
+    "date": "2026-12-01",
+    "ticker": "CHRN",
+    "insider": "Cummins Wes",
+    "entry": "",
+    "size": "",
+    "stop": "",
+    "event": "SKIPPED - avg volume 176,975 < 500K",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1549084/000149315226054803/0001493152-26-054803-index.htm"
+  },
+  {
+    "timestamp": "2026-12-02T05:15:25.045861+00:00",
+    "date": "2026-12-01",
+    "ticker": "CRML",
+    "insider": "Sage Antony William Paul",
+    "entry": "",
+    "size": "",
+    "stop": "",
+    "event": "SKIPPED - market cap $483,609,447 < $1B",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1951089/000121390026125461/0001213900-26-125461-index.htm"
+  },
+  {
+    "timestamp": "2026-12-02T05:15:25.804610+00:00",
+    "date": "2026-12-01",
+    "ticker": "PLBY",
+    "insider": "Docler Holding S.a r.l.",
+    "entry": "",
+    "size": "",
+    "stop": "",
+    "event": "SKIPPED - market cap $161,854,589 < $1B",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/2044291/000101297526001130/0001012975-26-001130-index.htm"
+  },
+  {
+    "timestamp": "2026-12-02T05:15:26.211471+00:00",
+    "date": "2026-12-01",
+    "ticker": "BPRN",
+    "insider": "TUCHMAN MARTIN",
+    "entry": "",
+    "size": "",
+    "stop": "",
+    "event": "SKIPPED - market cap $295,424,265 < $1B; avg volume 45,687 < 500K",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1913971/000119312526483498/0001193125-26-483498-index.htm"
+  },
+  {
+    "timestamp": "2026-12-02T05:15:26.649062+00:00",
+    "date": "2026-12-01",
+    "ticker": "FLNC",
+    "insider": "BULLS HERMAN E",
+    "entry": "",
+    "size": "",
+    "stop": "",
+    "event": "SKIPPED - market cap unknown (no shares-outstanding data)",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1205068/000110465926133458/0001104659-26-133458-index.htm"
+  },
+  {
+    "timestamp": "2026-12-02T05:15:27.517842+00:00",
+    "date": "2026-12-01",
+    "ticker": "PLUG",
+    "insider": "Crespo Jose Luis",
+    "entry": "$1.16",
+    "size": "1674 sh ($1,942)",
+    "stop": "$0.99",
+    "event": "ENTRY",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1893770/000110465926133110/0001104659-26-133110-index.htm"
+  },
+  {
+    "timestamp": "2026-12-02T05:15:28.153477+00:00",
+    "date": "2026-12-01",
+    "ticker": "TRMD",
+    "insider": "Smith Simon Mackenzie",
+    "entry": "$35.41",
+    "size": "54 sh ($1,912)",
+    "stop": "$30.10",
+    "event": "ENTRY",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/2117832/000091957426008320/0000919574-26-008320-index.htm"
   }
 ]

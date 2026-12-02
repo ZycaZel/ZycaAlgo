@@ -23,18 +23,6 @@
     "buy_order_id": "21b45afb-fa1b-413c-881e-28e94ece02a4",
     "stop_order_id": "2408edd4-8ce6-437b-a892-21202c4c964a"
   },
-  "WELL": {
-    "entry_date": "2026-08-27",
-    "entry_price": 237.85,
-    "qty": 8,
-    "mode": "initial_stop",
-    "stop_price": 202.17,
-    "high_water_mark": 237.85,
-    "insider": "Gundlach Andrew",
-    "filing_url": "https://www.sec.gov/Archives/edgar/data/2031329/000119312526371418/0001193125-26-371418-index.htm",
-    "buy_order_id": "b65233c2-60ee-4acd-9410-1cb2e9fe3935",
-    "stop_order_id": "d9bc8bdd-e4e3-41ba-b87e-6d50a7298f38"
-  },
   "XENE": {
     "entry_date": "2026-10-01",
     "entry_price": 38.52,
@@ -88,8 +76,8 @@
     "entry_price": 43.17,
     "qty": 44,
     "mode": "trailing",
-    "stop_price": 48.41,
-    "high_water_mark": 53.785,
+    "stop_price": 48.55,
+    "high_water_mark": 53.94,
     "insider": "AKKARAJU SRINIVAS",
     "filing_url": "https://www.sec.gov/Archives/edgar/data/1253170/000125317026000014/0001253170-26-000014-index.htm",
     "buy_order_id": "3458cb6d-1bb4-4a8f-8682-4d8720344828",
@@ -172,11 +160,47 @@
     "entry_price": 190.61,
     "qty": 10,
     "mode": "trailing",
-    "stop_price": 201.41,
-    "high_water_mark": 223.79,
+    "stop_price": 227.3,
+    "high_water_mark": 252.56,
     "insider": "PAGLIUCA STEPHEN G",
     "filing_url": "https://www.sec.gov/Archives/edgar/data/820318/000089914026001411/0000899140-26-001411-index.htm",
     "buy_order_id": "73c4a268-95fa-4802-8bae-49bc1959bf59",
-    "stop_order_id": "a09f76b9-cc8b-4992-ac2b-96906158aafd"
+    "stop_order_id": "836d852a-0def-4cd6-85fd-3f33559abda9"
+  },
+  "APLD": {
+    "entry_date": "2026-12-01",
+    "entry_price": 15.295,
+    "qty": 126,
+    "mode": "initial_stop",
+    "stop_price": 13.0,
+    "high_water_mark": 15.295,
+    "insider": "MILLER DOUGLAS S",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1144879/000162828026076532/0001628280-26-076532-index.htm",
+    "buy_order_id": "8d74d4d4-a865-4e04-84c5-a712e28872f7",
+    "stop_order_id": null
+  },
+  "PLUG": {
+    "entry_date": "2026-12-01",
+    "entry_price": 1.16,
+    "qty": 1674,
+    "mode": "initial_stop",
+    "stop_price": 0.99,
+    "high_water_mark": 1.16,
+    "insider": "Crespo Jose Luis",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1893770/000110465926133110/0001104659-26-133110-index.htm",
+    "buy_order_id": "574df33a-e430-44ba-8b51-4b30418bc4be",
+    "stop_order_id": null
+  },
+  "TRMD": {
+    "entry_date": "2026-12-01",
+    "entry_price": 35.41,
+    "qty": 54,
+    "mode": "initial_stop",
+    "stop_price": 30.1,
+    "high_water_mark": 35.41,
+    "insider": "Smith Simon Mackenzie",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/2117832/000091957426008320/0000919574-26-008320-index.htm",
+    "buy_order_id": "51402668-2c52-4488-bb84-510c8d8a1e42",
+    "stop_order_id": null
   }
 }

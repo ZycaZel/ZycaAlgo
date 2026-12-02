@@ -562,3 +562,13 @@
 | 2026-11-27 | QTRX | DONNELLY WILLIAM P |  |  |  | SKIPPED - at 15-position cap | https://www.sec.gov/Archives/edgar/data/1207928/000120792826000012/0001207928-26-000012-index.htm |
 | 2026-11-27 | IESC | Gendell David B. |  |  |  | SKIPPED - at 15-position cap | https://www.sec.gov/Archives/edgar/data/1408176/000104826826000191/0001048268-26-000191-index.htm |
 | 2026-11-27 | GLBS | Feidakis Georgios |  |  |  | SKIPPED - at 15-position cap | https://www.sec.gov/Archives/edgar/data/2112540/000110465926132362/0001104659-26-132362-index.htm |
+| 2026-12-02 | WELL | Gundlach Andrew |  |  |  | TIME STOP - flat after 97d (+1.7%) | https://www.sec.gov/Archives/edgar/data/2031329/000119312526371418/0001193125-26-371418-index.htm |
+| 2026-12-01 | APLD | MILLER DOUGLAS S | $15.29 | 126 sh ($1,927) | $13.00 | ENTRY | https://www.sec.gov/Archives/edgar/data/1144879/000162828026076532/0001628280-26-076532-index.htm |
+| 2026-12-01 | TMS | Shiiba Kevin Rikio |  |  |  | SKIPPED - market cap $341,467,761 < $1B; avg volume 100,063 < 500K | https://www.sec.gov/Archives/edgar/data/2134151/000162828026076517/0001628280-26-076517-index.htm |
+| 2026-12-01 | CHRN | Cummins Wes |  |  |  | SKIPPED - avg volume 176,975 < 500K | https://www.sec.gov/Archives/edgar/data/1549084/000149315226054803/0001493152-26-054803-index.htm |
+| 2026-12-01 | CRML | Sage Antony William Paul |  |  |  | SKIPPED - market cap $483,609,447 < $1B | https://www.sec.gov/Archives/edgar/data/1951089/000121390026125461/0001213900-26-125461-index.htm |
+| 2026-12-01 | PLBY | Docler Holding S.a r.l. |  |  |  | SKIPPED - market cap $161,854,589 < $1B | https://www.sec.gov/Archives/edgar/data/2044291/000101297526001130/0001012975-26-001130-index.htm |
+| 2026-12-01 | BPRN | TUCHMAN MARTIN |  |  |  | SKIPPED - market cap $295,424,265 < $1B; avg volume 45,687 < 500K | https://www.sec.gov/Archives/edgar/data/1913971/000119312526483498/0001193125-26-483498-index.htm |
+| 2026-12-01 | FLNC | BULLS HERMAN E |  |  |  | SKIPPED - market cap unknown (no shares-outstanding data) | https://www.sec.gov/Archives/edgar/data/1205068/000110465926133458/0001104659-26-133458-index.htm |
+| 2026-12-01 | PLUG | Crespo Jose Luis | $1.16 | 1674 sh ($1,942) | $0.99 | ENTRY | https://www.sec.gov/Archives/edgar/data/1893770/000110465926133110/0001104659-26-133110-index.htm |
+| 2026-12-01 | TRMD | Smith Simon Mackenzie | $35.41 | 54 sh ($1,912) | $30.10 | ENTRY | https://www.sec.gov/Archives/edgar/data/2117832/000091957426008320/0000919574-26-008320-index.htm |

@@ -76,12 +76,12 @@
     "entry_price": 43.17,
     "qty": 44,
     "mode": "trailing",
-    "stop_price": 48.55,
-    "high_water_mark": 53.94,
+    "stop_price": 50.42,
+    "high_water_mark": 56.02,
     "insider": "AKKARAJU SRINIVAS",
     "filing_url": "https://www.sec.gov/Archives/edgar/data/1253170/000125317026000014/0001253170-26-000014-index.htm",
     "buy_order_id": "3458cb6d-1bb4-4a8f-8682-4d8720344828",
-    "stop_order_id": "66aed19b-e2fe-48e8-b857-f67a60b1abfc"
+    "stop_order_id": "94a9d757-a73f-4754-843d-a49d7e53638e"
   },
   "ACN": {
     "entry_date": "2026-10-28",
@@ -160,12 +160,12 @@
     "entry_price": 190.61,
     "qty": 10,
     "mode": "trailing",
-    "stop_price": 227.3,
-    "high_water_mark": 252.56,
+    "stop_price": 235.8,
+    "high_water_mark": 262.0,
     "insider": "PAGLIUCA STEPHEN G",
     "filing_url": "https://www.sec.gov/Archives/edgar/data/820318/000089914026001411/0000899140-26-001411-index.htm",
     "buy_order_id": "73c4a268-95fa-4802-8bae-49bc1959bf59",
-    "stop_order_id": "836d852a-0def-4cd6-85fd-3f33559abda9"
+    "stop_order_id": "4128d488-72f7-4349-a6b7-7519c788261d"
   },
   "APLD": {
     "entry_date": "2026-12-01",
@@ -177,7 +177,7 @@
     "insider": "MILLER DOUGLAS S",
     "filing_url": "https://www.sec.gov/Archives/edgar/data/1144879/000162828026076532/0001628280-26-076532-index.htm",
     "buy_order_id": "8d74d4d4-a865-4e04-84c5-a712e28872f7",
-    "stop_order_id": null
+    "stop_order_id": "c53e79e8-543d-42c5-9bfe-2d8af6bf7b97"
   },
   "PLUG": {
     "entry_date": "2026-12-01",
@@ -189,7 +189,7 @@
     "insider": "Crespo Jose Luis",
     "filing_url": "https://www.sec.gov/Archives/edgar/data/1893770/000110465926133110/0001104659-26-133110-index.htm",
     "buy_order_id": "574df33a-e430-44ba-8b51-4b30418bc4be",
-    "stop_order_id": null
+    "stop_order_id": "50d46f55-dd54-4f67-a1a1-15818281ee89"
   },
   "TRMD": {
     "entry_date": "2026-12-01",
@@ -201,6 +201,30 @@
     "insider": "Smith Simon Mackenzie",
     "filing_url": "https://www.sec.gov/Archives/edgar/data/2117832/000091957426008320/0000919574-26-008320-index.htm",
     "buy_order_id": "51402668-2c52-4488-bb84-510c8d8a1e42",
+    "stop_order_id": "da274556-f707-4c49-8078-220b5c4233be"
+  },
+  "IESC": {
+    "entry_date": "2026-12-02",
+    "entry_price": 204.88,
+    "qty": 9,
+    "mode": "initial_stop",
+    "stop_price": 174.15,
+    "high_water_mark": 204.88,
+    "insider": "Fouts John Louis",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/2039454/000104826826000202/0001048268-26-000202-index.htm",
+    "buy_order_id": "47960b62-3f18-42c0-a16a-6acd7e4fa29d",
+    "stop_order_id": null
+  },
+  "LAB": {
+    "entry_date": "2026-12-02",
+    "entry_price": 19.85,
+    "qty": 98,
+    "mode": "initial_stop",
+    "stop_price": 16.87,
+    "high_water_mark": 19.85,
+    "insider": "Casdin Partners Master Fund, L.P.",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1864554/000091957426008336/0000919574-26-008336-index.htm",
+    "buy_order_id": "849e9f39-5e69-4da0-815c-251e768ddf57",
     "stop_order_id": null
   }
 }

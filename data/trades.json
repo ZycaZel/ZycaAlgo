@@ -6270,5 +6270,104 @@
     "stop": "$30.10",
     "event": "ENTRY",
     "filing_url": "https://www.sec.gov/Archives/edgar/data/2117832/000091957426008320/0000919574-26-008320-index.htm"
+  },
+  {
+    "timestamp": "2026-12-03T09:42:21.148397+00:00",
+    "date": "2026-12-02",
+    "ticker": "IESC",
+    "insider": "Fouts John Louis",
+    "entry": "$204.88",
+    "size": "9 sh ($1,844)",
+    "stop": "$174.15",
+    "event": "ENTRY",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/2039454/000104826826000202/0001048268-26-000202-index.htm"
+  },
+  {
+    "timestamp": "2026-12-03T09:42:21.944767+00:00",
+    "date": "2026-12-02",
+    "ticker": "LAB",
+    "insider": "Casdin Partners Master Fund, L.P.",
+    "entry": "$19.85",
+    "size": "98 sh ($1,945)",
+    "stop": "$16.87",
+    "event": "ENTRY",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1864554/000091957426008336/0000919574-26-008336-index.htm"
+  },
+  {
+    "timestamp": "2026-12-03T09:42:22.577087+00:00",
+    "date": "2026-12-02",
+    "ticker": "CADL",
+    "insider": "Manning Paul B",
+    "entry": "",
+    "size": "",
+    "stop": "",
+    "event": "SKIPPED - market cap $205,528,355 < $1B",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1841387/000149469526000022/0001494695-26-000022-index.htm"
+  },
+  {
+    "timestamp": "2026-12-03T09:42:23.269773+00:00",
+    "date": "2026-12-02",
+    "ticker": "VANI",
+    "insider": "Williams Gregg",
+    "entry": "",
+    "size": "",
+    "stop": "",
+    "event": "SKIPPED - market cap $120,872,497 < $1B; avg volume 281,779 < 500K",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1266806/000175392626002303/0001753926-26-002303-index.htm"
+  },
+  {
+    "timestamp": "2026-12-03T09:42:23.773938+00:00",
+    "date": "2026-12-02",
+    "ticker": "BBCI",
+    "insider": "LOO SEE YUEN",
+    "entry": "",
+    "size": "",
+    "stop": "",
+    "event": "SKIPPED - market cap unknown (no shares-outstanding data); avg volume 144,079 < 500K",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1986694/000149315226054932/0001493152-26-054932-index.htm"
+  },
+  {
+    "timestamp": "2026-12-03T09:42:24.643274+00:00",
+    "date": "2026-12-02",
+    "ticker": "CWBC",
+    "insider": "GILL JAGROOP",
+    "entry": "",
+    "size": "",
+    "stop": "",
+    "event": "SKIPPED - market cap $648,603,123 < $1B; avg volume 190,865 < 500K",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1127371/000162828026076658/0001628280-26-076658-index.htm"
+  },
+  {
+    "timestamp": "2026-12-03T09:42:25.277801+00:00",
+    "date": "2026-12-02",
+    "ticker": "VTVT",
+    "insider": "BAKER BROS. ADVISORS LP",
+    "entry": "",
+    "size": "",
+    "stop": "",
+    "event": "SKIPPED - market cap unknown (no shares-outstanding data); avg volume 22,732 < 500K",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1551139/000119312526485487/0001193125-26-485487-index.htm"
+  },
+  {
+    "timestamp": "2026-12-03T09:42:26.027939+00:00",
+    "date": "2026-12-02",
+    "ticker": "GPRE",
+    "insider": "Sweeney Patrick Francis",
+    "entry": "",
+    "size": "",
+    "stop": "",
+    "event": "SKIPPED - market cap $831,544,471 < $1B",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1309402/000206664326000004/0002066643-26-000004-index.htm"
+  },
+  {
+    "timestamp": "2026-12-03T09:42:26.686438+00:00",
+    "date": "2026-12-02",
+    "ticker": "ORBS",
+    "insider": "Lee Thomas Jong",
+    "entry": "",
+    "size": "",
+    "stop": "",
+    "event": "SKIPPED - market cap $219,127,983 < $1B",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1892492/000149315226054988/0001493152-26-054988-index.htm"
   }
 ]

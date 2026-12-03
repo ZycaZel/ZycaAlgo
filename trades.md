@@ -572,3 +572,12 @@
 | 2026-12-01 | FLNC | BULLS HERMAN E |  |  |  | SKIPPED - market cap unknown (no shares-outstanding data) | https://www.sec.gov/Archives/edgar/data/1205068/000110465926133458/0001104659-26-133458-index.htm |
 | 2026-12-01 | PLUG | Crespo Jose Luis | $1.16 | 1674 sh ($1,942) | $0.99 | ENTRY | https://www.sec.gov/Archives/edgar/data/1893770/000110465926133110/0001104659-26-133110-index.htm |
 | 2026-12-01 | TRMD | Smith Simon Mackenzie | $35.41 | 54 sh ($1,912) | $30.10 | ENTRY | https://www.sec.gov/Archives/edgar/data/2117832/000091957426008320/0000919574-26-008320-index.htm |
+| 2026-12-02 | IESC | Fouts John Louis | $204.88 | 9 sh ($1,844) | $174.15 | ENTRY | https://www.sec.gov/Archives/edgar/data/2039454/000104826826000202/0001048268-26-000202-index.htm |
+| 2026-12-02 | LAB | Casdin Partners Master Fund, L.P. | $19.85 | 98 sh ($1,945) | $16.87 | ENTRY | https://www.sec.gov/Archives/edgar/data/1864554/000091957426008336/0000919574-26-008336-index.htm |
+| 2026-12-02 | CADL | Manning Paul B |  |  |  | SKIPPED - market cap $205,528,355 < $1B | https://www.sec.gov/Archives/edgar/data/1841387/000149469526000022/0001494695-26-000022-index.htm |
+| 2026-12-02 | VANI | Williams Gregg |  |  |  | SKIPPED - market cap $120,872,497 < $1B; avg volume 281,779 < 500K | https://www.sec.gov/Archives/edgar/data/1266806/000175392626002303/0001753926-26-002303-index.htm |
+| 2026-12-02 | BBCI | LOO SEE YUEN |  |  |  | SKIPPED - market cap unknown (no shares-outstanding data); avg volume 144,079 < 500K | https://www.sec.gov/Archives/edgar/data/1986694/000149315226054932/0001493152-26-054932-index.htm |
+| 2026-12-02 | CWBC | GILL JAGROOP |  |  |  | SKIPPED - market cap $648,603,123 < $1B; avg volume 190,865 < 500K | https://www.sec.gov/Archives/edgar/data/1127371/000162828026076658/0001628280-26-076658-index.htm |
+| 2026-12-02 | VTVT | BAKER BROS. ADVISORS LP |  |  |  | SKIPPED - market cap unknown (no shares-outstanding data); avg volume 22,732 < 500K | https://www.sec.gov/Archives/edgar/data/1551139/000119312526485487/0001193125-26-485487-index.htm |
+| 2026-12-02 | GPRE | Sweeney Patrick Francis |  |  |  | SKIPPED - market cap $831,544,471 < $1B | https://www.sec.gov/Archives/edgar/data/1309402/000206664326000004/0002066643-26-000004-index.htm |
+| 2026-12-02 | ORBS | Lee Thomas Jong |  |  |  | SKIPPED - market cap $219,127,983 < $1B | https://www.sec.gov/Archives/edgar/data/1892492/000149315226054988/0001493152-26-054988-index.htm |

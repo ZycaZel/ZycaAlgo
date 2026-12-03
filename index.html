@@ -655,12 +655,25 @@ function ilAnimateCount(el, end, fmt, duration) {
 
 // ---------------------------------------------------------------------
 // Portfolio equity chart. Canvas-drawn (not an SVG path) since this is
-// data-driven, not decorative: a faint grid, an area fill, and an
-// emphasized endpoint dot on the most recent equity value.
+// data-driven, not decorative: a labelled % grid, dates along the bottom,
+// an area fill, the latest values written at the end of each line, and a
+// crosshair readout for any day under the pointer.
 // ---------------------------------------------------------------------
 (function () {
   function fmtMoney(n) {
     return '$' + Number(n).toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+  }
+  function fmtWhole(n) {
+    return '$' + Math.round(n).toLocaleString('en-US');
+  }
+  function fmtPct(v, dp) {
+    return (v >= 0 ? '+' : '−') + Math.abs(v).toFixed(dp == null ? 2 : dp) + '%';
+  }
+  var MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+  function fmtDate(iso) {
+    if (!iso) return '';
+    var p = iso.split('-');
+    return MONTHS[+p[1] - 1] + ' ' + (+p[2]);
   }
 
   // Both series are plotted as percent change from the first day, not raw
@@ -672,56 +685,111 @@ function ilAnimateCount(el, end, fmt, duration) {
     return values.map(function (v) { return ((v - base) / base) * 100; });
   }
 
-  function drawEquityChart(canvas, strategyPct, benchPct, progress) {
+  // A round step for the % axis (0.25, 0.5, 1, 2 ...) so the labels read as
+  // ordinary numbers rather than whatever the data's min and max happen to be.
+  function niceStep(raw) {
+    var steps = [0.1, 0.2, 0.25, 0.5, 1, 2, 2.5, 5, 10, 20, 25, 50];
+    for (var i = 0; i < steps.length; i++) if (steps[i] >= raw) return steps[i];
+    return 100;
+  }
+  function stepDecimals(step) {
+    if (step >= 1) return 0;
+    return Math.abs(step * 10 - Math.round(step * 10)) < 1e-9 ? 1 : 2;
+  }
+
+  function padFor(w) {
+    var narrow = w < 560;
+    return { top: 18, right: narrow ? 74 : 100, bottom: 30, left: narrow ? 50 : 60, narrow: narrow };
+  }
+
+  // Size the canvas to the pixels it actually occupies, so the labels stay
+  // legible on a phone instead of shrinking along with the whole drawing.
+  function sizeCanvas(canvas) {
+    var dpr = window.devicePixelRatio || 1;
+    var cssW = canvas.getBoundingClientRect().width || 1000;
+    var cssH = cssW < 560 ? 230 : 290;
+    canvas.width = Math.round(cssW * dpr);
+    canvas.height = Math.round(cssH * dpr);
+    canvas._css = { w: cssW, h: cssH, dpr: dpr };
+  }
+
+  function drawEquityChart(canvas, d, progress, hoverIdx) {
     progress = progress == null ? 1 : progress;
+    var s = canvas._css || { w: canvas.width, h: canvas.height, dpr: 1 };
     var ctx = canvas.getContext('2d');
-    var w = canvas.width, h = canvas.height;
-    var pad = { top: 16, right: 16, bottom: 16, left: 16 };
+    ctx.setTransform(s.dpr, 0, 0, s.dpr, 0, 0);
+    var w = s.w, h = s.h;
+    var pad = padFor(w);
+    var strategyPct = d.pct, benchPct = d.bench;
+    var n = strategyPct.length;
     ctx.clearRect(0, 0, w, h);
-    ctx.save();
-    ctx.beginPath();
-    ctx.rect(0, 0, pad.left + (w - pad.left - pad.right) * progress, h);
-    ctx.clip(); // reveal the chart left-to-right as `progress` goes 0 -> 1
 
     var styles = getComputedStyle(document.documentElement);
     var lineColor = styles.getPropertyValue('--stamp').trim() || '#e8a33d';
     var gridColor = styles.getPropertyValue('--line').trim() || '#222';
     var benchColor = styles.getPropertyValue('--ink-soft').trim() || '#888';
-    var gain = strategyPct[strategyPct.length - 1] >= strategyPct[0];
+    var inkColor = styles.getPropertyValue('--ink').trim() || '#edeef2';
+    var mono = styles.getPropertyValue('--font-mono').trim() || 'ui-monospace, Menlo, Consolas, monospace';
+    var gain = strategyPct[n - 1] >= strategyPct[0];
     var accentColor = (styles.getPropertyValue(gain ? '--signal' : '--loss').trim()) || lineColor;
+    var fontPx = pad.narrow ? 10 : 11;
+    var hasBench = benchPct && benchPct.length === n;
 
     // Scale to both series together so the comparison is honest - if the
     // benchmark ran away from us, the chart has to show that.
-    var all = benchPct && benchPct.length ? strategyPct.concat(benchPct) : strategyPct.slice();
-    var min = Math.min.apply(null, all);
-    var max = Math.max.apply(null, all);
+    var all = hasBench ? strategyPct.concat(benchPct) : strategyPct.slice();
+    var lo = Math.min.apply(null, all), hi = Math.max.apply(null, all);
+    if (hi - lo < 0.2) { lo -= 0.5; hi += 0.5; } // no real variation yet: show a band around it
+    var step = niceStep((hi - lo) / 3);
+    var min = Math.floor(lo / step) * step;
+    var max = Math.ceil(hi / step) * step;
     var range = max - min || 1;
+    var dp = stepDecimals(step);
     var innerW = w - pad.left - pad.right;
     var innerH = h - pad.top - pad.bottom;
+    function xAt(i) { return pad.left + (innerW * i) / (n - 1 || 1); }
+    function yAt(v) { return pad.top + innerH - ((v - min) / range) * innerH; }
 
-    // Faint horizontal grid (4 lines)
-    ctx.strokeStyle = gridColor;
-    ctx.lineWidth = 1;
-    for (var g = 0; g <= 3; g++) {
-      var gy = pad.top + (innerH / 3) * g;
+    // % grid with its labels, and a firmer line at 0%.
+    ctx.font = fontPx + 'px ' + mono;
+    ctx.textBaseline = 'middle';
+    ctx.textAlign = 'right';
+    for (var t = min; t <= max + step / 2; t += step) {
+      var v = Math.abs(t) < 1e-9 ? 0 : t;
+      var gy = Math.round(yAt(v)) + 0.5;
       ctx.beginPath();
       ctx.moveTo(pad.left, gy);
       ctx.lineTo(w - pad.right, gy);
+      ctx.strokeStyle = v === 0 ? benchColor : gridColor;
+      ctx.globalAlpha = v === 0 ? 0.5 : 1;
+      ctx.lineWidth = 1;
       ctx.stroke();
+      ctx.globalAlpha = 1;
+      ctx.fillStyle = benchColor;
+      ctx.fillText(v === 0 ? '0%' : fmtPct(v, dp), pad.left - 8, gy);
     }
 
-    var isFlat = max - min === 0;
-    function xAt(i) { return pad.left + (innerW * i) / (strategyPct.length - 1 || 1); }
-    function yAt(v) {
-      if (isFlat) return pad.top + innerH / 2; // no variation yet - center it, don't pin to the floor
-      return pad.top + innerH - ((v - min) / range) * innerH;
+    // Dates along the bottom: first, middle and last day of the window.
+    if (d.dates && d.dates[0]) {
+      ctx.textBaseline = 'alphabetic';
+      ctx.fillStyle = benchColor;
+      var ticks = n > 2 ? [0, Math.floor((n - 1) / 2), n - 1] : [0, n - 1];
+      ticks.forEach(function (i, k) {
+        ctx.textAlign = k === 0 ? 'left' : (k === ticks.length - 1 ? 'right' : 'center');
+        ctx.fillText(fmtDate(d.dates[i]), xAt(i), h - 8);
+      });
     }
+
+    ctx.save();
+    ctx.beginPath();
+    ctx.rect(0, 0, pad.left + innerW * progress, h);
+    ctx.clip(); // reveal the lines left-to-right as `progress` goes 0 -> 1
 
     // Area fill under the strategy line
     ctx.beginPath();
     ctx.moveTo(xAt(0), yAt(strategyPct[0]));
     strategyPct.forEach(function (v, i) { ctx.lineTo(xAt(i), yAt(v)); });
-    ctx.lineTo(xAt(strategyPct.length - 1), pad.top + innerH);
+    ctx.lineTo(xAt(n - 1), pad.top + innerH);
     ctx.lineTo(xAt(0), pad.top + innerH);
     ctx.closePath();
     var gradient = ctx.createLinearGradient(0, pad.top, 0, pad.top + innerH);
@@ -732,7 +800,7 @@ function ilAnimateCount(el, end, fmt, duration) {
 
     // Benchmark first, underneath - dashed and dimmer so it reads as the
     // reference line rather than competing with the account's own curve.
-    if (benchPct && benchPct.length === strategyPct.length) {
+    if (hasBench) {
       ctx.save();
       ctx.setLineDash([4, 4]);
       ctx.beginPath();
@@ -755,29 +823,101 @@ function ilAnimateCount(el, end, fmt, duration) {
     ctx.lineJoin = 'round';
     ctx.stroke();
 
-    ctx.restore(); // lift the reveal clip before drawing the endpoint dot
+    ctx.restore(); // lift the reveal clip before drawing labels and the dot
 
-    // Emphasized endpoint - only once the reveal has essentially finished,
-    // so it doesn't flash into view mid-animation ahead of the line.
-    if (progress > 0.98) {
-      var lastX = xAt(strategyPct.length - 1), lastY = yAt(strategyPct[strategyPct.length - 1]);
+    // Only once the reveal has essentially finished, so nothing flashes into
+    // view ahead of the line.
+    if (progress <= 0.98) return;
+
+    var lastX = xAt(n - 1), lastY = yAt(strategyPct[n - 1]);
+    ctx.beginPath();
+    ctx.arc(lastX, lastY, 4, 0, Math.PI * 2);
+    ctx.fillStyle = accentColor;
+    ctx.fill();
+    ctx.beginPath();
+    ctx.arc(lastX, lastY, 8, 0, Math.PI * 2);
+    ctx.strokeStyle = accentColor;
+    ctx.globalAlpha = 0.35;
+    ctx.lineWidth = 1;
+    ctx.stroke();
+    ctx.globalAlpha = 1;
+
+    // Latest values at the end of each line. The account's % and dollars sit
+    // beside its dot; SPY's % beside its own line, nudged clear if they meet.
+    var labelX = lastX + 14;
+    var top = pad.top + 6, bottom = pad.top + innerH - 4;
+    var accY = Math.min(Math.max(lastY - 7, top), bottom - 14);
+    ctx.textAlign = 'left';
+    ctx.textBaseline = 'middle';
+    ctx.font = '600 ' + (fontPx + 1) + 'px ' + mono;
+    ctx.fillStyle = accentColor;
+    ctx.fillText(fmtPct(strategyPct[n - 1]), labelX, accY);
+    if (d.equity && d.equity.length === n) {
+      ctx.font = fontPx + 'px ' + mono;
+      ctx.fillStyle = benchColor;
+      ctx.fillText(fmtWhole(d.equity[n - 1]), labelX, accY + 14);
+    }
+    if (hasBench) {
+      var spyY = yAt(benchPct[n - 1]);
+      if (spyY > accY - 16 && spyY < accY + 30) spyY = spyY >= accY + 7 ? accY + 30 : accY - 16;
+      spyY = Math.min(Math.max(spyY, top), bottom);
+      ctx.font = fontPx + 'px ' + mono;
+      ctx.fillStyle = benchColor;
+      ctx.fillText('SPY ' + fmtPct(benchPct[n - 1], 1), labelX, spyY);
+    }
+
+    // Crosshair readout for the day under the pointer.
+    if (hoverIdx != null && d.dates && d.dates[0]) {
+      var hx = Math.round(xAt(hoverIdx)) + 0.5;
       ctx.beginPath();
-      ctx.arc(lastX, lastY, 4, 0, Math.PI * 2);
-      ctx.fillStyle = accentColor;
-      ctx.fill();
-      ctx.beginPath();
-      ctx.arc(lastX, lastY, 8, 0, Math.PI * 2);
-      ctx.strokeStyle = accentColor;
-      ctx.globalAlpha = 0.35;
+      ctx.moveTo(hx, pad.top);
+      ctx.lineTo(hx, pad.top + innerH);
+      ctx.strokeStyle = benchColor;
+      ctx.globalAlpha = 0.6;
       ctx.lineWidth = 1;
       ctx.stroke();
       ctx.globalAlpha = 1;
+      ctx.beginPath();
+      ctx.arc(hx, yAt(strategyPct[hoverIdx]), 4, 0, Math.PI * 2);
+      ctx.fillStyle = accentColor;
+      ctx.fill();
+      if (hasBench) {
+        ctx.beginPath();
+        ctx.arc(hx, yAt(benchPct[hoverIdx]), 3, 0, Math.PI * 2);
+        ctx.fillStyle = benchColor;
+        ctx.fill();
+      }
+
+      var lines = [fmtDate(d.dates[hoverIdx])];
+      if (d.equity && d.equity.length === n) lines.push('Account ' + fmtWhole(d.equity[hoverIdx]));
+      lines.push('Change  ' + fmtPct(strategyPct[hoverIdx]));
+      if (hasBench) lines.push('SPY     ' + fmtPct(benchPct[hoverIdx]));
+      ctx.font = fontPx + 'px ' + mono;
+      var boxW = 0;
+      lines.forEach(function (l) { boxW = Math.max(boxW, ctx.measureText(l).width); });
+      boxW += 20;
+      var boxH = lines.length * 16 + 12;
+      var bx = hx + 12 + boxW > w - 4 ? hx - 12 - boxW : hx + 12;
+      var by = pad.top + 4;
+      ctx.fillStyle = 'rgba(10, 11, 16, 0.92)';
+      ctx.strokeStyle = gridColor;
+      ctx.beginPath();
+      ctx.rect(bx, by, boxW, boxH);
+      ctx.fill();
+      ctx.stroke();
+      ctx.textAlign = 'left';
+      ctx.textBaseline = 'middle';
+      lines.forEach(function (l, k) {
+        ctx.fillStyle = k === 0 ? inkColor : (k === 2 ? accentColor : benchColor);
+        ctx.fillText(l, bx + 10, by + 14 + k * 16);
+      });
     }
   }
 
-  function animateEquityChart(canvas, strategyPct, benchPct) {
+  function animateEquityChart(canvas, d, done) {
     if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-      drawEquityChart(canvas, strategyPct, benchPct, 1);
+      drawEquityChart(canvas, d, 1, null);
+      if (done) done();
       return;
     }
     var duration = 900;
@@ -785,8 +925,9 @@ function ilAnimateCount(el, end, fmt, duration) {
     function tick(now) {
       if (startTime === null) startTime = now;
       var progress = Math.min(1, (now - startTime) / duration);
-      drawEquityChart(canvas, strategyPct, benchPct, 1 - Math.pow(1 - progress, 3)); // ease-out cubic
+      drawEquityChart(canvas, d, 1 - Math.pow(1 - progress, 3), null); // ease-out cubic
       if (progress < 1) requestAnimationFrame(tick);
+      else if (done) done();
     }
     requestAnimationFrame(tick);
   }
@@ -850,7 +991,52 @@ function ilAnimateCount(el, end, fmt, duration) {
       }
     }
 
-    animateEquityChart(canvas, strategyPct, benchPct);
+    var data = {
+      pct: strategyPct,
+      bench: benchPct,
+      dates: series.map(function (p) { return p.date; }),
+      equity: equityPoints,
+    };
+    var ready = false, hoverIdx = null;
+    sizeCanvas(canvas);
+    animateEquityChart(canvas, data, function () { ready = true; });
+
+    // Say the numbers for screen readers too, not only on the drawing.
+    var summary = 'Account equity ' + fmtWhole(equityPoints[equityPoints.length - 1]) + ', ' +
+      fmtPct(strategyPct[strategyPct.length - 1]) + ' since ' + (fmtDate(data.dates[0]) || 'the start');
+    if (spyTotalPct != null) summary += '; the S&P 500 (SPY) ' + fmtPct(spyTotalPct) + ' over the same days';
+    canvas.setAttribute('aria-label', summary + '.');
+
+    function indexAt(evt) {
+      var r = canvas.getBoundingClientRect();
+      var pad = padFor(canvas._css.w);
+      var n = data.pct.length;
+      var x = evt.clientX - r.left;
+      var i = Math.round(((x - pad.left) / (canvas._css.w - pad.left - pad.right)) * (n - 1));
+      return Math.max(0, Math.min(n - 1, i));
+    }
+    if (data.dates[0]) {
+      canvas.addEventListener('pointermove', function (evt) {
+        if (!ready) return;
+        var i = indexAt(evt);
+        if (i === hoverIdx) return;
+        hoverIdx = i;
+        drawEquityChart(canvas, data, 1, hoverIdx);
+      });
+      canvas.addEventListener('pointerleave', function () {
+        if (!ready) return;
+        hoverIdx = null;
+        drawEquityChart(canvas, data, 1, null);
+      });
+    }
+    var resizeTimer = null;
+    window.addEventListener('resize', function () {
+      clearTimeout(resizeTimer);
+      resizeTimer = setTimeout(function () {
+        sizeCanvas(canvas);
+        drawEquityChart(canvas, data, ready ? 1 : 0, hoverIdx);
+      }, 150);
+    });
 
     var statusEl = document.getElementById('chart-term-status');
     if (statusEl && history) statusEl.textContent = 'LIVE';

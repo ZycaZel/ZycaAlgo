@@ -389,3 +389,32 @@ Equity: $97,034.16 | Open positions: 15
 | XENE | MORTIMER IAN | $38.52 | $40.69 | +5.6% | initial_stop |
 
 For closed-trade win rate and per-insider performance, see trades.md.
+# ZycaAlgo Weekly Summary - 2026-12-04
+
+Equity: $97,132.94 | Open positions: 21
+
+| Ticker | Insider | Entry | Current | Return | Mode |
+|---|---|---:|---:|---:|---|
+| ACN | Sweet Julie Spellman | $243.06 | $261.64 | +7.6% | initial_stop |
+| ADEA | MOLONEY DANIEL M | $15.94 | $15.89 | -0.3% | initial_stop |
+| AME | Stanage Nick L | $258.57 | $240.96 | -6.8% | initial_stop |
+| APLD | MILLER DOUGLAS S | $15.29 | $14.84 | -3.0% | initial_stop |
+| AVO | Gonzalez Luis A | $11.82 | $11.42 | -3.4% | initial_stop |
+| CGON | Kuan Arthur | $81.22 | $86.35 | +6.3% | initial_stop |
+| COHR | PAGLIUCA STEPHEN G | $190.61 | $250.11 | +31.2% | trailing |
+| DOX | Gardner Adrian | $43.56 | $45.06 | +3.5% | initial_stop |
+| FIVN | Ramakrishna Sudhakar | $26.57 | $26.55 | -0.1% | initial_stop |
+| IESC | Fouts John Louis | $204.88 | $193.27 | -5.7% | initial_stop |
+| LAB | Casdin Partners Master Fund, L.P. | $19.85 | $19.84 | -0.1% | initial_stop |
+| MGM | Meister Keith A. | $32.55 | $33.00 | +1.4% | initial_stop |
+| PEP | POHLAD ROBERT C | $131.50 | $138.54 | +5.3% | initial_stop |
+| PLUG | Crespo Jose Luis | $1.16 | $1.21 | +4.3% | initial_stop |
+| SKYD | Cardinale Gerald J. | $7.11 | $6.42 | -9.6% | initial_stop |
+| SONO | Kennedy Joseph Jude | $17.36 | $18.76 | +8.0% | initial_stop |
+| SRRK | AKKARAJU SRINIVAS | $43.17 | $54.19 | +25.5% | trailing |
+| THRM | MASCARENAS PAUL ANTHONY | $30.93 | $30.86 | -0.2% | initial_stop |
+| TRMD | Smith Simon Mackenzie | $35.41 | $35.65 | +0.7% | initial_stop |
+| TSCO | Lawton III Harry A | $33.41 | $37.33 | +11.7% | trailing |
+| XENE | MORTIMER IAN | $38.52 | $42.29 | +9.8% | initial_stop |
+
+For closed-trade win rate and per-insider performance, see trades.md.

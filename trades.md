@@ -581,3 +581,11 @@
 | 2026-12-02 | VTVT | BAKER BROS. ADVISORS LP |  |  |  | SKIPPED - market cap unknown (no shares-outstanding data); avg volume 22,732 < 500K | https://www.sec.gov/Archives/edgar/data/1551139/000119312526485487/0001193125-26-485487-index.htm |
 | 2026-12-02 | GPRE | Sweeney Patrick Francis |  |  |  | SKIPPED - market cap $831,544,471 < $1B | https://www.sec.gov/Archives/edgar/data/1309402/000206664326000004/0002066643-26-000004-index.htm |
 | 2026-12-02 | ORBS | Lee Thomas Jong |  |  |  | SKIPPED - market cap $219,127,983 < $1B | https://www.sec.gov/Archives/edgar/data/1892492/000149315226054988/0001493152-26-054988-index.htm |
+| 2026-12-03 | ABTC | Mateen Justin |  |  |  | SKIPPED - market cap $393,311,428 < $1B | https://www.sec.gov/Archives/edgar/data/1755953/000119312526485881/0001193125-26-485881-index.htm |
+| 2026-12-03 | FIVN | Ramakrishna Sudhakar | $26.57 | 73 sh ($1,940) | $22.59 | ENTRY | https://www.sec.gov/Archives/edgar/data/1288847/000150497026000006/0001504970-26-000006-index.htm |
+| 2026-12-03 | GPRE | GRASSI CARL J. |  |  |  | SKIPPED - market cap $880,978,113 < $1B | https://www.sec.gov/Archives/edgar/data/1810207/000162828026076934/0001628280-26-076934-index.htm |
+| 2026-12-03 | FBDT | BASOLIS ELBERT G JR |  |  |  | SKIPPED - market cap $39,427,726 < $1B; avg volume 221,409 < 500K | https://www.sec.gov/Archives/edgar/data/1243340/000121390026126592/0001213900-26-126592-index.htm |
+| 2026-12-03 | KRT | Yu Alan |  |  |  | SKIPPED - market cap $729,754,237 < $1B; avg volume 274,201 < 500K | https://www.sec.gov/Archives/edgar/data/1758021/000121390026126457/0001213900-26-126457-index.htm |
+| 2026-12-03 | COSM | Siokas Grigorios |  |  |  | SKIPPED - market cap $17,187,169 < $1B | https://www.sec.gov/Archives/edgar/data/1474167/000147793226007386/0001477932-26-007386-index.htm |
+| 2026-12-03 | ADEA | MOLONEY DANIEL M | $15.94 | 121 sh ($1,929) | $13.55 | ENTRY | https://www.sec.gov/Archives/edgar/data/1803696/000119312526486933/0001193125-26-486933-index.htm |
+| 2026-12-03 | BNGO | Luderer Albert |  |  |  | SKIPPED - market cap $14,058,945 < $1B; avg volume 245,393 < 500K | https://www.sec.gov/Archives/edgar/data/1411690/000174682226000007/0001746822-26-000007-index.htm |

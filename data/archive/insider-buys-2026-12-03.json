@@ -1,0 +1,180 @@
+{
+  "date": "2026-12-03",
+  "qualifying_buys": [
+    {
+      "ticker": "ABTC",
+      "company": "American Bitcoin Corp.",
+      "cik": "0001755953",
+      "insider": "Mateen Justin",
+      "title": "Director",
+      "shares": 675000.0,
+      "price": 5.9831,
+      "total": 4038592.5,
+      "txn_date": "2026-12-02",
+      "date_filed": "2026-12-03",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1755953/000119312526485881/0001193125-26-485881-index.htm"
+    },
+    {
+      "ticker": "FBDT",
+      "company": "First Breach, Inc.",
+      "cik": "0001892704",
+      "insider": "BASOLIS ELBERT G JR",
+      "title": "Director",
+      "shares": 2000000.0,
+      "price": 1.0,
+      "total": 2000000.0,
+      "txn_date": "2026-11-30",
+      "date_filed": "2026-12-03",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1243340/000121390026126592/0001213900-26-126592-index.htm"
+    },
+    {
+      "ticker": "CGON",
+      "company": "CG Oncology, Inc.",
+      "cik": "0001991792",
+      "insider": "Kuan Arthur",
+      "title": "Chief Executive Officer, Director",
+      "shares": 20000.0,
+      "price": 85.32,
+      "total": 1706399.9999999998,
+      "txn_date": "2026-12-03",
+      "date_filed": "2026-12-03",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1991792/000119312526486989/0001193125-26-486989-index.htm"
+    },
+    {
+      "ticker": "KRT",
+      "company": "Karat Packaging Inc.",
+      "cik": "0001758021",
+      "insider": "Yu Alan",
+      "title": "Chief Executive Officer, Director",
+      "shares": 20575.0,
+      "price": 35.0858,
+      "total": 721890.335,
+      "txn_date": "2026-12-03",
+      "date_filed": "2026-12-03",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1758021/000121390026126457/0001213900-26-126457-index.htm"
+    },
+    {
+      "ticker": "KRT",
+      "company": "Karat Packaging Inc.",
+      "cik": "0001758021",
+      "insider": "Yu Alan",
+      "title": "Chief Executive Officer, Director",
+      "shares": 12163.0,
+      "price": 34.1268,
+      "total": 415084.26840000006,
+      "txn_date": "2026-12-02",
+      "date_filed": "2026-12-03",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1758021/000121390026126457/0001213900-26-126457-index.htm"
+    },
+    {
+      "ticker": "FIVN",
+      "company": "Five9, Inc.",
+      "cik": "0001288847",
+      "insider": "Ramakrishna Sudhakar",
+      "title": "Director",
+      "shares": 11000.0,
+      "price": 26.25,
+      "total": 288750.0,
+      "txn_date": "2026-12-02",
+      "date_filed": "2026-12-03",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1288847/000150497026000006/0001504970-26-000006-index.htm"
+    },
+    {
+      "ticker": "ABTC",
+      "company": "American Bitcoin Corp.",
+      "cik": "0001755953",
+      "insider": "Busch Richard",
+      "title": "Director",
+      "shares": 45000.0,
+      "price": 5.9796,
+      "total": 269082.0,
+      "txn_date": "2026-12-02",
+      "date_filed": "2026-12-03",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1755953/000119312526487358/0001193125-26-487358-index.htm"
+    },
+    {
+      "ticker": "COSM",
+      "company": "Cosmos Health Inc.",
+      "cik": "0001474167",
+      "insider": "Siokas Grigorios",
+      "title": "Chief Executive Officer, Director",
+      "shares": 60219.0,
+      "price": 2.74,
+      "total": 165000.06000000003,
+      "txn_date": "2026-12-02-05:00",
+      "date_filed": "2026-12-03",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1474167/000147793226007386/0001477932-26-007386-index.htm"
+    },
+    {
+      "ticker": "ADEA",
+      "company": "Adeia Inc.",
+      "cik": "0001803696",
+      "insider": "MOLONEY DANIEL M",
+      "title": "Director",
+      "shares": 10000.0,
+      "price": 16.27,
+      "total": 162700.0,
+      "txn_date": "2026-12-01",
+      "date_filed": "2026-12-03",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1803696/000119312526486933/0001193125-26-486933-index.htm"
+    },
+    {
+      "ticker": "GPRE",
+      "company": "Green Plains Inc.",
+      "cik": "0001309402",
+      "insider": "GRASSI CARL J.",
+      "title": "Director",
+      "shares": 10000.0,
+      "price": 11.69,
+      "total": 116900.0,
+      "txn_date": "2026-12-02",
+      "date_filed": "2026-12-03",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1810207/000162828026076934/0001628280-26-076934-index.htm"
+    },
+    {
+      "ticker": "BNGO",
+      "company": "Bionano Genomics, Inc.",
+      "cik": "0001411690",
+      "insider": "Luderer Albert",
+      "title": "Interim Chief Executive, Director",
+      "shares": 127439.0,
+      "price": 0.871,
+      "total": 110999.369,
+      "txn_date": "2026-12-01",
+      "date_filed": "2026-12-03",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1411690/000174682226000007/0001746822-26-000007-index.htm"
+    },
+    {
+      "ticker": "GPRE",
+      "company": "Green Plains Inc.",
+      "cik": "0001309402",
+      "insider": "Havasi Imre",
+      "title": "SVP Trading and Commercial Ops",
+      "shares": 8983.0,
+      "price": 11.74,
+      "total": 105460.42,
+      "txn_date": "2026-12-02",
+      "date_filed": "2026-12-03",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1309402/000162828026076933/0001628280-26-076933-index.htm"
+    }
+  ],
+  "cluster_tickers": {
+    "ABTC": [
+      "Busch Richard",
+      "Mateen Justin"
+    ],
+    "CGON": [
+      "Kalofonos Isabel",
+      "Kuan Arthur"
+    ],
+    "FIVN": [
+      "Mathradas Amit",
+      "Ramakrishna Sudhakar"
+    ],
+    "GPRE": [
+      "GRASSI CARL J.",
+      "Havasi Imre",
+      "Sweeney Patrick Francis"
+    ]
+  }
+}

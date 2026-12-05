@@ -250,5 +250,17 @@
     "filing_url": "https://www.sec.gov/Archives/edgar/data/1803696/000119312526486933/0001193125-26-486933-index.htm",
     "buy_order_id": "5822a340-4c96-4376-bc80-336165b0aaef",
     "stop_order_id": "26c52d45-dc87-4e9d-85ad-8ee2cc558126"
+  },
+  "HSIC": {
+    "entry_date": "2026-12-04",
+    "entry_price": 84.75,
+    "qty": 22,
+    "mode": "initial_stop",
+    "stop_price": 72.04,
+    "high_water_mark": 84.75,
+    "insider": "DANIEL WILLIAM K",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1190297/000119312526488362/0001193125-26-488362-index.htm",
+    "buy_order_id": "6f2c727f-6029-4e90-87cb-999fed704629",
+    "stop_order_id": null
   }
 }

@@ -589,3 +589,8 @@
 | 2026-12-03 | COSM | Siokas Grigorios |  |  |  | SKIPPED - market cap $17,187,169 < $1B | https://www.sec.gov/Archives/edgar/data/1474167/000147793226007386/0001477932-26-007386-index.htm |
 | 2026-12-03 | ADEA | MOLONEY DANIEL M | $15.94 | 121 sh ($1,929) | $13.55 | ENTRY | https://www.sec.gov/Archives/edgar/data/1803696/000119312526486933/0001193125-26-486933-index.htm |
 | 2026-12-03 | BNGO | Luderer Albert |  |  |  | SKIPPED - market cap $14,058,945 < $1B; avg volume 245,393 < 500K | https://www.sec.gov/Archives/edgar/data/1411690/000174682226000007/0001746822-26-000007-index.htm |
+| 2026-12-04 | HSIC | DANIEL WILLIAM K | $84.75 | 22 sh ($1,864) | $72.04 | ENTRY | https://www.sec.gov/Archives/edgar/data/1190297/000119312526488362/0001193125-26-488362-index.htm |
+| 2026-12-04 | PLBY | Docler Holding S.a r.l. |  |  |  | SKIPPED - market cap $143,088,839 < $1B | https://www.sec.gov/Archives/edgar/data/2044291/000101297526001142/0001012975-26-001142-index.htm |
+| 2026-12-04 | VANI | Williams Gregg |  |  |  | SKIPPED - market cap $112,754,195 < $1B; avg volume 315,186 < 500K | https://www.sec.gov/Archives/edgar/data/1266806/000175392626002340/0001753926-26-002340-index.htm |
+| 2026-12-04 | NTHI | Heshmatpour Amir F |  |  |  | SKIPPED - market cap $56,835,658 < $1B; avg volume 205,161 < 500K | https://www.sec.gov/Archives/edgar/data/1443035/000121390026126988/0001213900-26-126988-index.htm |
+| 2026-12-04 | NBBK | CAMPANELLI JOSEPH P |  |  |  | SKIPPED - market cap $915,806,441 < $1B; avg volume 253,291 < 500K | https://www.sec.gov/Archives/edgar/data/1222378/000110465926134740/0001104659-26-134740-index.htm |

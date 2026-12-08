@@ -594,3 +594,9 @@
 | 2026-12-04 | VANI | Williams Gregg |  |  |  | SKIPPED - market cap $112,754,195 < $1B; avg volume 315,186 < 500K | https://www.sec.gov/Archives/edgar/data/1266806/000175392626002340/0001753926-26-002340-index.htm |
 | 2026-12-04 | NTHI | Heshmatpour Amir F |  |  |  | SKIPPED - market cap $56,835,658 < $1B; avg volume 205,161 < 500K | https://www.sec.gov/Archives/edgar/data/1443035/000121390026126988/0001213900-26-126988-index.htm |
 | 2026-12-04 | NBBK | CAMPANELLI JOSEPH P |  |  |  | SKIPPED - market cap $915,806,441 < $1B; avg volume 253,291 < 500K | https://www.sec.gov/Archives/edgar/data/1222378/000110465926134740/0001104659-26-134740-index.htm |
+| 2026-12-08 | COHR | PAGLIUCA STEPHEN G | $190.61 | 10 sh | $224.25 | EXIT - stop filled at $224.25 (+17.6%) | https://www.sec.gov/Archives/edgar/data/820318/000089914026001411/0000899140-26-001411-index.htm |
+| 2026-12-08 | APLD | MILLER DOUGLAS S | $15.29 | 126 sh | $12.84 | EXIT - stop filled at $12.84 (-16.1%) | https://www.sec.gov/Archives/edgar/data/1144879/000162828026076532/0001628280-26-076532-index.htm |
+| 2026-12-04 | PLBY | Docler Holding S.a r.l. |  |  |  | SKIPPED - market cap $143,675,269 < $1B | https://www.sec.gov/Archives/edgar/data/2044291/000101297526001142/0001012975-26-001142-index.htm |
+| 2026-12-04 | VANI | Williams Gregg |  |  |  | SKIPPED - market cap $130,794,866 < $1B; avg volume 336,973 < 500K | https://www.sec.gov/Archives/edgar/data/1266806/000175392626002340/0001753926-26-002340-index.htm |
+| 2026-12-04 | NTHI | Heshmatpour Amir F |  |  |  | SKIPPED - market cap $66,644,858 < $1B; avg volume 202,293 < 500K | https://www.sec.gov/Archives/edgar/data/1443035/000121390026126988/0001213900-26-126988-index.htm |
+| 2026-12-04 | NBBK | CAMPANELLI JOSEPH P |  |  |  | SKIPPED - market cap $905,290,003 < $1B; avg volume 259,850 < 500K | https://www.sec.gov/Archives/edgar/data/1222378/000110465926134740/0001104659-26-134740-index.htm |

@@ -155,30 +155,6 @@
     "buy_order_id": "467fa9ff-0acb-4d5b-9056-06cf2cc52731",
     "stop_order_id": "76680d7c-ca6b-44a6-8435-c7c4951ddb98"
   },
-  "COHR": {
-    "entry_date": "2026-11-24",
-    "entry_price": 190.61,
-    "qty": 10,
-    "mode": "trailing",
-    "stop_price": 235.8,
-    "high_water_mark": 262.0,
-    "insider": "PAGLIUCA STEPHEN G",
-    "filing_url": "https://www.sec.gov/Archives/edgar/data/820318/000089914026001411/0000899140-26-001411-index.htm",
-    "buy_order_id": "73c4a268-95fa-4802-8bae-49bc1959bf59",
-    "stop_order_id": "4128d488-72f7-4349-a6b7-7519c788261d"
-  },
-  "APLD": {
-    "entry_date": "2026-12-01",
-    "entry_price": 15.295,
-    "qty": 126,
-    "mode": "initial_stop",
-    "stop_price": 13.0,
-    "high_water_mark": 15.295,
-    "insider": "MILLER DOUGLAS S",
-    "filing_url": "https://www.sec.gov/Archives/edgar/data/1144879/000162828026076532/0001628280-26-076532-index.htm",
-    "buy_order_id": "8d74d4d4-a865-4e04-84c5-a712e28872f7",
-    "stop_order_id": "c53e79e8-543d-42c5-9bfe-2d8af6bf7b97"
-  },
   "PLUG": {
     "entry_date": "2026-12-01",
     "entry_price": 1.16,
@@ -261,6 +237,6 @@
     "insider": "DANIEL WILLIAM K",
     "filing_url": "https://www.sec.gov/Archives/edgar/data/1190297/000119312526488362/0001193125-26-488362-index.htm",
     "buy_order_id": "6f2c727f-6029-4e90-87cb-999fed704629",
-    "stop_order_id": null
+    "stop_order_id": "5c4405f3-300b-461a-93a5-726703f77f4d"
   }
 }

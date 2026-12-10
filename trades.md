@@ -604,3 +604,7 @@
 | 2026-12-04 | VANI | Williams Gregg |  |  |  | SKIPPED - market cap $130,794,866 < $1B; avg volume 340,078 < 500K | https://www.sec.gov/Archives/edgar/data/1266806/000175392626002340/0001753926-26-002340-index.htm |
 | 2026-12-04 | NTHI | Heshmatpour Amir F |  |  |  | SKIPPED - market cap $66,644,858 < $1B; avg volume 203,830 < 500K | https://www.sec.gov/Archives/edgar/data/1443035/000121390026126988/0001213900-26-126988-index.htm |
 | 2026-12-04 | NBBK | CAMPANELLI JOSEPH P |  |  |  | SKIPPED - market cap $903,099,079 < $1B; avg volume 260,603 < 500K | https://www.sec.gov/Archives/edgar/data/1222378/000110465926134740/0001104659-26-134740-index.htm |
+| 2026-12-04 | PLBY | Docler Holding S.a r.l. |  |  |  | SKIPPED - market cap $160,681,730 < $1B | https://www.sec.gov/Archives/edgar/data/2044291/000101297526001142/0001012975-26-001142-index.htm |
+| 2026-12-04 | VANI | Williams Gregg |  |  |  | SKIPPED - market cap $130,794,866 < $1B; avg volume 336,320 < 500K | https://www.sec.gov/Archives/edgar/data/1266806/000175392626002340/0001753926-26-002340-index.htm |
+| 2026-12-04 | NTHI | Heshmatpour Amir F |  |  |  | SKIPPED - market cap $66,644,858 < $1B; avg volume 204,691 < 500K | https://www.sec.gov/Archives/edgar/data/1443035/000121390026126988/0001213900-26-126988-index.htm |
+| 2026-12-04 | NBBK | CAMPANELLI JOSEPH P |  |  |  | SKIPPED - market cap $903,099,079 < $1B; avg volume 250,268 < 500K | https://www.sec.gov/Archives/edgar/data/1222378/000110465926134740/0001104659-26-134740-index.htm |

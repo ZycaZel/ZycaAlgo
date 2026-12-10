@@ -6622,5 +6622,49 @@
     "stop": "",
     "event": "SKIPPED - market cap $903,099,079 < $1B; avg volume 260,603 < 500K",
     "filing_url": "https://www.sec.gov/Archives/edgar/data/1222378/000110465926134740/0001104659-26-134740-index.htm"
+  },
+  {
+    "timestamp": "2026-12-10T03:56:19.054548+00:00",
+    "date": "2026-12-04",
+    "ticker": "PLBY",
+    "insider": "Docler Holding S.a r.l.",
+    "entry": "",
+    "size": "",
+    "stop": "",
+    "event": "SKIPPED - market cap $160,681,730 < $1B",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/2044291/000101297526001142/0001012975-26-001142-index.htm"
+  },
+  {
+    "timestamp": "2026-12-10T03:56:20.323326+00:00",
+    "date": "2026-12-04",
+    "ticker": "VANI",
+    "insider": "Williams Gregg",
+    "entry": "",
+    "size": "",
+    "stop": "",
+    "event": "SKIPPED - market cap $130,794,866 < $1B; avg volume 336,320 < 500K",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1266806/000175392626002340/0001753926-26-002340-index.htm"
+  },
+  {
+    "timestamp": "2026-12-10T03:56:20.952787+00:00",
+    "date": "2026-12-04",
+    "ticker": "NTHI",
+    "insider": "Heshmatpour Amir F",
+    "entry": "",
+    "size": "",
+    "stop": "",
+    "event": "SKIPPED - market cap $66,644,858 < $1B; avg volume 204,691 < 500K",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1443035/000121390026126988/0001213900-26-126988-index.htm"
+  },
+  {
+    "timestamp": "2026-12-10T03:56:21.807023+00:00",
+    "date": "2026-12-04",
+    "ticker": "NBBK",
+    "insider": "CAMPANELLI JOSEPH P",
+    "entry": "",
+    "size": "",
+    "stop": "",
+    "event": "SKIPPED - market cap $903,099,079 < $1B; avg volume 250,268 < 500K",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1222378/000110465926134740/0001104659-26-134740-index.htm"
   }
 ]

@@ -389,7 +389,7 @@ class AmberApp(App):
         try:
             df = self._history(sym, 2.0)
         except Exception as e:  # noqa: BLE001
-            self.call_from_thread(view.note, f"{sym}: {e}")
+            self.call_from_thread(view.note, str(e))
             self.call_from_thread(self.status, f"GP {sym}: {e}", True)
             return
         mode = "DEMO DATA" if isinstance(self.src, DemoData) else ""
@@ -404,7 +404,7 @@ class AmberApp(App):
             df = self._history(sym, bt.YEARS + 1.2)
             res = bt.run(sym, df, fast, slow, crypto=is_crypto(sym))
         except Exception as e:  # noqa: BLE001
-            self.call_from_thread(view.note, f"{sym} BT failed: {e}")
+            self.call_from_thread(view.note, f"BT failed: {e}")
             self.call_from_thread(self.status, f"BT {sym}: {e}", True)
             return
         self.call_from_thread(view.show, res)
@@ -415,7 +415,7 @@ class AmberApp(App):
         try:
             q = self.src.markets()
         except Exception as e:  # noqa: BLE001
-            self.call_from_thread(self.status, f"world markets: {e}", True)
+            self.call_from_thread(self.status, str(e), True)
             return
         self.call_from_thread(self._fill_markets, q)
 
@@ -451,7 +451,7 @@ class AmberApp(App):
         try:
             items = self.src.news(sym)
         except Exception as e:  # noqa: BLE001
-            self.call_from_thread(self.status, f"news: {e}", True)
+            self.call_from_thread(self.status, str(e), True)
             return
         self.call_from_thread(self._fill_news, sym, items)
 

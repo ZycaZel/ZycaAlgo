@@ -1,4 +1,5 @@
 import argparse
+import contextlib
 import os
 import sys
 
@@ -11,12 +12,25 @@ def _load_openbb() -> None:
     allows on the main thread. The app's data workers run in background threads,
     so the import has to happen here first; later imports just reuse the module.
     """
+    import time
+
     if sys.stderr.isatty():  # never write to stdout: `textual serve` uses it
         print("Loading OpenBB… (first run builds it, can take a minute)", file=sys.stderr, flush=True)
-    try:
-        from openbb import obb  # noqa: F401
-    except Exception as e:  # noqa: BLE001 - the app shows the error in its status bar
-        print(f"OpenBB failed to load: {e}", file=sys.stderr, flush=True)
+    # `textual serve` starts one app process per browser tab/refresh, so two can try to
+    # build at once; OpenBB then refuses the second. Wait for the other build to finish.
+    deadline = time.monotonic() + 300
+    while True:
+        try:
+            # OpenBB prints build progress; keep stdout clean for `textual serve`'s protocol
+            with contextlib.redirect_stdout(sys.stderr):
+                from openbb import obb  # noqa: F401
+            return
+        except Exception as e:  # noqa: BLE001 - the app shows the error in its status bar
+            if "Another build process" in str(e) and time.monotonic() < deadline:
+                time.sleep(3)
+                continue
+            print(f"OpenBB failed to load: {e}", file=sys.stderr, flush=True)
+            return
 
 
 def main() -> None:

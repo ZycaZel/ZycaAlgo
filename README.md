@@ -22,6 +22,17 @@ amber --demo              # synthetic offline data — every number is FAKE, for
 textual serve "python -m amber"   # same app in your browser at http://localhost:8000
 ```
 
+On **Windows PowerShell** (5.1 has no `&&`; no need to activate the venv):
+
+```powershell
+git clone https://github.com/ZycaZel/amber-terminal
+cd amber-terminal
+python -m venv .venv
+.venv\Scripts\python -m pip install -e .
+.venv\Scripts\amber NVDA GP
+.venv\Scripts\textual serve ".venv\Scripts\python -m amber"
+```
+
 The first launch is slow (~30s) while OpenBB builds itself, and the first backtest
 takes ~20s while vectorbt compiles with numba. Both are cached afterwards.
 

@@ -36,22 +36,37 @@ python -m venv .venv
 The first launch is slow (~30s) while OpenBB builds itself, and the first backtest
 takes ~20s while vectorbt compiles with numba. Both are cached afterwards.
 
+## Layout
+
+Title bar · F-key bar · command line (shows the `obb…` call behind each command) · scrolling ticker tape, then a 3×3 grid:
+
+| | | |
+|---|---|---|
+| **Market monitor**: 12 world indices, colored last, sparkline | **Chart**: `GP` daily candles + SMA 50/200, or `GIP` intraday with VWAP | **Most active** watchlist by volume + **time & sales** (1-min bars) |
+| **Top news** (or SEC filings) | **FX · commodities · crypto** tiles | **US Treasury curve**, today vs 1M ago (or FRED macro / central banks) |
+| **Options chain**, nearest expiry (or **backtest**) | **Textual devtools**: widget tree + live event log of every data call | **Sector heatmap**: S&P 500 sector ETFs, sized by weight |
+
+…and a breaking-news crawl at the bottom. F2–F10 maximize a panel; ESC restores it.
+
 ## Commands
 
 | type | does |
 |---|---|
-| `NVDA GP` (or just `NVDA`) | daily candles + 50 / 200-day SMAs + volume |
-| `NVDA BT` | SMA-cross rule vs buy & hold, 10 years, params picked in-sample |
+| `NVDA GP` (or `NVDA`, or `NVDA US Equity GP`) | daily candles + 50 / 200-day SMAs + volume |
+| `NVDA GIP` | intraday 1-minute line with VWAP |
+| `NVDA BT` | SMA-cross rule vs buy & hold, 10 years, params picked in-sample (F10 to maximize) |
 | `NVDA BT 50 200` | same, with fixed averages |
-| `NVDA CN` | company news (ENTER on a headline opens it) |
-| `NVDA FIL` / `CF` | SEC EDGAR filings |
-| `BTC/USDT GP`, `ETH/USDT BT` | crypto from Binance via ccxt |
+| `NVDA OMON` | options chain, nearest expiry |
+| `NVDA CN` / `NVDA FIL` | company news (ENTER on a headline opens it) / SEC EDGAR filings |
+| `BTC-USD CRYPTO GIP`, `BTC/USDT GP` | crypto via Yahoo / via Binance (ccxt) |
 | `^GSPC GP`, `EURUSD=X GP`, `GC=F GP` | any Yahoo symbol |
-| `GP`, `BT`, `CN`, `FIL` alone | apply to the loaded security |
-| `WEI` · `N` · `ECO [SERIES…]` · `CB` · `HELP` · `Q` | world markets · market news · FRED macro · Fed/ECB/IMF · help · quit |
+| `GP`, `GIP`, `BT`, `OMON`, `CN`, `FIL` alone | apply to the loaded security |
+| `MON` · `N` · `RATES` · `ECO [SERIES…]` · `CB` · `HEAT` · `DEV` · `HELP` · `Q` | quotes · market news · Treasury curve · FRED macro · Fed/ECB/IMF · heatmap · devtools · help · quit |
 
-Bloomberg-style suffixes are ignored, so `NVDA US Equity GP` works too.
-↑/↓ recalls history, ESC returns to the command line, ENTER on a world-markets row charts it.
+↑/↓ recalls history, ENTER on a monitor or most-active row charts it.
+In `--demo` mode prices tick every second so the screen moves; every number there is synthetic.
+In live mode quotes and intraday refresh every 60 s (Yahoo has no free streaming), and
+"time & sales" shows 1-minute bars, not individual trades.
 
 ## Backtest rules (`amber/backtest.py`)
 
@@ -69,10 +84,10 @@ Bloomberg-style suffixes are ignored, so `NVDA US Equity GP` works too.
 
 | what | source | key |
 |---|---|---|
-| stocks, indices, FX, futures, news | Yahoo Finance via OpenBB (`openbb-yfinance`) | none |
+| stocks, indices, FX, futures, options, news | Yahoo Finance via OpenBB (`openbb-yfinance`) | none |
 | macro | FRED via OpenBB | free: `export FRED_API_KEY=…` ([get one](https://fred.stlouisfed.org/docs/api/api_key.html)) |
 | filings | SEC EDGAR via OpenBB | none |
 | crypto | Binance via ccxt | none — Binance blocks US IPs; use `AMBER_CRYPTO_EXCHANGE=binanceus` (or `kraken`, `coinbase`) |
-| central banks | Federal Reserve, ECB, IMF via OpenBB | none |
+| central banks, US Treasury curve | Federal Reserve (H.15), ECB, IMF via OpenBB | none |
 
 Not investment advice. Yahoo data is unofficial and can be delayed or patchy.

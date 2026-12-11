@@ -1,0 +1,73 @@
+Screen {
+    background: #000000;
+    color: #ffb000;
+}
+
+#topbar {
+    height: 1;
+    background: #140e00;
+}
+#brand { width: auto; background: #ffb000; color: #000000; text-style: bold; }
+#mode { width: auto; margin-left: 1; }
+#loaded { width: 1fr; margin-left: 1; }
+#clock { width: auto; color: #ffb000; }
+
+#cmd {
+    height: 3;
+    background: #000000;
+    color: #ffb000;
+    border: tall #ffb000;
+    padding: 0 1;
+    text-style: bold;
+}
+#cmd:focus { border: tall #ffd75f; background: #0d0900; }
+#cmd > .input--placeholder { color: #6b4a00; text-style: none; }
+#cmd > .input--cursor { background: #ffb000; color: #000000; }
+
+#grid {
+    layout: grid;
+    grid-size: 2 2;
+    grid-columns: 54 1fr;
+    grid-rows: 3fr 2fr;
+    height: 1fr;
+}
+
+.panel {
+    background: #000000;
+    border: solid #6b4a00;
+    border-title-color: #000000;
+    border-title-background: #ffb000;
+    border-title-style: bold;
+    border-subtitle-color: #8a5f00;
+    height: 100%;
+}
+.panel:focus-within { border: solid #ffb000; }
+
+ChartView, BacktestView { width: 100%; height: 100%; padding: 0 0; }
+
+DataTable {
+    background: #000000;
+    color: #ffb000;
+    height: 100%;
+    scrollbar-size-vertical: 1;
+}
+DataTable > .datatable--header { background: #140e00; color: #ffb000; text-style: bold; }
+DataTable > .datatable--cursor { background: #3a2800; color: #ffd75f; }
+DataTable:focus > .datatable--cursor { background: #ffb000; color: #000000; }
+DataTable > .datatable--hover { background: #1f1600; }
+
+#tabs { height: 1fr; background: #000000; }
+#tabs ContentSwitcher { height: 1fr; }
+TabPane { height: 1fr; padding: 0; background: #000000; }
+Tabs { background: #000000; }
+Tab { color: #8a5f00; padding: 0 1; }
+Tab.-active { color: #000000; background: #ffb000; text-style: bold; }
+Underline > .underline--bar { color: #ffb000; background: #140e00; }
+
+#help, #cb { padding: 0 1; color: #ffb000; }
+
+#status {
+    height: 1;
+    background: #140e00;
+    color: #ffb000;
+}

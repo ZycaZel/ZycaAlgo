@@ -61,6 +61,17 @@ This account is always paper-only. `scripts/trade_manager.py` hard-codes
   completely separate from the site's own demo account. No-op if the
   Supabase/encryption secrets aren't set.
 
+## Terminal (optional, runs on your computer)
+
+**`terminal/`** is a black-and-amber market terminal (OpenBB + Textual) for the shell or the
+browser: world markets, charts, news, options, Treasury curve, vectorbt backtests, and search by
+ticker or company name. It also shows this repo's data: `ZYCA` lists the latest insider-buy scan,
+`POS` the paper account's open positions with live P&L (click a row to chart it). It reads those
+files from GitHub, so the daily bot's results appear without a `git pull`.
+
+It is not part of the website (excluded in `.vercelignore`) or the scheduled jobs. Setup and
+commands: [terminal/README.md](terminal/README.md).
+
 ## One-time setup
 
 ### 1. Get your Alpaca paper API keys

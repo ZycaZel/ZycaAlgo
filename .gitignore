@@ -10,3 +10,8 @@ data/backtest/_quarters_cache/
 # Cached Yahoo price history for the technical filter study - rebuildable,
 # ~1500 files, no reason to version it.
 data/backtest/_price_cache/
+
+# terminal/ (local Python app)
+*.egg-info/
+.venv/
+.pytest_cache/

@@ -1,4 +1,4 @@
-# AMBER ▸ TERMINAL
+# AMBER ▸ TERMINAL (ZycaAlgo)
 
 A black-and-amber market terminal for the shell **and** the browser, built on
 [OpenBB](https://github.com/OpenBB-finance/OpenBB) + [Textual](https://github.com/Textualize/textual),
@@ -6,9 +6,13 @@ with honest [vectorbt](https://github.com/polakowo/vectorbt) backtests. Free dat
 
 ![demo screenshot (synthetic data)](docs/screenshot-demo.png)
 
+Part of [ZycaAlgo](../README.md): `ZYCA` shows the scanner's latest insider buys and `POS` the
+paper account's open positions with live P&L.
+
 ## Install
 
 ```bash
+cd terminal
 python -m venv .venv && source .venv/bin/activate
 pip install -e .          # openbb, openbb-yfinance, textual, textual-dev, vectorbt, ccxt
 ```
@@ -25,8 +29,8 @@ textual serve "python -m amber"   # same app in your browser at http://localhost
 On **Windows PowerShell** (5.1 has no `&&`; no need to activate the venv):
 
 ```powershell
-git clone https://github.com/ZycaZel/amber-terminal
-cd amber-terminal
+git clone https://github.com/ZycaZel/ZycaAlgo
+cd ZycaAlgo\terminal
 python -m venv .venv
 .venv\Scripts\python -m pip install -e .
 .venv\Scripts\amber NVDA GP
@@ -73,6 +77,7 @@ It switches on by itself when the window is small, so zooming the browser in (Ct
 | `BTC-USD CRYPTO GIP`, `BTC/USDT GP` | crypto via Yahoo / via Binance (ccxt) |
 | `^GSPC GP`, `EURUSD=X GP`, `GC=F GP` | any Yahoo symbol |
 | `GP`, `GIP`, `BT`, `OMON`, `CN`, `FIL` alone | apply to the loaded security |
+| `ZYCA` / `POS` | ZycaAlgo: latest insider-buy signals / paper positions with live P&L |
 | `MON` · `N` · `RATES` · `ECO [SERIES…]` · `CB` · `HEAT` · `DEV` · `HELP` · `Q` | quotes · market news · Treasury curve · FRED macro · Fed/ECB/IMF · heatmap · devtools · help · quit |
 
 ↑/↓ recalls history, ENTER on a monitor or most-active row charts it.

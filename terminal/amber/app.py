@@ -27,6 +27,7 @@ from . import chart
 from .chart import AMBER, AMBER_DIM, DOWN, UP, WHITE, fmt_price
 from .data import ACTIVE, MONITOR, SECTORS, TILES, DataError, DemoData, LiveData, is_crypto
 from .symbols import local_search, lookup, resolve
+from . import zyca
 
 AMBER_THEME = Theme(
     name="amber", primary="#ffb000", secondary="#ff8c00", accent="#ffb000",
@@ -39,13 +40,14 @@ LINK = "#6fa8ff"
 
 SECURITY_VERBS = {"GP", "GIP", "BT", "CN", "FIL", "CF", "DES", "OMON", "OPT"}
 GLOBAL_VERBS = {"WEI", "MON", "N", "TOP", "ECO", "FRED", "CB", "FED", "ECB", "IMF", "RATES", "GC",
-                "HEAT", "DEV", "HELP", "H", "?", "Q", "QUIT", "EXIT", "VIEW", "SIMPLE", "FULL"}
+                "HEAT", "DEV", "HELP", "H", "?", "Q", "QUIT", "EXIT", "VIEW", "SIMPLE", "FULL",
+                "ZYCA", "INS", "SIG", "POS", "PORT"}
 NOISE = {"US", "EQUITY", "<GO>", "GO", "CURNCY", "INDEX", "CRYPTO", "COMDTY"}
 
 # F-key -> (label, panel id)
 FKEYS = [("f1", "HELP", None), ("f2", "MON", "p-mon"), ("f3", "CHART", "p-chart"), ("f4", "NEWS", "p-news"),
          ("f5", "ECO", "p-rates"), ("f6", "OPT", "p-opt"), ("f7", "RATES", "p-rates"), ("f8", "HEAT", "p-heat"),
-         ("f9", "DEV", "p-dev"), ("f10", "BT", "p-opt")]
+         ("f9", "DEV", "p-dev"), ("f10", "BT", "p-opt"), ("f11", "ZYCA", "p-news")]
 
 HELP = """[b]SEARCH[/b]  type part of a ticker or a company name in the command line:
   [b]apple[/b] · [b]nvid[/b] · [b]kasikorn[/b] · [b]PTT[/b] · [b]bitcoin[/b] — suggestions drop down as you type
@@ -66,6 +68,8 @@ HELP = """[b]SEARCH[/b]  type part of a ticker or a company name in the command 
 
   [b]MON[/b] / WEI  refresh quotes     [b]N[/b] market news     [b]RATES[/b] Treasury curve
   [b]ECO[/b] [SERIES …] FRED macro (FRED_API_KEY)   [b]CB[/b] Fed · ECB · IMF   [b]HEAT[/b]  [b]DEV[/b]  [b]Q[/b] quit
+  [b]ZYCA[/b]  ZycaAlgo's latest insider-buy signals     [b]POS[/b]  ZycaAlgo paper positions, live P&L
+        (ENTER or click on a row charts that stock)
   [b]VIEW[/b]  switch between the simple 4-panel view and the full 9-panel view (or click it top-right)
 
 [b]KEYS[/b]  click a tab in the top bar, or F2–F10, to maximize a panel (again or ESC to restore)
@@ -399,6 +403,8 @@ class AmberApp(App):
                 with ContentSwitcher(initial="news", id="sw-news"):
                     yield DataTable(id="news", cursor_type="row", cell_padding=1, show_header=False)
                     yield DataTable(id="fil", cursor_type="row", cell_padding=1)
+                    yield DataTable(id="zyca", cursor_type="row", cell_padding=1)
+                    yield DataTable(id="pos", cursor_type="row", cell_padding=1)
             with Panel("FX · COMMODITIES · CRYPTO", id="p-tiles"):
                 yield Tiles(id="tiles")
             with Panel("US TREASURY CURVE", id="p-rates"):
@@ -452,7 +458,7 @@ class AmberApp(App):
         left = Text()
         for c in ("#ff5f56", "#ffbd2e", "#27c93f"):
             left.append("● ", style=c)
-        left.append("AMBER TERMINAL", style=f"bold {AMBER}")
+        left.append("ZYCAALGO · AMBER TERMINAL", style=f"bold {AMBER}")
         left.append(" · python -m amber · openbb data · textual ui  ", style=AMBER_DIM)
         left.append(f" {src} ", style=f"bold black on {DOWN if self.demo else UP}")
         right = Text(f"{where} · {utc:%H:%M:%S} UTC ", style=AMBER_DIM)
@@ -674,6 +680,10 @@ class AmberApp(App):
             return
         self.active_fkey = key
         self._render_fkeys()
+        if key == "f4":
+            self._q("#sw-news", ContentSwitcher).current = "news"
+        elif key == "f11":
+            self.execute("ZYCA")
         if key == "f5":
             self.execute("ECO")
         elif key == "f7":
@@ -841,6 +851,14 @@ class AmberApp(App):
             self.load_quotes()
         elif verb == "DEV":
             self.action_fkey("f9")
+        elif verb in ("ZYCA", "INS", "SIG"):
+            fk("f11")
+            self.set_hint("ZycaAlgo data/latest.json  (SEC Form 4 insider-buy scan)")
+            self.load_zyca()
+        elif verb in ("POS", "PORT"):
+            fk("f11")
+            self.set_hint("ZycaAlgo data/positions_state.json + live prices")
+            self.load_positions()
         elif verb in ("VIEW", "SIMPLE", "FULL"):
             if verb == "VIEW":
                 self.action_toggle_layout()
@@ -1104,8 +1122,10 @@ class AmberApp(App):
 
     @on(DataTable.RowSelected, "#mon")
     @on(DataTable.RowSelected, "#active")
+    @on(DataTable.RowSelected, "#zyca")
+    @on(DataTable.RowSelected, "#pos")
     def pick_symbol(self, ev: DataTable.RowSelected) -> None:
-        key = ev.row_key.value
+        key = (ev.row_key.value or "").split("#")[0]
         if key:
             self.execute(f"{key} GP")
 
@@ -1250,3 +1270,74 @@ class AmberApp(App):
                 tb.add_row(*[_fmt_cell(v) for v in row.values], style=WHITE)
             tables.append(tb)
         self.call_from_thread(self._q("#cb", Static).update, Group(*tables))
+
+    # ------------------------------------------------------------------ ZycaAlgo
+    @work(thread=True, exclusive=True, group="zyca")
+    def load_zyca(self) -> None:
+        try:
+            date, buys, clusters, src = self._call("ZycaAlgo latest.json", lambda: zyca.insider_buys(not self.demo))
+        except Exception as e:  # noqa: BLE001
+            self.call_from_thread(self.status, str(e), True)
+            return
+        self.call_from_thread(self._fill_zyca, date, buys, clusters, src)
+
+    def _fill_zyca(self, date: str, buys: pd.DataFrame, clusters: dict, src: str) -> None:
+        self._q("#sw-news", ContentSwitcher).current = "zyca"
+        panel = self._q("#p-news", Panel)
+        panel.set_title("ZYCAALGO · INSIDER BUYS", f"scan {date}")
+        panel.border_subtitle = f"{len(buys)} signals · from {src}"
+        t = self._q("#zyca", DataTable)
+        t.clear(columns=True)
+        for name, w in (("TICKER", 7), ("VALUE", 7), ("ROLE", 10), ("COMPANY", 18), ("INSIDER", 16), ("PX", 8), ("FILED", 10)):
+            t.add_column(name, width=w)
+        if buys.empty:
+            t.add_row(Text("no qualifying buys in the latest scan", style=MUTED), "", "", "", "", "", "")
+            return
+        for i, r in buys.iterrows():
+            tk = str(r.get("ticker", ""))
+            star = " ★" if tk in clusters else ""
+            t.add_row(Text(tk + star, style=f"bold {AMBER}"), _r("$" + chart._human(float(r.get("total") or 0)), UP),
+                      Text(str(r.get("title", "")), style=AMBER_DIM), Text(str(r.get("company", "")).title(), style=WHITE),
+                      Text(str(r.get("insider", "")).title(), style=MUTED), _r(fmt_price(float(r.get("price") or 0))),
+                      Text(str(r.get("date_filed", "")), style=MUTED), key=f"{tk}#{i}")
+        if clusters:
+            self.notify(f"Cluster buys (2+ insiders): {', '.join(clusters)}", title="ZycaAlgo", timeout=8)
+
+    @work(thread=True, exclusive=True, group="zyca")
+    def load_positions(self) -> None:
+        try:
+            pos, src = self._call("ZycaAlgo positions_state.json", lambda: zyca.positions(not self.demo))
+            # demo prices are synthetic, so they'd make the P&L meaningless: show positions without them
+            q = self._call("live prices for positions", lambda: self.src.quotes(list(pos["ticker"]))) \
+                if not pos.empty and not self.demo else pd.DataFrame()
+        except Exception as e:  # noqa: BLE001
+            self.call_from_thread(self.status, str(e), True)
+            return
+        self.call_from_thread(self._fill_positions, pos, q, src)
+
+    def _fill_positions(self, pos: pd.DataFrame, q: pd.DataFrame, src: str) -> None:
+        self._q("#sw-news", ContentSwitcher).current = "pos"
+        panel = self._q("#p-news", Panel)
+        panel.set_title("ZYCAALGO · PAPER POSITIONS", "no live prices in demo mode" if self.demo else "live P&L")
+        t = self._q("#pos", DataTable)
+        t.clear(columns=True)
+        for name, w in (("TICKER", 7), ("P&L", 7), ("LAST", 8), ("ENTRY", 8), ("STOP", 8), ("SINCE", 10), ("QTY", 5), ("MODE", 6)):
+            t.add_column(name, width=w)
+        total_cost = total_val = 0.0
+        for _, r in pos.iterrows():
+            tk = str(r["ticker"])
+            entry, qty = float(r.get("entry_price") or 0), float(r.get("qty") or 0)
+            last = float(q.loc[tk, "last"]) if tk in q.index else float("nan")
+            pnl = (last / entry - 1) * 100 if entry and math.isfinite(last) else float("nan")
+            if math.isfinite(last):
+                total_cost += entry * qty
+                total_val += last * qty
+            mode = str(r.get("mode", "")).replace("initial_stop", "stop").replace("trailing", "trail")
+            t.add_row(Text(tk, style=f"bold {AMBER}"),
+                      _r(f"{pnl:+.1f}%" if math.isfinite(pnl) else "–", UP if pnl >= 0 else DOWN),
+                      _r(fmt_price(last) if math.isfinite(last) else "–"), _r(fmt_price(entry)),
+                      _r(fmt_price(float(r.get("stop_price") or 0)), AMBER_DIM),
+                      Text(str(r.get("entry_date", "")), style=MUTED), _r(f"{qty:,.0f}"), Text(mode, style=MUTED), key=tk)
+        tot = (total_val / total_cost - 1) * 100 if total_cost else float("nan")
+        panel.border_subtitle = (f"{len(pos)} open · {tot:+.1f}% on cost · from {src}" if math.isfinite(tot)
+                                 else f"{len(pos)} open · from {src}")

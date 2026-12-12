@@ -18,12 +18,15 @@ from textual.containers import Container, Horizontal, Vertical, VerticalScroll
 from textual.screen import ModalScreen
 from textual.theme import Theme
 from textual.widget import Widget
-from textual.widgets import ContentSwitcher, DataTable, Input, RichLog, Static
+from rich.style import Style
+from textual.widgets import ContentSwitcher, DataTable, Input, OptionList, RichLog, Static
+from textual.widgets.option_list import Option
 
 from . import backtest as bt
 from . import chart
 from .chart import AMBER, AMBER_DIM, DOWN, UP, WHITE, fmt_price
 from .data import ACTIVE, MONITOR, SECTORS, TILES, DataError, DemoData, LiveData, is_crypto
+from .symbols import local_search, lookup, resolve
 
 AMBER_THEME = Theme(
     name="amber", primary="#ffb000", secondary="#ff8c00", accent="#ffb000",
@@ -31,11 +34,12 @@ AMBER_THEME = Theme(
     boost="#1a1200", warning="#ffd75f", error=DOWN, success=UP, dark=True,
 )
 GREEN_BG, RED_BG = "#0f3d22", "#4a1414"
-MUTED = "#6b4a00"
+MUTED = "#a07a3a"
+LINK = "#6fa8ff"
 
 SECURITY_VERBS = {"GP", "GIP", "BT", "CN", "FIL", "CF", "DES", "OMON", "OPT"}
 GLOBAL_VERBS = {"WEI", "MON", "N", "TOP", "ECO", "FRED", "CB", "FED", "ECB", "IMF", "RATES", "GC",
-                "HEAT", "DEV", "HELP", "H", "?", "Q", "QUIT", "EXIT"}
+                "HEAT", "DEV", "HELP", "H", "?", "Q", "QUIT", "EXIT", "VIEW", "SIMPLE", "FULL"}
 NOISE = {"US", "EQUITY", "<GO>", "GO", "CURNCY", "INDEX", "CRYPTO", "COMDTY"}
 
 # F-key -> (label, panel id)
@@ -43,7 +47,12 @@ FKEYS = [("f1", "HELP", None), ("f2", "MON", "p-mon"), ("f3", "CHART", "p-chart"
          ("f5", "ECO", "p-rates"), ("f6", "OPT", "p-opt"), ("f7", "RATES", "p-rates"), ("f8", "HEAT", "p-heat"),
          ("f9", "DEV", "p-dev"), ("f10", "BT", "p-opt")]
 
-HELP = """[b]COMMANDS[/b]  type, then ENTER (case-insensitive; "US EQUITY", "CRYPTO", "<GO>" are ignored)
+HELP = """[b]SEARCH[/b]  type part of a ticker or a company name in the command line:
+  [b]apple[/b] · [b]nvid[/b] · [b]kasikorn[/b] · [b]PTT[/b] · [b]bitcoin[/b] — suggestions drop down as you type
+  ↓/↑ to pick, ENTER or TAB to load it (or click it). ENTER on a name like "apple" loads AAPL.
+  Loading a stock updates the chart, time & sales, its news and its options together.
+
+[b]COMMANDS[/b]  type, then ENTER (case-insensitive; "US EQUITY", "CRYPTO", "<GO>" are ignored)
 
   [b]NVDA GP[/b]             daily candles + 50 / 200-day averages (NVDA alone = GP)
   [b]NVDA GIP[/b]            intraday 1-minute chart with VWAP
@@ -57,8 +66,11 @@ HELP = """[b]COMMANDS[/b]  type, then ENTER (case-insensitive; "US EQUITY", "CRY
 
   [b]MON[/b] / WEI  refresh quotes     [b]N[/b] market news     [b]RATES[/b] Treasury curve
   [b]ECO[/b] [SERIES …] FRED macro (FRED_API_KEY)   [b]CB[/b] Fed · ECB · IMF   [b]HEAT[/b]  [b]DEV[/b]  [b]Q[/b] quit
+  [b]VIEW[/b]  switch between the simple 4-panel view and the full 9-panel view (or click it top-right)
 
-[b]KEYS[/b]  F2–F10 maximize a panel (again or ESC to restore) · ↑/↓ command history
+[b]KEYS[/b]  click a tab in the top bar, or F2–F10, to maximize a panel (again or ESC to restore)
+      in the browser F1/F3/F5/F6 are browser shortcuts (F5 reloads!) — click the tabs instead
+      ↑/↓ command history
       ESC back to the command line · ENTER on a row: monitor/most-active → chart, news → open
 """
 
@@ -85,7 +97,8 @@ class Panel(Container):
 
 
 class CommandLine(Input):
-    BINDINGS = [Binding("up", "hist(-1)", show=False), Binding("down", "hist(1)", show=False)]
+    BINDINGS = [Binding("up", "hist(-1)", show=False), Binding("down", "hist(1)", show=False),
+                Binding("tab", "complete", show=False)]
 
     def __init__(self, **kw) -> None:
         super().__init__(**kw)
@@ -105,7 +118,12 @@ class CommandLine(Input):
             self.stale = False
         await super()._on_key(event)
 
+    def action_complete(self) -> None:
+        self.app.suggest_accept()
+
     def action_hist(self, step: int) -> None:
+        if self.app.suggest_move(step):
+            return
         if not self.history:
             return
         self.pos = max(0, min(len(self.history), self.pos + step))
@@ -351,6 +369,11 @@ class AmberApp(App):
         self._updates: dict[str, int] = {}
         self._tns_symbol: str | None = None
         self._tns_rows: list = []
+        self._sugg: list[tuple[str, str, str]] = []
+        self._sugg_query = ""
+        self._sugg_nav = False
+        self._names: dict[str, str] = {}
+        self._layout_forced: str | None = None
 
     # ------------------------------------------------------------------ layout
     def compose(self) -> ComposeResult:
@@ -358,7 +381,7 @@ class AmberApp(App):
         yield Static("", id="fkeys")
         with Horizontal(id="cmdrow"):
             yield Static(">", id="prompt")
-            yield CommandLine(id="cmd", placeholder="NVDA US EQUITY GP   ·   NVDA GIP   ·   NVDA BT   ·   NVDA OMON   ·   HELP")
+            yield CommandLine(id="cmd", placeholder="Search a stock: ticker or company name (apple, NVDA, PTT, bitcoin) then ENTER · HELP")
             yield Static(" GO ", id="go")
             yield Static("", id="hint")
         yield Crawl(id="tape")
@@ -395,12 +418,13 @@ class AmberApp(App):
             with Panel("SECTOR HEATMAP", "S&P 500 sector ETFs", id="p-heat"):
                 yield Heatmap(id="heat")
         yield Crawl(prefix=Text(" BREAKING ", style=f"bold black on {DOWN}") + Text("  "), id="breaking")
+        yield OptionList(id="suggest")
 
     def on_mount(self) -> None:
         self.register_theme(AMBER_THEME)
         self.theme = "amber"
         self.set_interval(1, self._tick)
-        self.set_interval(0.15, self._scroll)
+        self.set_interval(0.25, self._scroll)
         if self.demo:
             self.set_interval(1.0, self._demo_ticks)
         self._tick()
@@ -409,6 +433,7 @@ class AmberApp(App):
         self.log_event("App mounted", "app")
         self._q("#p-opt").border_subtitle = self.SUBTITLES["opt"]
         self._q("#p-rates").border_subtitle = self.SUBTITLES["curve"]
+        self._auto_layout()
         self.boot()
 
     # ------------------------------------------------------------------ chrome
@@ -440,15 +465,20 @@ class AmberApp(App):
         t = Text(" ")
         for k, label, _ in FKEYS:
             on = k == self.active_fkey
-            t.append(f" {k.upper()} {label} ", style=f"bold black on {AMBER}" if on else f"{AMBER_DIM} on #140e00")
+            look = Style.parse(f"bold black on {AMBER}" if on else f"{AMBER_DIM} on #1f1600")
+            t.append(f" {k.upper()} {label} ", style=look + Style.from_meta({"@click": f"app.fkey('{k}')"}))
             t.append(" ")
-        right = Text("Ctrl+Q quit · ESC restore ", style=MUTED)
+        simple = self._q("#grid").has_class("simple")
+        right = Text()
+        right.append(" ▦ FULL VIEW " if simple else " ◧ SIMPLE VIEW ",
+                     style=Style.parse(f"bold black on {AMBER_DIM}") + Style.from_meta({"@click": "app.toggle_layout"}))
+        right.append("  ESC restore ", style=MUTED)
         pad = max(1, self.size.width - len(t.plain) - len(right.plain))
         self._q("#fkeys", Static).update(t + Text(" " * pad) + right)
 
     def set_hint(self, s: str) -> None:
         self.hint = s
-        self._q("#hint", Static).update(Text(s, style="#3a7bd5", justify="right", no_wrap=True,
+        self._q("#hint", Static).update(Text(s, style=LINK, justify="right", no_wrap=True,
                                                     overflow="ellipsis"))
 
     def _scroll(self) -> None:
@@ -486,7 +516,147 @@ class AmberApp(App):
         t.append("└─ Crawl #breaking", style=AMBER_DIM)
         dom.update(t)
 
+    # ------------------------------------------------------------------ layout: simple / full
+    def _set_layout(self, simple: bool) -> None:
+        grid = self._q("#grid")
+        if grid.has_class("simple") != simple:
+            grid.set_class(simple, "simple")
+            self._render_fkeys()
+
+    def _auto_layout(self) -> None:
+        if self._layout_forced is None:
+            self._set_layout(self.size.width < 160 or self.size.height < 42)
+
+    def on_resize(self, event) -> None:
+        if self.is_running:
+            self._auto_layout()
+            self._render_fkeys()
+
+    def action_toggle_layout(self) -> None:
+        simple = not self._q("#grid").has_class("simple")
+        self._layout_forced = "simple" if simple else "full"
+        self._set_layout(simple)
+        self.call_after_refresh(self._q("#cmd").focus)
+
+    # ------------------------------------------------------------------ search suggestions
+    def _suggest_row(self, sym: str, name: str, kind: str) -> Text:
+        t = Text(no_wrap=True, overflow="ellipsis")
+        t.append(f"{sym:<11}", style=f"bold {AMBER}")
+        t.append(f"{name[:40]:<41}", style=WHITE)
+        t.append(kind, style=MUTED)
+        return t
+
+    def _show_suggestions(self, items: list[tuple[str, str, str]], header: str | None = None) -> None:
+        ol = self._q("#suggest", OptionList)
+        self._sugg = items
+        self._sugg_nav = False
+        ol.clear_options()
+        if not items and not header:
+            ol.display = False
+            return
+        if header:
+            ol.add_option(Option(Text(header, style=f"bold {DOWN}"), disabled=True))
+        for sym, name, kind in items:
+            self._names.setdefault(sym.upper(), name)
+            ol.add_option(Option(self._suggest_row(sym, name, kind), id=sym))
+        ol.add_option(Option(Text("↓↑ select · ENTER/TAB load · ESC close · searching Yahoo…" if not self.demo
+                                  else "↓↑ select · ENTER/TAB load · ESC close", style=MUTED), disabled=True))
+        ol.highlighted = None
+        ol.display = True
+
+    def hide_suggestions(self) -> None:
+        self._q("#suggest", OptionList).display = False
+        self._sugg, self._sugg_nav = [], False
+
+    @on(Input.Changed, "#cmd")
+    def cmd_changed(self, ev: Input.Changed) -> None:
+        q = ev.value.strip()
+        toks = q.upper().split()
+        if not q or toks[0] in GLOBAL_VERBS or toks[0] in SECURITY_VERBS or len(toks) > 1 and toks[-1] in SECURITY_VERBS \
+                or (len(toks) > 1 and toks[1] in SECURITY_VERBS):
+            self.hide_suggestions()
+            return
+        self._sugg_query = q
+        self._show_suggestions(local_search(q, 8))
+        if not self.demo and len(q) >= 2:
+            self.search_live(q)
+
+    @work(thread=True, exclusive=True, group="search")
+    def search_live(self, q: str) -> None:
+        time.sleep(0.35)  # debounce: only search once typing pauses
+        if q != self._sugg_query:
+            return
+        try:
+            live = self.src.search(q, 10)
+        except Exception:  # noqa: BLE001
+            live = []
+        if q != self._sugg_query:
+            return
+        merged = list(local_search(q, 8))
+        seen = {s.upper() for s, _, _ in merged}
+        merged += [x for x in live if x[0].upper() not in seen]
+        self.call_from_thread(self._show_live, q, merged[:10])
+
+    def _show_live(self, q: str, items) -> None:
+        if q == self._sugg_query and self._q("#suggest", OptionList).display and not self._sugg_nav:
+            self._show_suggestions(items)
+
+    def suggest_move(self, step: int) -> bool:
+        ol = self._q("#suggest", OptionList)
+        if not ol.display or not self._sugg:
+            return False
+        first = 1 if ol.get_option_at_index(0).disabled else 0
+        cur = ol.highlighted
+        cur = first if cur is None else max(first, min(first + len(self._sugg) - 1, cur + step))
+        ol.highlighted = cur
+        self._sugg_nav = True
+        return True
+
+    def _highlighted_symbol(self) -> str | None:
+        ol = self._q("#suggest", OptionList)
+        if ol.display and ol.highlighted is not None:
+            opt = ol.get_option_at_index(ol.highlighted)
+            return opt.id
+        return None
+
+    def suggest_accept(self) -> None:
+        sym = self._highlighted_symbol() or (self._sugg[0][0] if self._sugg else None)
+        if sym:
+            self._load_from_search(sym)
+
+    def _load_from_search(self, sym: str) -> None:
+        self.hide_suggestions()
+        cmd = f"{sym} GP"
+        self._show_cmd(cmd)
+        self.execute(cmd)
+        self.call_after_refresh(self._q("#cmd").focus)
+
+    @on(OptionList.OptionSelected, "#suggest")
+    def suggestion_clicked(self, ev: OptionList.OptionSelected) -> None:
+        if ev.option.id:
+            self._load_from_search(ev.option.id)
+
+    def _did_you_mean(self, sym: str) -> None:
+        self.did_you_mean(sym)
+
+    @work(thread=True, exclusive=True, group="search")
+    def did_you_mean(self, sym: str) -> None:
+        items = local_search(sym, 8)
+        if not self.demo:
+            try:
+                live = self.src.search(sym, 8)
+                seen = {s.upper() for s, _, _ in items}
+                items += [x for x in live if x[0].upper() not in seen]
+            except Exception:  # noqa: BLE001
+                pass
+        items = [x for x in items if x[0].upper() != sym.upper()][:8]
+        if items:
+            self.call_from_thread(self._show_suggestions, items, f"No data for '{sym}'. Did you mean:")
+
     def action_escape(self) -> None:
+        if self._q("#suggest", OptionList).display:
+            self.hide_suggestions()
+            return
         if isinstance(self.screen, HelpScreen):
             self.pop_screen()
             return
@@ -589,12 +759,35 @@ class AmberApp(App):
     @on(Input.Submitted, "#cmd")
     def submitted(self, ev: Input.Submitted) -> None:
         raw = ev.value.strip()
+        picked = self._highlighted_symbol() if self._sugg_nav else None
+        if picked:
+            self._load_from_search(picked)
+            return
+        raw = self._resolve_input(raw)
+        self.hide_suggestions()
         cmd: CommandLine = self._q("#cmd", CommandLine)
         cmd.remember(raw)
         if raw:
             cmd.value = raw.upper()
             cmd.cursor_position = len(cmd.value)
             self.execute(raw)
+
+    def _resolve_input(self, raw: str) -> str:
+        """'apple' -> 'AAPL GP', 'bank of america bt' -> 'BAC BT', 'ptt' -> 'PTT.BK GP'; commands pass through."""
+        toks = raw.split()
+        if not toks or toks[0].upper() in GLOBAL_VERBS or toks[0].upper() in SECURITY_VERBS:
+            return raw
+        cut = next((i for i, t in enumerate(toks) if i > 0 and t.upper() in SECURITY_VERBS), len(toks))
+        words = [t for t in toks[:cut] if t.upper() not in NOISE] or toks[:1]
+        query, tail = " ".join(words), toks[cut:]
+        results = self._sugg if self._sugg and query.lower() == self._sugg_query.lower() else local_search(query, 8)
+        sym = resolve(query, results)
+        if sym is None:
+            if len(words) == 1:
+                return raw
+            sym = results[0][0] if results else words[0]
+        self.log_event(f"search '{query}' → {sym}", "key")
+        return " ".join([sym, *(tail or ["GP"])])
 
     def execute(self, raw: str) -> None:
         toks = [t for i, t in enumerate(raw.upper().split()) if i == 0 or t not in NOISE]
@@ -648,6 +841,12 @@ class AmberApp(App):
             self.load_quotes()
         elif verb == "DEV":
             self.action_fkey("f9")
+        elif verb in ("VIEW", "SIMPLE", "FULL"):
+            if verb == "VIEW":
+                self.action_toggle_layout()
+            else:
+                self._layout_forced = verb.lower()
+                self._set_layout(verb == "SIMPLE")
         elif verb in ("GP", "GIP", "DES"):
             fk("f3")
             self.set_security(sym)
@@ -657,6 +856,11 @@ class AmberApp(App):
                           else f"obb.yfinance.equity.price.historical('{sym}', interval='{interval}')")
             self.load_chart(sym, kind)
             self.load_tns(sym)
+            if sym != getattr(self, "_screen_symbol", None):  # whole screen follows the stock
+                self._screen_symbol = sym
+                self.load_news(sym)
+                if not is_crypto(sym) and not sym.endswith("-USD") and "=" not in sym and not sym.startswith("^"):
+                    self.load_options(sym)
         elif verb == "BT":
             fk("f10")
             self.set_security(sym)
@@ -717,13 +921,16 @@ class AmberApp(App):
             else:
                 df = self._history(sym, 2.0)
         except Exception as e:  # noqa: BLE001
-            self.call_from_thread(view.note, str(e))
+            self.call_from_thread(view.note, f"{e}\n\nCheck the symbol: type part of the company name to search.")
             self.call_from_thread(self.status, f"{kind} {sym}: {e}", True)
+            self.call_from_thread(self._did_you_mean, sym)
             return
         mode = "DEMO DATA" if self.demo else ""
         region = "CRYPTO" if is_crypto(sym) or sym.endswith("-USD") else "US"
         label = "INTRADAY · 1m" if kind == "GIP" else "DAILY · SMA 50/200"
-        self.call_from_thread(panel.set_title, f"{sym} {region}", label)
+        known = lookup(sym)
+        name = self._names.get(sym.upper()) or (known[1] if known else "")
+        self.call_from_thread(panel.set_title, f"{sym}" + (f"  {name}" if name else f" {region}"), label)
         self.call_from_thread(setattr, panel, "border_subtitle", f"ChartView · {len(df)} bars")
         self.call_from_thread(view.show, sym, df, kind, mode)
         self.call_from_thread(self.bump, "chart")
@@ -926,7 +1133,7 @@ class AmberApp(App):
         for i, h in enumerate(items):
             when = f"{h.when.astimezone():%H:%M}" if h.when else ""
             src = "".join(w[0] for w in (h.source or "?").split())[:3].upper() if h.source else ""
-            t.add_row(Text(when, style=MUTED), Text(f"{i + 1:>2}) {h.title}", style=WHITE if i % 3 else f"bold {AMBER}"),
+            t.add_row(Text(when, style=MUTED), Text(h.title, style=WHITE),
                       Text(src, style=MUTED), key=str(i))
             if h.url:
                 self._news_urls[str(i)] = h.url

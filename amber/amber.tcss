@@ -7,10 +7,10 @@ Screen {
 #titlebar { height: 1; background: #0a0700; }
 #fkeys { height: 1; background: #000000; }
 
-#cmdrow { height: 1; background: #000000; margin-top: 1; }
+#cmdrow { height: 1; background: #120d00; margin-top: 1; }
 #prompt { width: 2; color: #ffb000; text-style: bold; padding-left: 1; }
 #cmd {
-    width: 44;
+    width: 3fr;
     height: 1;
     border: none;
     padding: 0 1;
@@ -18,12 +18,12 @@ Screen {
     color: #ffffff;
     text-style: bold;
 }
-#cmd:focus { border: none; background: #0a0700; }
-#cmd > .input--placeholder { color: #5a3e00; text-style: none; }
+#cmd:focus { border: none; background: #1f1600; }
+#cmd > .input--placeholder { color: #a07a3a; text-style: none; }
 #cmd > .input--cursor { background: #ffb000; color: #000000; }
 #cmd > .input--selection { background: #3a2800; }
 #go { width: 4; background: #ffb000; color: #000000; text-style: bold; }
-#hint { width: 1fr; padding-right: 1; }
+#hint { width: 2fr; padding-right: 1; }
 
 #tape { height: 1; margin-top: 1; background: #000000; }
 #breaking { height: 1; background: #0a0700; }
@@ -41,10 +41,10 @@ Screen {
 
 .panel {
     background: #000000;
-    border: round #4a3300;
+    border: round #7a5a1a;
     border-title-color: #ffb000;
     border-title-align: left;
-    border-subtitle-color: #5a3e00;
+    border-subtitle-color: #a07a3a;
     border-subtitle-align: right;
     height: 100%;
     padding: 0 1;
@@ -60,7 +60,7 @@ DataTable {
     scrollbar-size-vertical: 1;
     scrollbar-size-horizontal: 0;
 }
-DataTable > .datatable--header { background: #000000; color: #6b4a00; text-style: none; }
+DataTable > .datatable--header { background: #000000; color: #c8902a; text-style: bold; }
 DataTable > .datatable--cursor { background: #000000; }
 DataTable:focus > .datatable--cursor { background: #3a2800; }
 DataTable > .datatable--hover { background: #140e00; }
@@ -71,14 +71,15 @@ DataTable > .datatable--hover { background: #140e00; }
 
 ContentSwitcher { height: 100%; }
 
-#dom { width: 34; height: 100%; color: #8a5f00; }
+#dom { width: 34; height: 100%; color: #c8902a; }
 #events { width: 1fr; height: 100%; background: #000000; scrollbar-size-vertical: 1; }
 
 #cb { padding: 0 1; color: #ffb000; }
 
 HelpScreen { align: center middle; background: #000000 70%; }
 #helpbox {
-    width: 96;
+    width: 112;
+    max-width: 96%;
     height: auto;
     max-height: 90%;
     border: round #ffb000;
@@ -87,3 +88,25 @@ HelpScreen { align: center middle; background: #000000 70%; }
 }
 
 Toast { background: #140e00; color: #ffb000; }
+
+/* simple view: monitor + big chart on top, news + options/backtest below */
+#grid.simple { grid-size: 2 2; grid-columns: 72 1fr; grid-rows: 3fr 2fr; }
+#grid.simple #p-active, #grid.simple #p-tiles, #grid.simple #p-rates,
+#grid.simple #p-dev, #grid.simple #p-heat { display: none; }
+
+/* search suggestions drop down under the command line */
+#suggest {
+    layer: overlay;
+    dock: top;
+    margin: 4 0 0 3;
+    width: 96;
+    max-width: 90%;
+    height: auto;
+    max-height: 14;
+    display: none;
+    background: #0d0900;
+    border: round #ffb000;
+    padding: 0 1;
+}
+#suggest > .option-list--option-highlighted { background: #ffb000; color: #000000; }
+#suggest > .option-list--option-hover { background: #2a1d00; }

@@ -36,7 +36,15 @@ python -m venv .venv
 The first launch is slow (~30s) while OpenBB builds itself, and the first backtest
 takes ~20s while vectorbt compiles with numba. Both are cached afterwards.
 
+## Search
+
+Type part of a ticker **or a company name** in the command line: `apple`, `nvid`, `kasikorn`, `PTT`, `bitcoin`.
+Suggestions drop down instantly (built-in list of ~200 popular symbols, incl. Thai SET stocks) and then from a
+live Yahoo search for anything else. ↓/↑ to pick, ENTER or TAB to load, or click. ENTER on a name like `apple`
+loads AAPL; `bank of america bt` backtests BAC. Loading a stock updates the chart, time & sales, its news and its options.
+
 ## Layout
+
 
 Title bar · F-key bar · command line (shows the `obb…` call behind each command) · scrolling ticker tape, then a 3×3 grid:
 
@@ -46,7 +54,11 @@ Title bar · F-key bar · command line (shows the `obb…` call behind each comm
 | **Top news** (or SEC filings) | **FX · commodities · crypto** tiles | **US Treasury curve**, today vs 1M ago (or FRED macro / central banks) |
 | **Options chain**, nearest expiry (or **backtest**) | **Textual devtools**: widget tree + live event log of every data call | **Sector heatmap**: S&P 500 sector ETFs, sized by weight |
 
-…and a breaking-news crawl at the bottom. F2–F10 maximize a panel; ESC restores it.
+…and a breaking-news crawl at the bottom. Click a tab in the top bar (or F2–F10) to maximize a panel; ESC restores it.
+In the browser use the tabs: F5 reloads the page and F1/F3/F6 are browser shortcuts.
+
+**Simple view**: click **◧ SIMPLE VIEW** (top right) or type `VIEW` for 4 big panels: monitor, chart, news, options/backtest.
+It switches on by itself when the window is small, so zooming the browser in (Ctrl +) gives you bigger text that still fits.
 
 ## Commands
 

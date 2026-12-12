@@ -233,6 +233,21 @@ class LiveData:
             raise DataError("quotes: no data returned")
         return pd.DataFrame(out).set_index("symbol")
 
+    # ---- symbol search (any Yahoo-listed security, by ticker or company name)
+    def search(self, query: str, limit: int = 10) -> list[tuple[str, str, str]]:
+        try:
+            df = self.obb.yfinance.search(query=query, limit=limit).to_df().reset_index()
+        except Exception as e:  # noqa: BLE001
+            raise DataError(f"search '{query}': {e}") from e
+        out = []
+        for _, r in df.iterrows():
+            sym = str(r.get("symbol") or "").strip()
+            if not sym:
+                continue
+            kind = " · ".join(str(x) for x in (r.get("exchange"), r.get("asset_type")) if x and str(x) != "nan")
+            out.append((sym, str(r.get("name") or r.get("description") or ""), kind))
+        return out
+
     # ---- news
     def news(self, symbol: str | None) -> list[Headline]:
         query = symbol or "SPY,QQQ,DIA"
@@ -397,6 +412,10 @@ class DemoData:
 
     def warm_up(self) -> None:
         pass
+
+    def search(self, query: str, limit: int = 10) -> list[tuple[str, str, str]]:
+        from .symbols import local_search
+        return local_search(query, limit)
 
     def history(self, symbol: str, years: float = 2.0) -> pd.DataFrame:
         per_year = 365 if is_crypto(symbol) else 252

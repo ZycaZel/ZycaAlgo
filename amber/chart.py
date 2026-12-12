@@ -8,8 +8,8 @@ import pandas as pd
 from rich.text import Text
 
 AMBER = "#ffb000"
-AMBER_DIM = "#8a5f00"
-GRID = "#2a1d00"
+AMBER_DIM = "#c8902a"
+GRID = "#3a2a10"
 UP = "#00d75f"
 DOWN = "#ff3b3b"
 MA_FAST = "#00afff"

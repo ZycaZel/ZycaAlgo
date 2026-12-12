@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "amber-terminal"
+version = "0.1.0"
+description = "Black & amber market terminal on OpenBB + Textual, with honest vectorbt backtests"
+requires-python = ">=3.10"
+dependencies = ["openbb>=5.0", "openbb-yfinance>=2.1", "textual>=8.0", "textual-dev>=1.8", "vectorbt>=1.2", "ccxt>=4.5"]
+
+[project.scripts]
+amber = "amber.__main__:main"
+
+[tool.setuptools]
+packages = ["amber"]
+
+[tool.setuptools.package-data]
+amber = ["*.tcss"]

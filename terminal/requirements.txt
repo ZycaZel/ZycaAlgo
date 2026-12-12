@@ -1,0 +1,6 @@
+openbb>=5.0
+openbb-yfinance>=2.1
+textual>=8.0
+textual-dev>=1.8
+vectorbt>=1.2
+ccxt>=4.5

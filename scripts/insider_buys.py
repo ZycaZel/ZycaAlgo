@@ -151,9 +151,50 @@ def quarter_for(date):
     return (date.month - 1) // 3 + 1
 
 
-def daily_index_url(date):
+def daily_index_url(date, name="form", ext="idx"):
     return (f"{BASE}/Archives/edgar/daily-index/{date.year}/"
-            f"QTR{quarter_for(date)}/form.{date.strftime('%Y%m%d')}.idx")
+            f"QTR{quarter_for(date)}/{name}.{date.strftime('%Y%m%d')}.{ext}")
+
+
+def parse_index_json(text):
+    """The JSON daily index (index.YYYYMMDD.json): a list of
+    {cik, companyName, formType, dateFiled, fileName, url}, one per filing.
+    Returns rows in the same shape parse_form_idx produces."""
+    try:
+        entries = json.loads(text)
+    except ValueError:
+        return []
+    if not isinstance(entries, list):
+        return []
+    rows = []
+    for e in entries:
+        if not isinstance(e, dict) or not e.get("fileName"):
+            continue
+        rows.append({
+            "form_type": str(e.get("formType", "")).strip(),
+            "company": str(e.get("companyName", "")).strip(),
+            "cik": str(e.get("cik", "")).strip(),
+            "date_filed": str(e.get("dateFiled", "")).strip(),
+            "file_name": str(e["fileName"]).strip(),
+        })
+    return rows
+
+
+# Daily index files to try, in order. From 7 December 2026 SEC stopped
+# publishing form.YYYYMMDD.idx (and master/crawler) and now publishes only
+# company.YYYYMMDD.idx and index.YYYYMMDD.json. The JSON one is structured, so
+# it comes first; form.idx stays as a fallback for older dates and in case it
+# returns. Each source returns the same rows, so nothing downstream changes.
+INDEX_SOURCES = [
+    ("index", "json", parse_index_json),
+    ("form", "idx", lambda text: parse_form_idx(text)),
+]
+
+# A run normally reads yesterday's index (today's isn't published until the
+# day closes). Anything older means the newest days are missing - which is
+# exactly how SEC's file change went unnoticed for three days, while the
+# scanner quietly re-read 4 December's index.
+STALE_INDEX_DAYS = 4
 
 
 def parse_form_idx(text):
@@ -205,33 +246,49 @@ def parse_form_idx(text):
 
 def find_most_recent_available_index(date, max_days_back=7):
     """Steps backward from `date` (skipping weekends) until it finds a
-    daily-index file SEC has actually published. SEC's archive returns 403
-    (not 404) for a date that hasn't been generated yet, e.g. because it's
-    still the current trading day and the day hasn't closed out."""
+    daily-index file SEC has actually published, trying each of
+    INDEX_SOURCES for a day before moving to the day before. SEC's archive
+    returns 403 (not 404) for a file that doesn't exist, e.g. because it's
+    still the current trading day and the day hasn't closed out.
+
+    Returns (date, rows, file name) or (None, None, None)."""
     candidate = date
     for _ in range(max_days_back):
         if candidate.weekday() < 5:  # Mon-Fri only
-            url = daily_index_url(candidate)
-            text = fetch(url, missing_codes=(403, 404))
-            if text:
-                return candidate, text
+            for name, ext, parse in INDEX_SOURCES:
+                url = daily_index_url(candidate, name, ext)
+                text = fetch(url, missing_codes=(403, 404))
+                if not text:
+                    continue
+                rows = parse(text)
+                if rows:
+                    return candidate, rows, url.rsplit("/", 1)[-1]
+                # Published but unreadable: say so rather than treat it as
+                # missing, or a format change would look like a quiet day.
+                print(f"  [warn] {url} was served but no filings could be "
+                      f"read from it - has SEC changed its format?")
         candidate = candidate - timedelta(days=1)
-    return None, None
+    return None, None, None
 
 
 def get_form4_filings_for_day(date):
     """Returns a list of dicts, one per Form 4 filing, with an index-page URL."""
     print(f"Looking for the most recent published daily index at/before "
           f"{date.strftime('%Y-%m-%d')}...")
-    actual_date, text = find_most_recent_available_index(date)
+    actual_date, rows, source = find_most_recent_available_index(date)
 
     filings = []
-    if text:
+    if rows:
+        print(f"Using {source}.")
         if actual_date.date() != date.date():
             print(f"Note: SEC hasn't published a daily index for "
                   f"{date.strftime('%Y-%m-%d')} yet. Using the most recent "
                   f"available trading day instead: {actual_date.strftime('%Y-%m-%d')}.")
-        rows = parse_form_idx(text)
+        age = (date.date() - actual_date.date()).days
+        if age > STALE_INDEX_DAYS:
+            print(f"  [warn] the newest daily index SEC has is {age} days old "
+                  f"({actual_date.strftime('%Y-%m-%d')}). The days in between "
+                  f"are missing - check SEC's daily-index folder.")
         seen_accessions = set()
         for row in rows:
             if row["form_type"] != "4":
@@ -646,8 +703,15 @@ def main():
 
     filings, run_date = get_form4_filings_for_day(run_date)
     if not filings:
-        print("No Form 4 filings found for this date.")
-        return
+        # A trading day always has Form 4 filings, and the index lookup
+        # already steps back over weekends and holidays. So none at all means
+        # SEC's files couldn't be read. Fail here, with the reason, rather
+        # than exit cleanly and leave the next workflow step to crash on a
+        # missing file (which is how this looked from 11 to 14 December).
+        print("ERROR: no Form 4 filings found - no SEC daily index could be "
+              "read for the past week and the live feed returned none. SEC may "
+              "have changed its daily-index files; see daily_index_url().")
+        sys.exit(1)
 
     qualifying_buys = []
     total = len(filings)

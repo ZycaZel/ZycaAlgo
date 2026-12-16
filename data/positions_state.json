@@ -15,13 +15,13 @@
     "entry_date": "2026-10-01",
     "entry_price": 38.52,
     "qty": 50,
-    "mode": "initial_stop",
-    "stop_price": 32.74,
-    "high_water_mark": 38.52,
+    "mode": "trailing",
+    "stop_price": 46.33,
+    "high_water_mark": 51.4788,
     "insider": "MORTIMER IAN",
     "filing_url": "https://www.sec.gov/Archives/edgar/data/1619961/000119312526409999/0001193125-26-409999-index.htm",
     "buy_order_id": "40eb80eb-7450-4789-9122-b0e38f857e29",
-    "stop_order_id": "c61811d6-d9de-4d66-95bc-4c5ead1a5e91"
+    "stop_order_id": "c4c8ddc4-f73f-4794-b43c-714c6b42f67c"
   },
   "AVO": {
     "entry_date": "2026-10-13",
@@ -119,18 +119,6 @@
     "buy_order_id": "467fa9ff-0acb-4d5b-9056-06cf2cc52731",
     "stop_order_id": "76680d7c-ca6b-44a6-8435-c7c4951ddb98"
   },
-  "PLUG": {
-    "entry_date": "2026-12-01",
-    "entry_price": 1.16,
-    "qty": 1674,
-    "mode": "initial_stop",
-    "stop_price": 0.99,
-    "high_water_mark": 1.16,
-    "insider": "Crespo Jose Luis",
-    "filing_url": "https://www.sec.gov/Archives/edgar/data/1893770/000110465926133110/0001104659-26-133110-index.htm",
-    "buy_order_id": "574df33a-e430-44ba-8b51-4b30418bc4be",
-    "stop_order_id": "50d46f55-dd54-4f67-a1a1-15818281ee89"
-  },
   "TRMD": {
     "entry_date": "2026-12-01",
     "entry_price": 35.41,
@@ -189,6 +177,6 @@
     "insider": "ANGEL STEPHEN F",
     "filing_url": "https://www.sec.gov/Archives/edgar/data/1190775/000162828026079346/0001628280-26-079346-index.htm",
     "buy_order_id": "1ce2d1ee-52f9-4ea5-aa08-411e50bab273",
-    "stop_order_id": null
+    "stop_order_id": "e4b0d422-e5d5-45b6-a7ee-b5de9111720e"
   }
 }

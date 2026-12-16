@@ -6820,5 +6820,104 @@
     "stop": "",
     "event": "SKIPPED - market cap $16,221,695 < $1B; avg volume 22,976 < 500K",
     "filing_url": "https://www.sec.gov/Archives/edgar/data/798528/000119312526497439/0001193125-26-497439-index.htm"
+  },
+  {
+    "timestamp": "2026-12-16T18:38:02.065381+00:00",
+    "date": "2026-12-16",
+    "ticker": "PLUG",
+    "insider": "Crespo Jose Luis",
+    "entry": "$1.16",
+    "size": "1674 sh",
+    "stop": "$0.99",
+    "event": "EXIT - stop filled at $0.99 (-14.8%)",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1893770/000110465926133110/0001104659-26-133110-index.htm"
+  },
+  {
+    "timestamp": "2026-12-16T18:38:03.951937+00:00",
+    "date": "2026-12-15",
+    "ticker": "PROK",
+    "insider": "Legorreta Pablo G.",
+    "entry": "",
+    "size": "",
+    "stop": "",
+    "event": "SKIPPED - market cap unknown (no shares-outstanding data)",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1507678/000119312526497465/0001193125-26-497465-index.htm"
+  },
+  {
+    "timestamp": "2026-12-16T18:38:04.792569+00:00",
+    "date": "2026-12-15",
+    "ticker": "HOOD",
+    "insider": "Malka Meyer",
+    "entry": "",
+    "size": "",
+    "stop": "",
+    "event": "SKIPPED - market cap unknown (no shares-outstanding data)",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1571355/000110465926137350/0001104659-26-137350-index.htm"
+  },
+  {
+    "timestamp": "2026-12-16T18:38:06.061791+00:00",
+    "date": "2026-12-15",
+    "ticker": "ILPT",
+    "insider": "PORTNOY ADAM D.",
+    "entry": "",
+    "size": "",
+    "stop": "",
+    "event": "SKIPPED - market cap $395,198,697 < $1B; avg volume 437,556 < 500K",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1273871/000110465926137464/0001104659-26-137464-index.htm"
+  },
+  {
+    "timestamp": "2026-12-16T18:38:07.105977+00:00",
+    "date": "2026-12-15",
+    "ticker": "CHMG",
+    "insider": "STREETER JEFFREY B",
+    "entry": "",
+    "size": "",
+    "stop": "",
+    "event": "SKIPPED - market cap $335,547,771 < $1B; avg volume 46,158 < 500K",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/763563/000173248526000004/0001732485-26-000004-index.htm"
+  },
+  {
+    "timestamp": "2026-12-16T18:38:08.041997+00:00",
+    "date": "2026-12-15",
+    "ticker": "SEVN",
+    "insider": "PORTNOY ADAM D.",
+    "entry": "",
+    "size": "",
+    "stop": "",
+    "event": "SKIPPED - market cap $153,389,148 < $1B; avg volume 109,858 < 500K",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1273871/000110465926137462/0001104659-26-137462-index.htm"
+  },
+  {
+    "timestamp": "2026-12-16T18:38:08.807978+00:00",
+    "date": "2026-12-15",
+    "ticker": "ONEW",
+    "insider": "Singleton Philip Austin Jr.",
+    "entry": "",
+    "size": "",
+    "stop": "",
+    "event": "SKIPPED - market cap unknown (no shares-outstanding data); avg volume 160,536 < 500K",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1772921/000177292126000088/0001772921-26-000088-index.htm"
+  },
+  {
+    "timestamp": "2026-12-16T18:38:09.519962+00:00",
+    "date": "2026-12-15",
+    "ticker": "VOGX",
+    "insider": "Toombs Kenneth John",
+    "entry": "",
+    "size": "",
+    "stop": "",
+    "event": "SKIPPED - market cap $191,779,173 < $1B; avg volume 115,150 < 500K",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1903784/000118518526006051/0001185185-26-006051-index.htm"
+  },
+  {
+    "timestamp": "2026-12-16T18:38:10.483453+00:00",
+    "date": "2026-12-15",
+    "ticker": "AOMC",
+    "insider": "Justh Mark B",
+    "entry": "",
+    "size": "",
+    "stop": "",
+    "event": "SKIPPED - market cap $16,221,695 < $1B; avg volume 22,976 < 500K",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/798528/000119312526497439/0001193125-26-497439-index.htm"
   }
 ]

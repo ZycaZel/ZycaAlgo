@@ -631,3 +631,20 @@
 | 2026-12-15 | ONEW | Singleton Philip Austin Jr. |  |  |  | SKIPPED - market cap unknown (no shares-outstanding data); avg volume 160,536 < 500K | https://www.sec.gov/Archives/edgar/data/1772921/000177292126000088/0001772921-26-000088-index.htm |
 | 2026-12-15 | VOGX | Toombs Kenneth John |  |  |  | SKIPPED - market cap $191,779,173 < $1B; avg volume 115,150 < 500K | https://www.sec.gov/Archives/edgar/data/1903784/000118518526006051/0001185185-26-006051-index.htm |
 | 2026-12-15 | AOMC | Justh Mark B |  |  |  | SKIPPED - market cap $16,221,695 < $1B; avg volume 22,976 < 500K | https://www.sec.gov/Archives/edgar/data/798528/000119312526497439/0001193125-26-497439-index.htm |
+| 2026-12-16 | TMC | Hess Michael Bernard |  |  |  | SKIPPED - market cap $926,712,200 < $1B | https://www.sec.gov/Archives/edgar/data/1798562/000162828026079828/0001628280-26-079828-index.htm |
+| 2026-12-16 | NKLR | NINENG S.R.L. |  |  |  | SKIPPED - market cap $159,205,025 < $1B; avg volume 369,649 < 500K | https://www.sec.gov/Archives/edgar/data/2067627/000121390026130211/0001213900-26-130211-index.htm |
+| 2026-12-16 | RBCAA | TRAGER STEVE |  |  |  | SKIPPED - market cap unknown (no shares-outstanding data); avg volume 87,232 < 500K | https://www.sec.gov/Archives/edgar/data/921557/000107858726000002/0001078587-26-000002-index.htm |
+| 2026-12-16 | LOBO | Xu Huajian |  |  |  | SKIPPED - market cap $9,607,372 < $1B; avg volume 47,215 < 500K | https://www.sec.gov/Archives/edgar/data/1846554/000149315226057100/0001493152-26-057100-index.htm |
+| 2026-12-16 | APA | Joung Chansoo | $38.88 | 49 sh ($1,905) | $33.05 | ENTRY | https://www.sec.gov/Archives/edgar/data/1355799/000135579926000010/0001355799-26-000010-index.htm |
+| 2026-12-16 | NXGL | Kieser Brian Joseph |  |  |  | SKIPPED - market cap $1,624,419 < $1B; avg volume 24,228 < 500K | https://www.sec.gov/Archives/edgar/data/1468929/000149315226057031/0001493152-26-057031-index.htm |
+| 2026-12-16 | OPEN | Nejatian Kasra |  |  |  | SKIPPED - market cap $948,843,697 < $1B | https://www.sec.gov/Archives/edgar/data/1801169/000196272926000010/0001962729-26-000010-index.htm |
+| 2026-12-16 | LFMD | Schreiber Justin |  |  |  | SKIPPED - market cap $81,684,185 < $1B | https://www.sec.gov/Archives/edgar/data/948320/000091228226001676/0000912282-26-001676-index.htm |
+| 2026-12-16 | NTRS | SMITH DAVID BYRON JR | $153.93 | 12 sh ($1,847) | $130.84 | ENTRY | https://www.sec.gov/Archives/edgar/data/73124/000147866926000024/0001478669-26-000024-index.htm |
+| 2026-12-16 | ABSI | VAN HOUTEN FRANS | $7.96 | 243 sh ($1,935) | $6.77 | ENTRY | https://www.sec.gov/Archives/edgar/data/1672688/000167268826000160/0001672688-26-000160-index.htm |
+| 2026-12-16 | KDP | Newlands William A | $32.42 | 59 sh ($1,913) | $27.56 | ENTRY | https://www.sec.gov/Archives/edgar/data/1418135/000153137626000015/0001531376-26-000015-index.htm |
+| 2026-12-16 | VANI | Williams Gregg |  |  |  | SKIPPED - market cap $118,617,413 < $1B; avg volume 345,346 < 500K | https://www.sec.gov/Archives/edgar/data/1266806/000175392626002433/0001753926-26-002433-index.htm |
+| 2026-12-16 | ATEC | Pelizzon David R | $7.74 | 250 sh ($1,934) | $6.57 | ENTRY | https://www.sec.gov/Archives/edgar/data/1350653/000171921726000004/0001719217-26-000004-index.htm |
+| 2026-12-16 | KLXE | Edmonds Franklin S. Jr. |  |  |  | SKIPPED - market cap $90,208,648 < $1B; avg volume 414,469 < 500K | https://www.sec.gov/Archives/edgar/data/1738827/000184521626000012/0001845216-26-000012-index.htm |
+| 2026-12-16 | INTR | Horacio Stel Santiago |  |  |  | SKIPPED - market cap $910,659,333 < $1B | https://www.sec.gov/Archives/edgar/data/1864163/000207097926000314/0002070979-26-000314-index.htm |
+| 2026-12-16 | LX | Xiao Wenjie |  |  |  | SKIPPED - market cap unknown (no shares-outstanding data) | https://www.sec.gov/Archives/edgar/data/1708259/000119312526499433/0001193125-26-499433-index.htm |
+| 2026-12-16 | BUSE | Jensen Karen M | $24.47 | 79 sh ($1,933) | $20.80 | ENTRY | https://www.sec.gov/Archives/edgar/data/314489/000031448926000090/0000314489-26-000090-index.htm |

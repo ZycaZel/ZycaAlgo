@@ -16,12 +16,12 @@
     "entry_price": 38.52,
     "qty": 50,
     "mode": "trailing",
-    "stop_price": 46.33,
-    "high_water_mark": 51.4788,
+    "stop_price": 49.16,
+    "high_water_mark": 54.62,
     "insider": "MORTIMER IAN",
     "filing_url": "https://www.sec.gov/Archives/edgar/data/1619961/000119312526409999/0001193125-26-409999-index.htm",
     "buy_order_id": "40eb80eb-7450-4789-9122-b0e38f857e29",
-    "stop_order_id": "c4c8ddc4-f73f-4794-b43c-714c6b42f67c"
+    "stop_order_id": "d4bc1586-0832-44ab-9629-88700b18bdca"
   },
   "AVO": {
     "entry_date": "2026-10-13",
@@ -75,13 +75,13 @@
     "entry_date": "2026-11-16",
     "entry_price": 17.365,
     "qty": 110,
-    "mode": "initial_stop",
-    "stop_price": 14.76,
-    "high_water_mark": 17.365,
+    "mode": "trailing",
+    "stop_price": 18.11,
+    "high_water_mark": 20.1175,
     "insider": "Kennedy Joseph Jude",
     "filing_url": "https://www.sec.gov/Archives/edgar/data/1806159/000131472726000106/0001314727-26-000106-index.htm",
     "buy_order_id": "6ab99551-b2b5-409e-a528-eb1ea0abec35",
-    "stop_order_id": "5ccbaa88-4949-4dba-b019-4bf9f8c6836f"
+    "stop_order_id": "9b6b11df-55aa-47ec-a749-f28f4569d903"
   },
   "SKYD": {
     "entry_date": "2026-11-16",
@@ -178,5 +178,77 @@
     "filing_url": "https://www.sec.gov/Archives/edgar/data/1190775/000162828026079346/0001628280-26-079346-index.htm",
     "buy_order_id": "1ce2d1ee-52f9-4ea5-aa08-411e50bab273",
     "stop_order_id": "e4b0d422-e5d5-45b6-a7ee-b5de9111720e"
+  },
+  "APA": {
+    "entry_date": "2026-12-16",
+    "entry_price": 38.88,
+    "qty": 49,
+    "mode": "initial_stop",
+    "stop_price": 33.05,
+    "high_water_mark": 38.88,
+    "insider": "Joung Chansoo",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1355799/000135579926000010/0001355799-26-000010-index.htm",
+    "buy_order_id": "455948ea-f6d8-400f-b872-cf2bc3bf6030",
+    "stop_order_id": "5df50390-2a0e-419c-a8ef-af237c6be68c"
+  },
+  "NTRS": {
+    "entry_date": "2026-12-16",
+    "entry_price": 153.925,
+    "qty": 12,
+    "mode": "initial_stop",
+    "stop_price": 130.84,
+    "high_water_mark": 153.925,
+    "insider": "SMITH DAVID BYRON JR",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/73124/000147866926000024/0001478669-26-000024-index.htm",
+    "buy_order_id": "cabe0b0f-c54d-442b-852d-fb98ecbf9fb1",
+    "stop_order_id": "479e99e2-f643-47ce-8686-5d3291161c6d"
+  },
+  "ABSI": {
+    "entry_date": "2026-12-16",
+    "entry_price": 7.965,
+    "qty": 243,
+    "mode": "initial_stop",
+    "stop_price": 6.77,
+    "high_water_mark": 7.965,
+    "insider": "VAN HOUTEN FRANS",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1672688/000167268826000160/0001672688-26-000160-index.htm",
+    "buy_order_id": "4cacaa2a-afc7-4a43-830d-f4a1e432f4d8",
+    "stop_order_id": "f6e9c063-47e2-494d-a2b9-3d16d81483ed"
+  },
+  "KDP": {
+    "entry_date": "2026-12-16",
+    "entry_price": 32.425,
+    "qty": 59,
+    "mode": "initial_stop",
+    "stop_price": 27.56,
+    "high_water_mark": 32.425,
+    "insider": "Newlands William A",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1418135/000153137626000015/0001531376-26-000015-index.htm",
+    "buy_order_id": "835d4159-2416-41b6-a22f-222e7c7c2ad1",
+    "stop_order_id": "92f97bed-aa28-4fd6-8d6f-dc72230538e6"
+  },
+  "ATEC": {
+    "entry_date": "2026-12-16",
+    "entry_price": 7.735,
+    "qty": 250,
+    "mode": "initial_stop",
+    "stop_price": 6.57,
+    "high_water_mark": 7.735,
+    "insider": "Pelizzon David R",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1350653/000171921726000004/0001719217-26-000004-index.htm",
+    "buy_order_id": "1f08110b-0046-47a9-89ce-18563347649c",
+    "stop_order_id": "c1cd98b3-50c6-492e-8e85-746d08042aca"
+  },
+  "BUSE": {
+    "entry_date": "2026-12-16",
+    "entry_price": 24.47,
+    "qty": 79,
+    "mode": "initial_stop",
+    "stop_price": 20.8,
+    "high_water_mark": 24.47,
+    "insider": "Jensen Karen M",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/314489/000031448926000090/0000314489-26-000090-index.htm",
+    "buy_order_id": "c019e318-cc6d-4bdc-98d9-4404036e6c11",
+    "stop_order_id": "f9d07be7-5526-4f35-ba61-f9f154759cde"
   }
 }

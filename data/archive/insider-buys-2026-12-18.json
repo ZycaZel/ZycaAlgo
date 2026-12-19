@@ -1,0 +1,132 @@
+{
+  "date": "2026-12-18",
+  "qualifying_buys": [
+    {
+      "ticker": "BBCI",
+      "company": "Bradbury Capital Inc.",
+      "cik": "0001986694",
+      "insider": "LOO SEE YUEN",
+      "title": "Chief Executive Officer, Director",
+      "shares": 166666.0,
+      "price": 3.0,
+      "total": 499998.0,
+      "txn_date": "2026-12-18",
+      "date_filed": "2026-12-18",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1986694/000149315226057312/0001493152-26-057312-index.htm"
+    },
+    {
+      "ticker": "IESC",
+      "company": "IES Holdings, Inc.",
+      "cik": "0001048268",
+      "insider": "Fouts John Louis",
+      "title": "Director",
+      "shares": 2500.0,
+      "price": 177.98,
+      "total": 444950.0,
+      "txn_date": "2026-12-16",
+      "date_filed": "2026-12-18",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1048268/000203945426000009/0002039454-26-000009-index.htm"
+    },
+    {
+      "ticker": "LX",
+      "company": "LexinFintech Holdings Ltd.",
+      "cik": "0001708259",
+      "insider": "Xiao Wenjie",
+      "title": "Chief Executive Officer, Director",
+      "shares": 350000.0,
+      "price": 0.922,
+      "total": 322700.0,
+      "txn_date": "2026-12-16",
+      "date_filed": "2026-12-18",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1708259/000119312526503318/0001193125-26-503318-index.htm"
+    },
+    {
+      "ticker": "ELUT",
+      "company": "ELUTIA INC.",
+      "cik": "0001708527",
+      "insider": "RAKIN KEVIN",
+      "title": "Director",
+      "shares": 300000.0,
+      "price": 1.07,
+      "total": 321000.0,
+      "txn_date": "2026-12-17",
+      "date_filed": "2026-12-18",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1184421/000110465926139192/0001104659-26-139192-index.htm"
+    },
+    {
+      "ticker": "LIS",
+      "company": "LIS Technologies Inc",
+      "cik": "0001973276",
+      "insider": "Liebenberg Christo Johannes",
+      "title": "President",
+      "shares": 41000.0,
+      "price": 6.0,
+      "total": 246000.0,
+      "txn_date": "2026-12-17",
+      "date_filed": "2026-12-18",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1973276/000149315226057295/0001493152-26-057295-index.htm"
+    },
+    {
+      "ticker": "LIS",
+      "company": "LIS Technologies Inc",
+      "cik": "0001973276",
+      "insider": "Yu Jiang",
+      "title": "CEO and Chairman, Director",
+      "shares": 41000.0,
+      "price": 6.0,
+      "total": 246000.0,
+      "txn_date": "2026-12-17",
+      "date_filed": "2026-12-18",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1973276/000149315226057296/0001493152-26-057296-index.htm"
+    },
+    {
+      "ticker": "TLSI",
+      "company": "TriSalus Life Sciences, Inc.",
+      "cik": "0001826667",
+      "insider": "Stansky Michael P",
+      "title": "Director",
+      "shares": 100000.0,
+      "price": 2.14,
+      "total": 214000.0,
+      "txn_date": "2026-12-16",
+      "date_filed": "2026-12-18",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1424204/000162828026080377/0001628280-26-080377-index.htm"
+    },
+    {
+      "ticker": "LX",
+      "company": "LexinFintech Holdings Ltd.",
+      "cik": "0001708259",
+      "insider": "Xiao Wenjie",
+      "title": "Chief Executive Officer, Director",
+      "shares": 147788.0,
+      "price": 0.959,
+      "total": 141728.69199999998,
+      "txn_date": "2026-12-17",
+      "date_filed": "2026-12-18",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1708259/000119312526503318/0001193125-26-503318-index.htm"
+    },
+    {
+      "ticker": "TLSI",
+      "company": "TriSalus Life Sciences, Inc.",
+      "cik": "0001826667",
+      "insider": "Stansky Michael P",
+      "title": "Director",
+      "shares": 50000.0,
+      "price": 2.15,
+      "total": 107500.0,
+      "txn_date": "2026-12-18",
+      "date_filed": "2026-12-18",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1424204/000162828026080377/0001628280-26-080377-index.htm"
+    }
+  ],
+  "cluster_tickers": {
+    "IESC": [
+      "Fouts John Louis",
+      "Gendell David B."
+    ],
+    "LIS": [
+      "Liebenberg Christo Johannes",
+      "Yu Jiang"
+    ]
+  }
+}

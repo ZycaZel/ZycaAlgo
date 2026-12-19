@@ -648,3 +648,9 @@
 | 2026-12-16 | INTR | Horacio Stel Santiago |  |  |  | SKIPPED - market cap $910,659,333 < $1B | https://www.sec.gov/Archives/edgar/data/1864163/000207097926000314/0002070979-26-000314-index.htm |
 | 2026-12-16 | LX | Xiao Wenjie |  |  |  | SKIPPED - market cap unknown (no shares-outstanding data) | https://www.sec.gov/Archives/edgar/data/1708259/000119312526499433/0001193125-26-499433-index.htm |
 | 2026-12-16 | BUSE | Jensen Karen M | $24.47 | 79 sh ($1,933) | $20.80 | ENTRY | https://www.sec.gov/Archives/edgar/data/314489/000031448926000090/0000314489-26-000090-index.htm |
+| 2026-12-18 | IESC | Fouts John Louis | $184.02 | 10 sh ($1,840) | $156.42 | ENTRY | https://www.sec.gov/Archives/edgar/data/1048268/000203945426000009/0002039454-26-000009-index.htm |
+| 2026-12-18 | LIS | Liebenberg Christo Johannes |  |  |  | SKIPPED - market cap unknown (no shares-outstanding data) | https://www.sec.gov/Archives/edgar/data/1973276/000149315226057295/0001493152-26-057295-index.htm |
+| 2026-12-18 | BBCI | LOO SEE YUEN |  |  |  | SKIPPED - market cap unknown (no shares-outstanding data); avg volume 169,905 < 500K | https://www.sec.gov/Archives/edgar/data/1986694/000149315226057312/0001493152-26-057312-index.htm |
+| 2026-12-18 | LX | Xiao Wenjie |  |  |  | SKIPPED - market cap unknown (no shares-outstanding data) | https://www.sec.gov/Archives/edgar/data/1708259/000119312526503318/0001193125-26-503318-index.htm |
+| 2026-12-18 | ELUT | RAKIN KEVIN |  |  |  | SKIPPED - market cap unknown (no shares-outstanding data); avg volume 101,969 < 500K | https://www.sec.gov/Archives/edgar/data/1184421/000110465926139192/0001104659-26-139192-index.htm |
+| 2026-12-18 | TLSI | Stansky Michael P |  |  |  | SKIPPED - market cap $127,717,000 < $1B; avg volume 436,384 < 500K | https://www.sec.gov/Archives/edgar/data/1424204/000162828026080377/0001628280-26-080377-index.htm |

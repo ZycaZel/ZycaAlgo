@@ -7106,5 +7106,71 @@
     "stop": "$20.80",
     "event": "ENTRY",
     "filing_url": "https://www.sec.gov/Archives/edgar/data/314489/000031448926000090/0000314489-26-000090-index.htm"
+  },
+  {
+    "timestamp": "2026-12-19T13:47:51.580888+00:00",
+    "date": "2026-12-18",
+    "ticker": "IESC",
+    "insider": "Fouts John Louis",
+    "entry": "$184.02",
+    "size": "10 sh ($1,840)",
+    "stop": "$156.42",
+    "event": "ENTRY",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1048268/000203945426000009/0002039454-26-000009-index.htm"
+  },
+  {
+    "timestamp": "2026-12-19T13:47:51.944101+00:00",
+    "date": "2026-12-18",
+    "ticker": "LIS",
+    "insider": "Liebenberg Christo Johannes",
+    "entry": "",
+    "size": "",
+    "stop": "",
+    "event": "SKIPPED - market cap unknown (no shares-outstanding data)",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1973276/000149315226057295/0001493152-26-057295-index.htm"
+  },
+  {
+    "timestamp": "2026-12-19T13:47:52.331165+00:00",
+    "date": "2026-12-18",
+    "ticker": "BBCI",
+    "insider": "LOO SEE YUEN",
+    "entry": "",
+    "size": "",
+    "stop": "",
+    "event": "SKIPPED - market cap unknown (no shares-outstanding data); avg volume 169,905 < 500K",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1986694/000149315226057312/0001493152-26-057312-index.htm"
+  },
+  {
+    "timestamp": "2026-12-19T13:47:52.779585+00:00",
+    "date": "2026-12-18",
+    "ticker": "LX",
+    "insider": "Xiao Wenjie",
+    "entry": "",
+    "size": "",
+    "stop": "",
+    "event": "SKIPPED - market cap unknown (no shares-outstanding data)",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1708259/000119312526503318/0001193125-26-503318-index.htm"
+  },
+  {
+    "timestamp": "2026-12-19T13:47:53.257253+00:00",
+    "date": "2026-12-18",
+    "ticker": "ELUT",
+    "insider": "RAKIN KEVIN",
+    "entry": "",
+    "size": "",
+    "stop": "",
+    "event": "SKIPPED - market cap unknown (no shares-outstanding data); avg volume 101,969 < 500K",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1184421/000110465926139192/0001104659-26-139192-index.htm"
+  },
+  {
+    "timestamp": "2026-12-19T13:47:53.778186+00:00",
+    "date": "2026-12-18",
+    "ticker": "TLSI",
+    "insider": "Stansky Michael P",
+    "entry": "",
+    "size": "",
+    "stop": "",
+    "event": "SKIPPED - market cap $127,717,000 < $1B; avg volume 436,384 < 500K",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1424204/000162828026080377/0001628280-26-080377-index.htm"
   }
 ]

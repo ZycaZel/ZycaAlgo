@@ -88,12 +88,12 @@
     "entry_price": 7.11,
     "qty": 270,
     "mode": "trailing",
-    "stop_price": 7.58,
-    "high_water_mark": 8.42,
+    "stop_price": 7.8,
+    "high_water_mark": 8.67,
     "insider": "Cardinale Gerald J.",
     "filing_url": "https://www.sec.gov/Archives/edgar/data/1447258/000089534526000491/0000895345-26-000491-index.htm",
     "buy_order_id": "fdd0cff8-2640-4ffa-8750-80024fe937c6",
-    "stop_order_id": "5003c0e2-6720-49c6-b659-97b693eb920f"
+    "stop_order_id": "c68912c3-aa10-4ccd-aaf7-a0e6bec87b5f"
   },
   "DOX": {
     "entry_date": "2026-11-16",
@@ -273,7 +273,7 @@
     "insider": "Buckley Peter J.",
     "filing_url": "https://www.sec.gov/Archives/edgar/data/849395/000119312526505334/0001193125-26-505334-index.htm",
     "buy_order_id": "ba6e628a-9e6f-4306-96fc-d83440647c49",
-    "stop_order_id": null
+    "stop_order_id": "955cf6d0-5cc6-49bb-b05d-ba3a1168a1ee"
   },
   "MCHP": {
     "entry_date": "2026-12-21",
@@ -285,6 +285,6 @@
     "insider": "Sanghi Steve",
     "filing_url": "https://www.sec.gov/Archives/edgar/data/827054/000118192826000044/0001181928-26-000044-index.htm",
     "buy_order_id": "8e5cf52f-86ea-4c4f-970b-558b5fb0e966",
-    "stop_order_id": null
+    "stop_order_id": "7989cd4b-f710-4db9-bc6e-a43c9b2c3a55"
   }
 }

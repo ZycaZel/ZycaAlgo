@@ -7,8 +7,8 @@
       "last_seen": "2026-12-21",
       "signal_count": 3,
       "sector": "Materials",
-      "price": 87.12,
-      "change_pct": 1.50297
+      "price": 86.71,
+      "change_pct": -0.47061946
     },
     {
       "ticker": "MCHP",
@@ -17,8 +17,8 @@
       "last_seen": "2026-12-21",
       "signal_count": 1,
       "sector": "Technology",
-      "price": 64.93,
-      "change_pct": 0.65105897
+      "price": 64.29,
+      "change_pct": -0.9856759999999999
     },
     {
       "ticker": "TLSI",
@@ -27,8 +27,8 @@
       "last_seen": "2026-12-18",
       "signal_count": 3,
       "sector": "Healthcare",
-      "price": 2.195,
-      "change_pct": 5.528849999999999
+      "price": 2.08,
+      "change_pct": -5.2391805
     },
     {
       "ticker": "IESC",
@@ -37,8 +37,8 @@
       "last_seen": "2026-12-18",
       "signal_count": 4,
       "sector": "Industrials",
-      "price": 182.88,
-      "change_pct": -0.608693
+      "price": 178.1678,
+      "change_pct": -2.5766645
     },
     {
       "ticker": "BBCI",
@@ -47,8 +47,8 @@
       "last_seen": "2026-12-18",
       "signal_count": 3,
       "sector": "Technology",
-      "price": 3.73,
-      "change_pct": -8.466253
+      "price": 3.25,
+      "change_pct": -12.162163
     },
     {
       "ticker": "LX",
@@ -57,8 +57,8 @@
       "last_seen": "2026-12-18",
       "signal_count": 3,
       "sector": "Financials",
-      "price": 0.9175,
-      "change_pct": -6.0516
+      "price": 0.9499,
+      "change_pct": 3.5328697
     },
     {
       "ticker": "ELUT",
@@ -67,8 +67,8 @@
       "last_seen": "2026-12-18",
       "signal_count": 1,
       "sector": "Healthcare",
-      "price": 1.15,
-      "change_pct": 11.6505004
+      "price": 1.1,
+      "change_pct": -4.347822
     },
     {
       "ticker": "LIS",
@@ -77,8 +77,8 @@
       "last_seen": "2026-12-18",
       "signal_count": 2,
       "sector": "Industrials",
-      "price": 11.0,
-      "change_pct": -21.3162
+      "price": 9.04,
+      "change_pct": -18.300653999999998
     },
     {
       "ticker": "OPEN",
@@ -87,8 +87,8 @@
       "last_seen": "2026-12-16",
       "signal_count": 4,
       "sector": "Real Estate",
-      "price": 1.15,
-      "change_pct": -0.8620680000000001
+      "price": 1.1433,
+      "change_pct": -0.5842784
     },
     {
       "ticker": "KDP",
@@ -97,8 +97,8 @@
       "last_seen": "2026-12-16",
       "signal_count": 2,
       "sector": "Consumer Staples",
-      "price": 32.62,
-      "change_pct": -2.10084
+      "price": 32.73,
+      "change_pct": 0.33721829999999997
     },
     {
       "ticker": "ATEC",
@@ -107,8 +107,8 @@
       "last_seen": "2026-12-16",
       "signal_count": 3,
       "sector": "Healthcare",
-      "price": 7.965,
-      "change_pct": 1.98464
+      "price": 7.93,
+      "change_pct": -0.43942654
     },
     {
       "ticker": "NXGL",
@@ -117,8 +117,8 @@
       "last_seen": "2026-12-16",
       "signal_count": 2,
       "sector": "Healthcare",
-      "price": 2.17,
-      "change_pct": 0.4629625
+      "price": 2.06,
+      "change_pct": -2.3696661
     },
     {
       "ticker": "VANI",
@@ -127,8 +127,8 @@
       "last_seen": "2026-12-16",
       "signal_count": 6,
       "sector": "Healthcare",
-      "price": 1.39,
-      "change_pct": 0.72463695
+      "price": 1.391,
+      "change_pct": 0.07148296999999999
     },
     {
       "ticker": "TMC",
@@ -137,8 +137,8 @@
       "last_seen": "2026-12-16",
       "signal_count": 2,
       "sector": "Materials",
-      "price": 2.01,
-      "change_pct": -7.79817
+      "price": 2.155,
+      "change_pct": 7.213928999999999
     },
     {
       "ticker": "RBCAA",
@@ -147,8 +147,8 @@
       "last_seen": "2026-12-16",
       "signal_count": 1,
       "sector": "Financials",
-      "price": 74.8,
-      "change_pct": 0.71362103
+      "price": 74.9,
+      "change_pct": 0.13368779
     },
     {
       "ticker": "LOBO",
@@ -158,7 +158,7 @@
       "signal_count": 1,
       "sector": "Consumer Discretionary",
       "price": 1.02,
-      "change_pct": 2.0203995999999997
+      "change_pct": 0.0
     },
     {
       "ticker": "APA",
@@ -167,8 +167,8 @@
       "last_seen": "2026-12-16",
       "signal_count": 1,
       "sector": "Energy",
-      "price": 40.82,
-      "change_pct": 1.34062
+      "price": 41.71,
+      "change_pct": 2.1803023
     },
     {
       "ticker": "NKLR",
@@ -177,8 +177,8 @@
       "last_seen": "2026-12-16",
       "signal_count": 2,
       "sector": "Utilities",
-      "price": 1.68,
-      "change_pct": -4.0
+      "price": 1.64,
+      "change_pct": -2.3809502
     },
     {
       "ticker": "NTRS",
@@ -187,8 +187,8 @@
       "last_seen": "2026-12-16",
       "signal_count": 1,
       "sector": "Financials",
-      "price": 153.96,
-      "change_pct": -0.8372970000000001
+      "price": 153.42,
+      "change_pct": -0.35074598
     },
     {
       "ticker": "ABSI",
@@ -197,8 +197,8 @@
       "last_seen": "2026-12-16",
       "signal_count": 1,
       "sector": "Healthcare",
-      "price": 8.97,
-      "change_pct": 0.335578
+      "price": 8.71,
+      "change_pct": -2.8985532000000003
     },
     {
       "ticker": "KLXE",
@@ -207,8 +207,8 @@
       "last_seen": "2026-12-16",
       "signal_count": 1,
       "sector": "Energy",
-      "price": 0.85,
-      "change_pct": -2.36618
+      "price": 1.12,
+      "change_pct": 31.7647
     },
     {
       "ticker": "INTR",
@@ -217,8 +217,8 @@
       "last_seen": "2026-12-16",
       "signal_count": 1,
       "sector": "Financials",
-      "price": 4.055,
-      "change_pct": -0.855754
+      "price": 4.06,
+      "change_pct": 0.12330739
     },
     {
       "ticker": "BUSE",
@@ -227,8 +227,8 @@
       "last_seen": "2026-12-16",
       "signal_count": 1,
       "sector": "Financials",
-      "price": 24.39,
-      "change_pct": -0.163737
+      "price": 24.28,
+      "change_pct": -0.4509992
     },
     {
       "ticker": "LFMD",
@@ -237,8 +237,8 @@
       "last_seen": "2026-12-16",
       "signal_count": 1,
       "sector": "Healthcare",
-      "price": 2.03,
-      "change_pct": 12.777800000000001
+      "price": 2.0697,
+      "change_pct": 1.9650564
     },
     {
       "ticker": "PROK",
@@ -247,8 +247,8 @@
       "last_seen": "2026-12-15",
       "signal_count": 1,
       "sector": "Healthcare",
-      "price": 1.2,
-      "change_pct": 4.34783
+      "price": 1.175,
+      "change_pct": -2.083341
     },
     {
       "ticker": "HOOD",
@@ -257,8 +257,8 @@
       "last_seen": "2026-12-15",
       "signal_count": 1,
       "sector": "Financials",
-      "price": 75.05,
-      "change_pct": 2.6114399
+      "price": 74.6,
+      "change_pct": -0.59960634
     },
     {
       "ticker": "GEV",
@@ -267,8 +267,8 @@
       "last_seen": "2026-12-15",
       "signal_count": 2,
       "sector": "Industrials",
-      "price": 822.17,
-      "change_pct": 0.5515749999999999
+      "price": 797.445,
+      "change_pct": -3.0060215
     },
     {
       "ticker": "ILPT",
@@ -277,8 +277,8 @@
       "last_seen": "2026-12-15",
       "signal_count": 3,
       "sector": "Real Estate",
-      "price": 6.11,
-      "change_pct": -2.2399999999999998
+      "price": 6.135,
+      "change_pct": 0.40916684
     },
     {
       "ticker": "CHMG",
@@ -287,8 +287,8 @@
       "last_seen": "2026-12-15",
       "signal_count": 1,
       "sector": "Financials",
-      "price": 69.25,
-      "change_pct": -0.273621
+      "price": 68.7,
+      "change_pct": -0.7942283
     },
     {
       "ticker": "SEVN",
@@ -297,8 +297,8 @@
       "last_seen": "2026-12-15",
       "signal_count": 2,
       "sector": "Real Estate",
-      "price": 6.82,
-      "change_pct": 3.02115
+      "price": 6.935,
+      "change_pct": 1.6924175
     },
     {
       "ticker": "ONEW",
@@ -307,8 +307,8 @@
       "last_seen": "2026-12-15",
       "signal_count": 1,
       "sector": "Consumer Discretionary",
-      "price": 9.28,
-      "change_pct": 12.6214
+      "price": 9.18,
+      "change_pct": -1.0775801
     },
     {
       "ticker": "VOGX",
@@ -317,8 +317,8 @@
       "last_seen": "2026-12-15",
       "signal_count": 1,
       "sector": "Healthcare",
-      "price": 16.08,
-      "change_pct": 1.00502
+      "price": 14.7,
+      "change_pct": -8.5820906
     },
     {
       "ticker": "AOMC",
@@ -327,8 +327,8 @@
       "last_seen": "2026-12-15",
       "signal_count": 1,
       "sector": "Materials",
-      "price": 6.79,
-      "change_pct": 4.30107
+      "price": 7.62,
+      "change_pct": 12.223858
     },
     {
       "ticker": "NTHI",
@@ -337,8 +337,8 @@
       "last_seen": "2026-12-04",
       "signal_count": 7,
       "sector": "Healthcare",
-      "price": 3.09,
-      "change_pct": -5.50459
+      "price": 3.25,
+      "change_pct": 5.169631
     },
     {
       "ticker": "PLBY",
@@ -347,8 +347,8 @@
       "last_seen": "2026-12-04",
       "signal_count": 14,
       "sector": "Consumer Discretionary",
-      "price": 0.6913,
-      "change_pct": -0.560997
+      "price": 0.6799,
+      "change_pct": -1.6490648
     },
     {
       "ticker": "HSIC",
@@ -357,8 +357,8 @@
       "last_seen": "2026-12-04",
       "signal_count": 1,
       "sector": "Healthcare",
-      "price": 86.1,
-      "change_pct": 1.0682
+      "price": 85.8,
+      "change_pct": -0.34842675
     },
     {
       "ticker": "NBBK",
@@ -367,8 +367,8 @@
       "last_seen": "2026-12-04",
       "signal_count": 1,
       "sector": "Financials",
-      "price": 19.97,
-      "change_pct": 1.0116300999999999
+      "price": 19.96,
+      "change_pct": -0.05007626
     },
     {
       "ticker": "ABTC",
@@ -377,8 +377,8 @@
       "last_seen": "2026-12-03",
       "signal_count": 4,
       "sector": "Financials",
-      "price": 4.26,
-      "change_pct": -3.61991
+      "price": 4.175,
+      "change_pct": -1.9953059
     },
     {
       "ticker": "CGON",
@@ -387,8 +387,8 @@
       "last_seen": "2026-12-03",
       "signal_count": 3,
       "sector": "Healthcare",
-      "price": 78.51,
-      "change_pct": 1.5784699999999998
+      "price": 78.825,
+      "change_pct": 0.40121614000000005
     },
     {
       "ticker": "GPRE",
@@ -397,8 +397,8 @@
       "last_seen": "2026-12-03",
       "signal_count": 3,
       "sector": "Materials",
-      "price": 12.72,
-      "change_pct": 0.47393699999999994
+      "price": 12.66,
+      "change_pct": -0.47170143
     },
     {
       "ticker": "FBDT",
@@ -407,8 +407,8 @@
       "last_seen": "2026-12-03",
       "signal_count": 1,
       "sector": "Industrials",
-      "price": 0.9005,
-      "change_pct": -11.715700499999999
+      "price": 0.9021,
+      "change_pct": 0.17768207
     },
     {
       "ticker": "KRT",
@@ -417,8 +417,8 @@
       "last_seen": "2026-12-03",
       "signal_count": 2,
       "sector": "Consumer Discretionary",
-      "price": 35.88,
-      "change_pct": -0.443951
+      "price": 36.0871,
+      "change_pct": 0.57720155
     },
     {
       "ticker": "FIVN",
@@ -427,8 +427,8 @@
       "last_seen": "2026-12-03",
       "signal_count": 1,
       "sector": "Technology",
-      "price": 27.0,
-      "change_pct": 2.07939
+      "price": 26.84,
+      "change_pct": -0.592592
     },
     {
       "ticker": "COSM",
@@ -437,8 +437,8 @@
       "last_seen": "2026-12-03",
       "signal_count": 1,
       "sector": "Healthcare",
-      "price": 2.29,
-      "change_pct": -6.910570000000001
+      "price": 2.168,
+      "change_pct": -5.3275097
     },
     {
       "ticker": "ADEA",
@@ -447,8 +447,8 @@
       "last_seen": "2026-12-03",
       "signal_count": 1,
       "sector": "Technology",
-      "price": 18.11,
-      "change_pct": 0.499446
+      "price": 17.645,
+      "change_pct": -2.5683522
     },
     {
       "ticker": "BNGO",
@@ -457,8 +457,8 @@
       "last_seen": "2026-12-03",
       "signal_count": 1,
       "sector": "Healthcare",
-      "price": 0.9301,
-      "change_pct": 1.7837599
+      "price": 0.9276,
+      "change_pct": -0.26878802999999996
     },
     {
       "ticker": "CWBC",
@@ -467,8 +467,8 @@
       "last_seen": "2026-12-02",
       "signal_count": 3,
       "sector": "Financials",
-      "price": 21.73,
-      "change_pct": -0.275362
+      "price": 21.65,
+      "change_pct": -0.36815428
     },
     {
       "ticker": "LAB",
@@ -487,8 +487,8 @@
       "last_seen": "2026-12-02",
       "signal_count": 1,
       "sector": "Healthcare",
-      "price": 2.42,
-      "change_pct": -9.02256
+      "price": 2.435,
+      "change_pct": 0.6198291699999999
     },
     {
       "ticker": "VTVT",
@@ -497,8 +497,8 @@
       "last_seen": "2026-12-02",
       "signal_count": 1,
       "sector": "Healthcare",
-      "price": 23.435,
-      "change_pct": 3.74059
+      "price": 22.75,
+      "change_pct": -2.9229762
     },
     {
       "ticker": "ORBS",
@@ -507,8 +507,8 @@
       "last_seen": "2026-12-02",
       "signal_count": 1,
       "sector": "Consumer Discretionary",
-      "price": 0.5311,
-      "change_pct": -1.7391299999999998
+      "price": 0.5278,
+      "change_pct": -0.62134285
     },
     {
       "ticker": "BPRN",
@@ -517,8 +517,8 @@
       "last_seen": "2026-12-01",
       "signal_count": 2,
       "sector": "Financials",
-      "price": 39.22,
-      "change_pct": 0.0255091
+      "price": 39.05,
+      "change_pct": -0.43345735999999996
     },
     {
       "ticker": "APLD",
@@ -527,8 +527,8 @@
       "last_seen": "2026-12-01",
       "signal_count": 3,
       "sector": "Technology",
-      "price": 11.38,
-      "change_pct": -7.253469999999999
+      "price": 10.7199,
+      "change_pct": -5.8055772999999995
     },
     {
       "ticker": "TMS",
@@ -537,8 +537,8 @@
       "last_seen": "2026-12-01",
       "signal_count": 7,
       "sector": "Financials",
-      "price": 2.99,
-      "change_pct": -6.26959
+      "price": 3.005,
+      "change_pct": 0.5016757000000001
     },
     {
       "ticker": "CHRN",
@@ -547,8 +547,8 @@
       "last_seen": "2026-12-01",
       "signal_count": 2,
       "sector": "Technology",
-      "price": 7.37,
-      "change_pct": -8.4472105
+      "price": 7.42,
+      "change_pct": 0.67842864
     },
     {
       "ticker": "CRML",
@@ -557,8 +557,8 @@
       "last_seen": "2026-12-01",
       "signal_count": 1,
       "sector": "Materials",
-      "price": 2.36,
-      "change_pct": -5.5999998
+      "price": 2.795,
+      "change_pct": 18.397133
     },
     {
       "ticker": "FLNC",
@@ -567,8 +567,8 @@
       "last_seen": "2026-12-01",
       "signal_count": 1,
       "sector": "Industrials",
-      "price": 6.61,
-      "change_pct": 0.839059
+      "price": 6.36,
+      "change_pct": -3.7821483000000002
     },
     {
       "ticker": "PLUG",
@@ -577,8 +577,8 @@
       "last_seen": "2026-12-01",
       "signal_count": 1,
       "sector": "Industrials",
-      "price": 1.12,
-      "change_pct": -0.8849549999999999
+      "price": 1.14,
+      "change_pct": 1.7857127
     },
     {
       "ticker": "TRMD",
@@ -587,8 +587,8 @@
       "last_seen": "2026-12-01",
       "signal_count": 1,
       "sector": "Energy",
-      "price": 37.11,
-      "change_pct": 0.216046
+      "price": 38.165,
+      "change_pct": 2.8429003
     },
     {
       "ticker": "QTRX",
@@ -597,8 +597,8 @@
       "last_seen": "2026-11-27",
       "signal_count": 2,
       "sector": "Healthcare",
-      "price": 2.9,
-      "change_pct": 5.8394197000000005
+      "price": 2.78,
+      "change_pct": -4.137935000000001
     },
     {
       "ticker": "SKYD",
@@ -607,8 +607,8 @@
       "last_seen": "2026-11-27",
       "signal_count": 6,
       "sector": "Communication Services",
-      "price": 8.44,
-      "change_pct": 1.07782995
+      "price": 8.65,
+      "change_pct": 2.4881523
     },
     {
       "ticker": "CCG",
@@ -617,8 +617,8 @@
       "last_seen": "2026-11-27",
       "signal_count": 1,
       "sector": "Communication Services",
-      "price": 13.5,
-      "change_pct": 7.56972
+      "price": 12.81,
+      "change_pct": -5.111108000000001
     },
     {
       "ticker": "WRD",
@@ -627,8 +627,8 @@
       "last_seen": "2026-11-27",
       "signal_count": 1,
       "sector": "Technology",
-      "price": 3.15,
-      "change_pct": 2.2727301
+      "price": 3.125,
+      "change_pct": -0.7936538
     },
     {
       "ticker": "GLBS",
@@ -637,8 +637,8 @@
       "last_seen": "2026-11-27",
       "signal_count": 1,
       "sector": "Industrials",
-      "price": 3.1,
-      "change_pct": -4.32099
+      "price": 3.2,
+      "change_pct": 3.2258112
     },
     {
       "ticker": "GLXY",
@@ -647,8 +647,8 @@
       "last_seen": "2026-11-25",
       "signal_count": 7,
       "sector": "Financials",
-      "price": 10.41,
-      "change_pct": -4.319859999999999
+      "price": 9.625,
+      "change_pct": -7.540825
     },
     {
       "ticker": "SUNS",
@@ -657,8 +657,8 @@
       "last_seen": "2026-11-25",
       "signal_count": 6,
       "sector": "Real Estate",
-      "price": 6.68,
-      "change_pct": 0.602409
+      "price": 6.72,
+      "change_pct": 0.59880186
     },
     {
       "ticker": "AFCG",
@@ -667,8 +667,8 @@
       "last_seen": "2026-11-25",
       "signal_count": 10,
       "sector": "Financials",
-      "price": 3.54,
-      "change_pct": -1.25523
+      "price": 3.5201,
+      "change_pct": -0.56214253
     },
     {
       "ticker": "PRE",
@@ -677,8 +677,8 @@
       "last_seen": "2026-11-25",
       "signal_count": 9,
       "sector": "Consumer Staples",
-      "price": 8.7,
-      "change_pct": 4.8192702
+      "price": 8.51,
+      "change_pct": -2.1839032
     },
     {
       "ticker": "SHMD",
@@ -687,8 +687,8 @@
       "last_seen": "2026-11-25",
       "signal_count": 4,
       "sector": "Industrials",
-      "price": 2.4,
-      "change_pct": 2.1276701
+      "price": 2.295,
+      "change_pct": -4.3750003
     },
     {
       "ticker": "COHR",
@@ -697,8 +697,8 @@
       "last_seen": "2026-11-25",
       "signal_count": 26,
       "sector": "Technology",
-      "price": 284.54,
-      "change_pct": -2.9999299
+      "price": 246.36,
+      "change_pct": -13.418151
     },
     {
       "ticker": "VIVO",
@@ -707,8 +707,8 @@
       "last_seen": "2026-11-25",
       "signal_count": 2,
       "sector": "Technology",
-      "price": 1.63,
-      "change_pct": 1.875
+      "price": 1.62,
+      "change_pct": -0.6134963600000001
     },
     {
       "ticker": "BG",
@@ -717,8 +717,8 @@
       "last_seen": "2026-11-25",
       "signal_count": 3,
       "sector": "Consumer Staples",
-      "price": 87.5,
-      "change_pct": 0.5400450400000001
+      "price": 88.43,
+      "change_pct": 1.0628575
     },
     {
       "ticker": "WMB",
@@ -727,8 +727,8 @@
       "last_seen": "2026-11-25",
       "signal_count": 3,
       "sector": "Energy",
-      "price": 73.68,
-      "change_pct": 2.1772299
+      "price": 74.36,
+      "change_pct": 0.9229103000000001
     },
     {
       "ticker": "KDK",
@@ -737,8 +737,8 @@
       "last_seen": "2026-11-25",
       "signal_count": 1,
       "sector": "Technology",
-      "price": 1.465,
-      "change_pct": -4.8701300000000005
+      "price": 1.385,
+      "change_pct": -5.4607533
     },
     {
       "ticker": "PATK",
@@ -747,8 +747,8 @@
       "last_seen": "2026-11-25",
       "signal_count": 1,
       "sector": "Consumer Discretionary",
-      "price": 78.31,
-      "change_pct": 0.43606
+      "price": 77.52,
+      "change_pct": -1.0088123
     },
     {
       "ticker": "EMPD",
@@ -758,7 +758,7 @@
       "signal_count": 2,
       "sector": "Consumer Discretionary",
       "price": 1.7,
-      "change_pct": -2.29885
+      "change_pct": 0.0
     },
     {
       "ticker": "NANO",
@@ -767,8 +767,8 @@
       "last_seen": "2026-11-25",
       "signal_count": 1,
       "sector": "Technology",
-      "price": 5.09,
-      "change_pct": -17.235799
+      "price": 4.66,
+      "change_pct": -8.447942999999999
     },
     {
       "ticker": "SANM",
@@ -777,8 +777,8 @@
       "last_seen": "2026-11-25",
       "signal_count": 1,
       "sector": "Technology",
-      "price": 183.08,
-      "change_pct": -0.45671799999999996
+      "price": 176.21,
+      "change_pct": -3.752455
     },
     {
       "ticker": "ROAD",
@@ -787,8 +787,8 @@
       "last_seen": "2026-11-25",
       "signal_count": 1,
       "sector": "Industrials",
-      "price": 74.23,
-      "change_pct": 0.883394
+      "price": 73.97,
+      "change_pct": -0.35026555000000004
     },
     {
       "ticker": "SNEX",
@@ -797,8 +797,8 @@
       "last_seen": "2026-11-24",
       "signal_count": 2,
       "sector": "Financials",
-      "price": 36.76,
-      "change_pct": 1.25327
+      "price": 36.245,
+      "change_pct": -1.4000255
     },
     {
       "ticker": "SCOR",
@@ -807,8 +807,8 @@
       "last_seen": "2026-11-24",
       "signal_count": 4,
       "sector": "Technology",
-      "price": 2.85,
-      "change_pct": 0.352112
+      "price": 2.8721,
+      "change_pct": 0.7754460000000001
     },
     {
       "ticker": "ASTS",
@@ -817,8 +817,8 @@
       "last_seen": "2026-11-24",
       "signal_count": 3,
       "sector": "Technology",
-      "price": 32.83,
-      "change_pct": 16.7496
+      "price": 31.78,
+      "change_pct": -3.1982972999999997
     },
     {
       "ticker": "ALDX",
@@ -827,8 +827,8 @@
       "last_seen": "2026-11-24",
       "signal_count": 2,
       "sector": "Healthcare",
-      "price": 1.07,
-      "change_pct": 0.0
+      "price": 1.06,
+      "change_pct": -0.9363398
     },
     {
       "ticker": "CTSO",
@@ -837,8 +837,8 @@
       "last_seen": "2026-11-24",
       "signal_count": 1,
       "sector": "Healthcare",
-      "price": 3.4,
-      "change_pct": -1.7341
+      "price": 3.37,
+      "change_pct": -0.8823591000000001
     },
     {
       "ticker": "XGPU",
@@ -847,8 +847,8 @@
       "last_seen": "2026-11-24",
       "signal_count": 2,
       "sector": "Financials",
-      "price": 1.27,
-      "change_pct": -2.3076901
+      "price": 1.2311,
+      "change_pct": -6.678294999999999
     },
     {
       "ticker": "AMCI",
@@ -857,8 +857,8 @@
       "last_seen": "2026-11-24",
       "signal_count": 1,
       "sector": "Technology",
-      "price": 0.7931,
-      "change_pct": -17.282
+      "price": 0.8299,
+      "change_pct": 4.640023800000001
     },
     {
       "ticker": "RNA",
@@ -867,8 +867,8 @@
       "last_seen": "2026-11-24",
       "signal_count": 1,
       "sector": "Healthcare",
-      "price": 7.04,
-      "change_pct": 3.9881800000000003
+      "price": 6.87,
+      "change_pct": -2.414774
     },
     {
       "ticker": "FRD",
@@ -877,8 +877,8 @@
       "last_seen": "2026-11-24",
       "signal_count": 1,
       "sector": "Materials",
-      "price": 39.86,
-      "change_pct": -2.11199
+      "price": 40.3,
+      "change_pct": 1.10386005
     },
     {
       "ticker": "OIG",
@@ -887,8 +887,8 @@
       "last_seen": "2026-11-23",
       "signal_count": 2,
       "sector": "Financials",
-      "price": 10.79,
-      "change_pct": 5.888129999999999
+      "price": 11.0,
+      "change_pct": 1.9462468
     },
     {
       "ticker": "RMIX",
@@ -897,8 +897,8 @@
       "last_seen": "2026-11-23",
       "signal_count": 6,
       "sector": "Materials",
-      "price": 6.28,
-      "change_pct": -3.2357400000000003
+      "price": 6.1,
+      "change_pct": -2.8662467
     },
     {
       "ticker": "ANAB",
@@ -907,8 +907,8 @@
       "last_seen": "2026-11-23",
       "signal_count": 6,
       "sector": "Healthcare",
-      "price": 48.9,
-      "change_pct": 0.803965
+      "price": 48.88,
+      "change_pct": -0.04090073
     },
     {
       "ticker": "FBIO",
@@ -917,8 +917,8 @@
       "last_seen": "2026-11-23",
       "signal_count": 3,
       "sector": "Healthcare",
-      "price": 1.885,
-      "change_pct": 3.0054600000000002
+      "price": 1.91,
+      "change_pct": 1.3333321
     },
     {
       "ticker": "FRMI",
@@ -927,8 +927,8 @@
       "last_seen": "2026-11-23",
       "signal_count": 1,
       "sector": "Real Estate",
-      "price": 2.04,
-      "change_pct": -2.3923399
+      "price": 1.995,
+      "change_pct": -2.2104312
     },
     {
       "ticker": "ANT",
@@ -937,8 +937,8 @@
       "last_seen": "2026-11-23",
       "signal_count": 3,
       "sector": "Technology",
-      "price": 148.5,
-      "change_pct": -4.2368002
+      "price": 142.01,
+      "change_pct": -4.3703742
     },
     {
       "ticker": "URI",
@@ -947,8 +947,8 @@
       "last_seen": "2026-11-23",
       "signal_count": 1,
       "sector": "Industrials",
-      "price": 1107.24,
-      "change_pct": 0.320743
+      "price": 1107.93,
+      "change_pct": 0.062322850000000006
     },
     {
       "ticker": "MPLT",
@@ -957,8 +957,8 @@
       "last_seen": "2026-11-23",
       "signal_count": 1,
       "sector": "Healthcare",
-      "price": 6.98,
-      "change_pct": -1.13314
+      "price": 6.7,
+      "change_pct": -4.011464
     },
     {
       "ticker": "AEYE",
@@ -967,8 +967,8 @@
       "last_seen": "2026-11-23",
       "signal_count": 1,
       "sector": "Technology",
-      "price": 13.55,
-      "change_pct": -6.2283702000000005
+      "price": 13.61,
+      "change_pct": 0.4428005
     },
     {
       "ticker": "SAGT",
@@ -977,8 +977,8 @@
       "last_seen": "2026-11-20",
       "signal_count": 2,
       "sector": "Technology",
-      "price": 0.7672,
-      "change_pct": 0.287583
+      "price": 0.73,
+      "change_pct": -4.8487972
     },
     {
       "ticker": "TTMI",
@@ -987,8 +987,8 @@
       "last_seen": "2026-11-20",
       "signal_count": 8,
       "sector": "Technology",
-      "price": 74.77,
-      "change_pct": -0.940655
+      "price": 69.885,
+      "change_pct": -6.5333619999999994
     },
     {
       "ticker": "EQPT",
@@ -997,8 +997,8 @@
       "last_seen": "2026-11-20",
       "signal_count": 11,
       "sector": "Industrials",
-      "price": 17.78,
-      "change_pct": 1.3683
+      "price": 17.58,
+      "change_pct": -1.1248635999999999
     },
     {
       "ticker": "UPST",
@@ -1007,8 +1007,8 @@
       "last_seen": "2026-11-20",
       "signal_count": 5,
       "sector": "Financials",
-      "price": 18.49,
-      "change_pct": 2.89371
+      "price": 18.35,
+      "change_pct": -0.7571627400000001
     },
     {
       "ticker": "UPBD",
@@ -1017,8 +1017,8 @@
       "last_seen": "2026-11-20",
       "signal_count": 7,
       "sector": "Technology",
-      "price": 30.48,
-      "change_pct": -2.2763701000000003
+      "price": 30.8,
+      "change_pct": 2.3595847
     },
     {
       "ticker": "ECX",
@@ -1027,8 +1027,8 @@
       "last_seen": "2026-11-20",
       "signal_count": 3,
       "sector": "Consumer Discretionary",
-      "price": 0.7269,
-      "change_pct": 5.66943
+      "price": 0.7496,
+      "change_pct": 3.122852
     },
     {
       "ticker": "ELV",
@@ -1037,8 +1037,8 @@
       "last_seen": "2026-11-20",
       "signal_count": 1,
       "sector": "Healthcare",
-      "price": 378.87,
-      "change_pct": 2.1791302
+      "price": 382.67,
+      "change_pct": 1.0029873999999999
     },
     {
       "ticker": "INOD",
@@ -1047,8 +1047,8 @@
       "last_seen": "2026-11-20",
       "signal_count": 1,
       "sector": "Technology",
-      "price": 33.35,
-      "change_pct": 0.51235096
+      "price": 32.99,
+      "change_pct": -1.0794507
     },
     {
       "ticker": "HBCP",
@@ -1057,8 +1057,8 @@
       "last_seen": "2026-11-20",
       "signal_count": 1,
       "sector": "Financials",
-      "price": 55.615,
-      "change_pct": -0.152602
+      "price": 55.53,
+      "change_pct": -0.15284168
     },
     {
       "ticker": "PICS",
@@ -1068,7 +1068,7 @@
       "signal_count": 2,
       "sector": "Technology",
       "price": 5.13,
-      "change_pct": 3.84616
+      "change_pct": 0.0
     },
     {
       "ticker": "TJX",
@@ -1077,8 +1077,8 @@
       "last_seen": "2026-11-20",
       "signal_count": 1,
       "sector": "Consumer Discretionary",
-      "price": 136.33,
-      "change_pct": -2.62838
+      "price": 136.62,
+      "change_pct": 0.21271421999999998
     },
     {
       "ticker": "LEGN",
@@ -1087,8 +1087,8 @@
       "last_seen": "2026-11-20",
       "signal_count": 1,
       "sector": "Healthcare",
-      "price": 19.53,
-      "change_pct": 0.282415
+      "price": 16.74,
+      "change_pct": -14.28572
     },
     {
       "ticker": "LPCN",
@@ -1097,8 +1097,8 @@
       "last_seen": "2026-11-20",
       "signal_count": 2,
       "sector": "Healthcare",
-      "price": 1.58,
-      "change_pct": 0.63694203
+      "price": 1.55,
+      "change_pct": -1.9108336
     },
     {
       "ticker": "BHRB",
@@ -1107,8 +1107,8 @@
       "last_seen": "2026-11-20",
       "signal_count": 1,
       "sector": "Financials",
-      "price": 62.94,
-      "change_pct": -0.490121
+      "price": 62.995,
+      "change_pct": 0.0873853
     },
     {
       "ticker": "CCB",
@@ -1117,8 +1117,8 @@
       "last_seen": "2026-11-19",
       "signal_count": 5,
       "sector": "Financials",
-      "price": 36.11,
-      "change_pct": -0.331214
+      "price": 36.145,
+      "change_pct": 0.09692564
     },
     {
       "ticker": "BCML",
@@ -1127,8 +1127,8 @@
       "last_seen": "2026-11-19",
       "signal_count": 2,
       "sector": "Financials",
-      "price": 26.72,
-      "change_pct": -0.372858
+      "price": 26.73,
+      "change_pct": 0.037426007
     },
     {
       "ticker": "SRTS",
@@ -1137,8 +1137,8 @@
       "last_seen": "2026-11-19",
       "signal_count": 3,
       "sector": "Healthcare",
-      "price": 1.93,
-      "change_pct": -5.39216
+      "price": 1.97,
+      "change_pct": 2.072543
     },
     {
       "ticker": "HMH",
@@ -1147,8 +1147,8 @@
       "last_seen": "2026-11-19",
       "signal_count": 2,
       "sector": "Energy",
-      "price": 13.03,
-      "change_pct": 4.07348
+      "price": 13.48,
+      "change_pct": 3.4615368
     },
     {
       "ticker": "IRTC",
@@ -1157,8 +1157,8 @@
       "last_seen": "2026-11-19",
       "signal_count": 1,
       "sector": "Healthcare",
-      "price": 118.8,
-      "change_pct": 0.9002929999999999
+      "price": 123.475,
+      "change_pct": 3.935181
     },
     {
       "ticker": "PLD",
@@ -1167,8 +1167,8 @@
       "last_seen": "2026-11-19",
       "signal_count": 1,
       "sector": "Real Estate",
-      "price": 128.76,
-      "change_pct": -0.077608303
+      "price": 129.31,
+      "change_pct": 0.42715365999999994
     },
     {
       "ticker": "APC",
@@ -1177,8 +1177,8 @@
       "last_seen": "2026-11-19",
       "signal_count": 1,
       "sector": "Energy",
-      "price": 16.24,
-      "change_pct": -0.061539899999999995
+      "price": 16.555,
+      "change_pct": 1.9396584000000001
     },
     {
       "ticker": "CRVO",
@@ -1187,8 +1187,8 @@
       "last_seen": "2026-11-19",
       "signal_count": 1,
       "sector": "Healthcare",
-      "price": 1.8,
-      "change_pct": 0.0
+      "price": 1.81,
+      "change_pct": 0.55555506
     },
     {
       "ticker": "PAL",
@@ -1197,8 +1197,8 @@
       "last_seen": "2026-11-18",
       "signal_count": 2,
       "sector": "Industrials",
-      "price": 3.12,
-      "change_pct": 0.9708730000000001
+      "price": 3.13,
+      "change_pct": 0.32052016
     },
     {
       "ticker": "GWRS",
@@ -1207,8 +1207,8 @@
       "last_seen": "2026-11-18",
       "signal_count": 3,
       "sector": "Utilities",
-      "price": 6.51,
-      "change_pct": 0.15385001
+      "price": 6.5,
+      "change_pct": -0.15432452
     },
     {
       "ticker": "SLRC",
@@ -1217,8 +1217,8 @@
       "last_seen": "2026-11-18",
       "signal_count": 3,
       "sector": "Financials",
-      "price": 10.96,
-      "change_pct": 3.68969
+      "price": 11.09,
+      "change_pct": 1.1861324
     },
     {
       "ticker": "FLNA",
@@ -1227,8 +1227,8 @@
       "last_seen": "2026-11-18",
       "signal_count": 2,
       "sector": "Healthcare",
-      "price": 0.5858,
-      "change_pct": -7.001110000000001
+      "price": 0.56685,
+      "change_pct": -3.23489
     },
     {
       "ticker": "BA",
@@ -1237,8 +1237,8 @@
       "last_seen": "2026-11-18",
       "signal_count": 3,
       "sector": "Industrials",
-      "price": 161.18,
-      "change_pct": 3.0958099999999997
+      "price": 161.045,
+      "change_pct": -0.083753886
     },
     {
       "ticker": "LKQ",
@@ -1247,8 +1247,8 @@
       "last_seen": "2026-11-18",
       "signal_count": 4,
       "sector": "Consumer Discretionary",
-      "price": 18.68,
-      "change_pct": 2.69379
+      "price": 18.815,
+      "change_pct": 0.7226993
     },
     {
       "ticker": "CRMD",
@@ -1257,8 +1257,8 @@
       "last_seen": "2026-11-18",
       "signal_count": 2,
       "sector": "Healthcare",
-      "price": 5.95,
-      "change_pct": 7.01439
+      "price": 5.89,
+      "change_pct": -1.0084025
     },
     {
       "ticker": "WWB",
@@ -1267,8 +1267,8 @@
       "last_seen": "2026-11-18",
       "signal_count": 4,
       "sector": "Healthcare",
-      "price": 28.87,
-      "change_pct": -5.188829999999999
+      "price": 26.65,
+      "change_pct": -7.689647400000001
     },
     {
       "ticker": "USAR",
@@ -1277,8 +1277,8 @@
       "last_seen": "2026-11-18",
       "signal_count": 3,
       "sector": "Materials",
-      "price": 5.2,
-      "change_pct": 2.1610899
+      "price": 5.845,
+      "change_pct": 12.4038465
     },
     {
       "ticker": "MXCT",
@@ -1287,8 +1287,8 @@
       "last_seen": "2026-11-18",
       "signal_count": 1,
       "sector": "Healthcare",
-      "price": 1.47,
-      "change_pct": -6.9620299999999995
+      "price": 1.525,
+      "change_pct": 3.7414929999999997
     },
     {
       "ticker": "NPCE",
@@ -1297,8 +1297,8 @@
       "last_seen": "2026-11-18",
       "signal_count": 1,
       "sector": "Healthcare",
-      "price": 9.24,
-      "change_pct": -1.38741005
+      "price": 9.0,
+      "change_pct": -2.5974002
     },
     {
       "ticker": "DKNG",
@@ -1307,8 +1307,8 @@
       "last_seen": "2026-11-17",
       "signal_count": 2,
       "sector": "Consumer Discretionary",
-      "price": 17.41,
-      "change_pct": 2.11144
+      "price": 17.2845,
+      "change_pct": -0.7208485
     },
     {
       "ticker": "PEPG",
@@ -1317,8 +1317,8 @@
       "last_seen": "2026-11-17",
       "signal_count": 1,
       "sector": "Healthcare",
-      "price": 4.38,
-      "change_pct": -0.6802660399999999
+      "price": 4.93,
+      "change_pct": 12.557071
     },
     {
       "ticker": "ITG",
@@ -1327,8 +1327,8 @@
       "last_seen": "2026-11-17",
       "signal_count": 2,
       "sector": "Industrials",
-      "price": 7.75,
-      "change_pct": 3.3333297999999996
+      "price": 7.6758,
+      "change_pct": -0.9574214
     },
     {
       "ticker": "PCT",
@@ -1337,8 +1337,8 @@
       "last_seen": "2026-11-17",
       "signal_count": 1,
       "sector": "Industrials",
-      "price": 1.91,
-      "change_pct": -4.5
+      "price": 1.895,
+      "change_pct": -0.7853396
     },
     {
       "ticker": "CVV",
@@ -1348,7 +1348,7 @@
       "signal_count": 2,
       "sector": "Industrials",
       "price": 4.84,
-      "change_pct": -0.411522
+      "change_pct": 0.0
     },
     {
       "ticker": "SSII",
@@ -1357,8 +1357,8 @@
       "last_seen": "2026-11-17",
       "signal_count": 1,
       "sector": "Healthcare",
-      "price": 1.34,
-      "change_pct": -7.586209500000001
+      "price": 1.28,
+      "change_pct": -4.4776164
     },
     {
       "ticker": "PRAA",
@@ -1367,8 +1367,8 @@
       "last_seen": "2026-11-17",
       "signal_count": 1,
       "sector": "Financials",
-      "price": 11.13,
-      "change_pct": 0.0
+      "price": 11.245,
+      "change_pct": 1.0332414
     },
     {
       "ticker": "NSPR",
@@ -1377,8 +1377,8 @@
       "last_seen": "2026-11-17",
       "signal_count": 1,
       "sector": "Healthcare",
-      "price": 0.4132,
-      "change_pct": -2.29369
+      "price": 0.40885,
+      "change_pct": -1.0460447499999999
     },
     {
       "ticker": "ETN",
@@ -1387,8 +1387,8 @@
       "last_seen": "2026-11-17",
       "signal_count": 1,
       "sector": "Industrials",
-      "price": 337.04,
-      "change_pct": 0.506952
+      "price": 329.671,
+      "change_pct": -2.1863928
     },
     {
       "ticker": "NSLR",
@@ -1397,8 +1397,8 @@
       "last_seen": "2026-11-16",
       "signal_count": 5,
       "sector": "Financials",
-      "price": 5.1,
-      "change_pct": -0.390625
+      "price": 4.905,
+      "change_pct": -3.8235235999999997
     },
     {
       "ticker": "BRK.B",
@@ -1417,8 +1417,8 @@
       "last_seen": "2026-11-16",
       "signal_count": 4,
       "sector": "Healthcare",
-      "price": 7.21,
-      "change_pct": 4.41709
+      "price": 7.055,
+      "change_pct": -2.1497948
     },
     {
       "ticker": "SENS",
@@ -1427,8 +1427,8 @@
       "last_seen": "2026-11-16",
       "signal_count": 2,
       "sector": "Healthcare",
-      "price": 11.87,
-      "change_pct": 0.508039
+      "price": 11.77,
+      "change_pct": -0.8424551
     },
     {
       "ticker": "TH",
@@ -1437,8 +1437,8 @@
       "last_seen": "2026-11-16",
       "signal_count": 4,
       "sector": "Industrials",
-      "price": 12.82,
-      "change_pct": -2.58359
+      "price": 12.785,
+      "change_pct": -0.27311626
     },
     {
       "ticker": "CACC",
@@ -1447,8 +1447,8 @@
       "last_seen": "2026-11-16",
       "signal_count": 2,
       "sector": "Financials",
-      "price": 454.08,
-      "change_pct": -0.0418259
+      "price": 453.75,
+      "change_pct": -0.07267147
     },
     {
       "ticker": "DOX",
@@ -1457,8 +1457,8 @@
       "last_seen": "2026-11-16",
       "signal_count": 5,
       "sector": "Technology",
-      "price": 46.11,
-      "change_pct": 0.941332
+      "price": 46.01,
+      "change_pct": -0.21687765
     },
     {
       "ticker": "SONO",
@@ -1467,8 +1467,8 @@
       "last_seen": "2026-11-16",
       "signal_count": 2,
       "sector": "Technology",
-      "price": 20.88,
-      "change_pct": 5.3481303
+      "price": 20.63,
+      "change_pct": -1.1973181
     },
     {
       "ticker": "KTOS",
@@ -1477,8 +1477,8 @@
       "last_seen": "2026-11-16",
       "signal_count": 1,
       "sector": "Industrials",
-      "price": 34.78,
-      "change_pct": 3.8518902
+      "price": 34.55,
+      "change_pct": -0.66129826
     },
     {
       "ticker": "SPCB",
@@ -1487,8 +1487,8 @@
       "last_seen": "2026-11-16",
       "signal_count": 1,
       "sector": "Industrials",
-      "price": 6.0,
-      "change_pct": -2.1207199
+      "price": 5.96,
+      "change_pct": -0.66666603
     },
     {
       "ticker": "PSEC",
@@ -1497,8 +1497,8 @@
       "last_seen": "2026-11-13",
       "signal_count": 4,
       "sector": "Financials",
-      "price": 1.27,
-      "change_pct": 3.2520298000000003
+      "price": 1.295,
+      "change_pct": 1.9685020000000002
     },
     {
       "ticker": "XBIT",
@@ -1507,8 +1507,8 @@
       "last_seen": "2026-11-13",
       "signal_count": 2,
       "sector": "Healthcare",
-      "price": 2.15,
-      "change_pct": -5.7017498
+      "price": 2.175,
+      "change_pct": 1.1741983
     },
     {
       "ticker": "CAT",
@@ -1517,8 +1517,8 @@
       "last_seen": "2026-11-13",
       "signal_count": 2,
       "sector": "Industrials",
-      "price": 581.44,
-      "change_pct": 1.8087600999999998
+      "price": 573.055,
+      "change_pct": -1.4421108999999999
     },
     {
       "ticker": "AKAM",
@@ -1527,8 +1527,8 @@
       "last_seen": "2026-11-13",
       "signal_count": 1,
       "sector": "Technology",
-      "price": 119.34,
-      "change_pct": 0.14265201
+      "price": 121.2145,
+      "change_pct": 1.5707258000000002
     },
     {
       "ticker": "IOND",
@@ -1537,8 +1537,8 @@
       "last_seen": "2026-11-13",
       "signal_count": 2,
       "sector": "Financials",
-      "price": 60.09,
-      "change_pct": 1.86472
+      "price": 57.225,
+      "change_pct": -4.7678515
     },
     {
       "ticker": "WY",
@@ -1547,8 +1547,8 @@
       "last_seen": "2026-11-13",
       "signal_count": 1,
       "sector": "Real Estate",
-      "price": 18.72,
-      "change_pct": -1.36986
+      "price": 18.835,
+      "change_pct": 0.61415094
     },
     {
       "ticker": "INDI",
@@ -1557,8 +1557,8 @@
       "last_seen": "2026-11-13",
       "signal_count": 1,
       "sector": "Technology",
-      "price": 1.72,
-      "change_pct": -1.1494201000000002
+      "price": 1.65,
+      "change_pct": -4.0697705
     },
     {
       "ticker": "IONS",
@@ -1567,8 +1567,8 @@
       "last_seen": "2026-11-13",
       "signal_count": 1,
       "sector": "Healthcare",
-      "price": 27.0,
-      "change_pct": -1.53173
+      "price": 26.965,
+      "change_pct": -0.12962907
     },
     {
       "ticker": "VISN",
@@ -1577,8 +1577,8 @@
       "last_seen": "2026-11-12",
       "signal_count": 2,
       "sector": "Technology",
-      "price": 4.56,
-      "change_pct": 3.40136
+      "price": 4.495,
+      "change_pct": -1.4254399
     },
     {
       "ticker": "LILA",
@@ -1587,8 +1587,8 @@
       "last_seen": "2026-11-12",
       "signal_count": 5,
       "sector": "Communication Services",
-      "price": 10.97,
-      "change_pct": 4.57579
+      "price": 10.81,
+      "change_pct": -1.4585218
     },
     {
       "ticker": "ECL",
@@ -1597,8 +1597,8 @@
       "last_seen": "2026-11-12",
       "signal_count": 2,
       "sector": "Materials",
-      "price": 303.39,
-      "change_pct": 0.453621
+      "price": 303.95,
+      "change_pct": 0.18458009
     },
     {
       "ticker": "ADTN",
@@ -1607,8 +1607,8 @@
       "last_seen": "2026-11-12",
       "signal_count": 2,
       "sector": "Technology",
-      "price": 7.25,
-      "change_pct": 7.0901000000000005
+      "price": 6.93,
+      "change_pct": -4.413795
     },
     {
       "ticker": "FIP",
@@ -1617,8 +1617,8 @@
       "last_seen": "2026-11-12",
       "signal_count": 1,
       "sector": "Industrials",
-      "price": 3.32,
-      "change_pct": -0.3003
+      "price": 3.215,
+      "change_pct": -3.1674214
     },
     {
       "ticker": "BLMN",
@@ -1627,8 +1627,8 @@
       "last_seen": "2026-11-12",
       "signal_count": 1,
       "sector": "Consumer Discretionary",
-      "price": 10.61,
-      "change_pct": -1.30233
+      "price": 10.42,
+      "change_pct": -1.7907594999999998
     },
     {
       "ticker": "ALNY",
@@ -1637,8 +1637,8 @@
       "last_seen": "2026-11-12",
       "signal_count": 2,
       "sector": "Healthcare",
-      "price": 173.27,
-      "change_pct": 0.522138
+      "price": 173.995,
+      "change_pct": 0.41841683
     },
     {
       "ticker": "LRMR",
@@ -1647,8 +1647,8 @@
       "last_seen": "2026-11-12",
       "signal_count": 1,
       "sector": "Healthcare",
-      "price": 2.93,
-      "change_pct": 1.7361099000000002
+      "price": 2.95,
+      "change_pct": 0.6825932
     },
     {
       "ticker": "EGBN",
@@ -1657,8 +1657,8 @@
       "last_seen": "2026-11-12",
       "signal_count": 1,
       "sector": "Financials",
-      "price": 28.99,
-      "change_pct": -0.309492
+      "price": 28.765,
+      "change_pct": -0.77613103
     },
     {
       "ticker": "ITIC",
@@ -1667,8 +1667,8 @@
       "last_seen": "2026-11-12",
       "signal_count": 1,
       "sector": "Financials",
-      "price": 222.29,
-      "change_pct": 1.31261
+      "price": 224.375,
+      "change_pct": 0.9379669
     },
     {
       "ticker": "WW",
@@ -1677,8 +1677,8 @@
       "last_seen": "2026-11-10",
       "signal_count": 2,
       "sector": "Healthcare",
-      "price": 8.78,
-      "change_pct": 11.2801
+      "price": 8.81,
+      "change_pct": 0.3416935
     },
     {
       "ticker": "ETRA",
@@ -1687,8 +1687,8 @@
       "last_seen": "2026-11-10",
       "signal_count": 26,
       "sector": "Healthcare",
-      "price": 10.29,
-      "change_pct": -5.9415000000000004
+      "price": 9.8,
+      "change_pct": -4.7619022
     },
     {
       "ticker": "CNXN",
@@ -1697,8 +1697,8 @@
       "last_seen": "2026-11-10",
       "signal_count": 1,
       "sector": "Technology",
-      "price": 82.92,
-      "change_pct": -1.59032
+      "price": 82.01,
+      "change_pct": -1.0974385999999998
     },
     {
       "ticker": "DTI",
@@ -1708,7 +1708,7 @@
       "signal_count": 1,
       "sector": "Energy",
       "price": 1.56,
-      "change_pct": 0.6451609500000001
+      "change_pct": 0.0
     },
     {
       "ticker": "ROK",
@@ -1717,8 +1717,8 @@
       "last_seen": "2026-11-09",
       "signal_count": 3,
       "sector": "Industrials",
-      "price": 398.02,
-      "change_pct": -0.0326522
+      "price": 395.395,
+      "change_pct": -0.6595146
     },
     {
       "ticker": "LUMN",
@@ -1727,8 +1727,8 @@
       "last_seen": "2026-11-09",
       "signal_count": 1,
       "sector": "Communication Services",
-      "price": 5.28,
-      "change_pct": -0.37735798
+      "price": 5.225,
+      "change_pct": -1.0416724
     },
     {
       "ticker": "GFS",
@@ -1737,8 +1737,8 @@
       "last_seen": "2026-11-09",
       "signal_count": 1,
       "sector": "Technology",
-      "price": 39.5,
-      "change_pct": -1.5453599
+      "price": 37.525,
+      "change_pct": -4.710512
     },
     {
       "ticker": "CMCO",
@@ -1747,8 +1747,8 @@
       "last_seen": "2026-11-09",
       "signal_count": 2,
       "sector": "Industrials",
-      "price": 19.11,
-      "change_pct": 1.64894
+      "price": 18.73,
+      "change_pct": -1.9884933
     },
     {
       "ticker": "UFCS",
@@ -1757,8 +1757,8 @@
       "last_seen": "2026-11-09",
       "signal_count": 1,
       "sector": "Financials",
-      "price": 47.59,
-      "change_pct": 0.6769609999999999
+      "price": 47.51,
+      "change_pct": -0.16810639000000002
     },
     {
       "ticker": "ADM",
@@ -1767,8 +1767,8 @@
       "last_seen": "2026-11-09",
       "signal_count": 1,
       "sector": "Consumer Staples",
-      "price": 61.19,
-      "change_pct": -0.52024
+      "price": 61.74,
+      "change_pct": 0.8988447
     },
     {
       "ticker": "SOPH",
@@ -1777,8 +1777,8 @@
       "last_seen": "2026-11-09",
       "signal_count": 2,
       "sector": "Healthcare",
-      "price": 6.91,
-      "change_pct": 0.29027502
+      "price": 6.885,
+      "change_pct": -0.36178899999999997
     },
     {
       "ticker": "LKFN",
@@ -1787,8 +1787,8 @@
       "last_seen": "2026-11-09",
       "signal_count": 1,
       "sector": "Financials",
-      "price": 51.56,
-      "change_pct": -0.635957
+      "price": 51.265,
+      "change_pct": -0.5723193
     },
     {
       "ticker": "OBIO",
@@ -1797,8 +1797,8 @@
       "last_seen": "2026-11-09",
       "signal_count": 2,
       "sector": "Healthcare",
-      "price": 8.795,
-      "change_pct": 0.28505800000000003
+      "price": 8.835,
+      "change_pct": 0.4548034
     },
     {
       "ticker": "KOD",
@@ -1807,8 +1807,8 @@
       "last_seen": "2026-11-06",
       "signal_count": 62,
       "sector": "Healthcare",
-      "price": 117.3,
-      "change_pct": -3.1219
+      "price": 116.075,
+      "change_pct": -1.0443360000000002
     },
     {
       "ticker": "MDGL",
@@ -1817,8 +1817,8 @@
       "last_seen": "2026-11-06",
       "signal_count": 5,
       "sector": "Healthcare",
-      "price": 459.97,
-      "change_pct": 1.24139
+      "price": 459.22,
+      "change_pct": -0.1630541
     },
     {
       "ticker": "KMI",
@@ -1827,8 +1827,8 @@
       "last_seen": "2026-11-06",
       "signal_count": 1,
       "sector": "Energy",
-      "price": 33.1,
-      "change_pct": 1.7522300000000002
+      "price": 33.65,
+      "change_pct": 1.6616407999999998
     },
     {
       "ticker": "CVS",
@@ -1837,8 +1837,8 @@
       "last_seen": "2026-11-06",
       "signal_count": 1,
       "sector": "Healthcare",
-      "price": 79.11,
-      "change_pct": 0.12656399
+      "price": 79.08,
+      "change_pct": -0.037920338
     },
     {
       "ticker": "TRNS",
@@ -1847,8 +1847,8 @@
       "last_seen": "2026-11-06",
       "signal_count": 1,
       "sector": "Industrials",
-      "price": 106.98,
-      "change_pct": -1.13667
+      "price": 106.05,
+      "change_pct": -0.8693216
     },
     {
       "ticker": "BKR",
@@ -1857,8 +1857,8 @@
       "last_seen": "2026-11-05",
       "signal_count": 1,
       "sector": "Energy",
-      "price": 48.08,
-      "change_pct": 1.8644100000000001
+      "price": 48.36,
+      "change_pct": 0.58236015
     },
     {
       "ticker": "CLX",
@@ -1867,8 +1867,8 @@
       "last_seen": "2026-11-05",
       "signal_count": 1,
       "sector": "Consumer Staples",
-      "price": 104.45,
-      "change_pct": -4.3235302
+      "price": 105.74,
+      "change_pct": 1.2350416
     },
     {
       "ticker": "SYY",
@@ -1877,8 +1877,8 @@
       "last_seen": "2026-11-05",
       "signal_count": 1,
       "sector": "Consumer Staples",
-      "price": 77.07,
-      "change_pct": -2.0213598
+      "price": 77.08,
+      "change_pct": 0.012977989
     },
     {
       "ticker": "INTC",
@@ -1887,8 +1887,8 @@
       "last_seen": "2026-11-04",
       "signal_count": 2,
       "sector": "Technology",
-      "price": 59.2,
-      "change_pct": 0.68027503
+      "price": 55.91,
+      "change_pct": -5.5569366
     },
     {
       "ticker": "JBLU",
@@ -1897,8 +1897,8 @@
       "last_seen": "2026-11-04",
       "signal_count": 3,
       "sector": "Industrials",
-      "price": 3.41,
-      "change_pct": 0.0
+      "price": 3.32,
+      "change_pct": -2.6393006
     },
     {
       "ticker": "ASPE",
@@ -1907,8 +1907,8 @@
       "last_seen": "2026-11-04",
       "signal_count": 2,
       "sector": "Healthcare",
-      "price": 15.82,
-      "change_pct": 0.253485
+      "price": 14.98,
+      "change_pct": -5.3097356
     },
     {
       "ticker": "LSCC",
@@ -1917,8 +1917,8 @@
       "last_seen": "2026-11-04",
       "signal_count": 3,
       "sector": "Technology",
-      "price": 190.08,
-      "change_pct": 2.6959902000000002
+      "price": 182.99,
+      "change_pct": -3.7300065
     },
     {
       "ticker": "STRZ",
@@ -1927,8 +1927,8 @@
       "last_seen": "2026-11-03",
       "signal_count": 2,
       "sector": "Communication Services",
-      "price": 23.65,
-      "change_pct": 1.93965
+      "price": 23.945,
+      "change_pct": 1.2473576
     },
     {
       "ticker": "BBTX",
@@ -1937,8 +1937,8 @@
       "last_seen": "2026-11-03",
       "signal_count": 5,
       "sector": "Healthcare",
-      "price": 14.93,
-      "change_pct": -10.8123995
+      "price": 15.55,
+      "change_pct": 4.152712
     },
     {
       "ticker": "MGM",
@@ -1947,8 +1947,8 @@
       "last_seen": "2026-11-03",
       "signal_count": 3,
       "sector": "Consumer Discretionary",
-      "price": 33.13,
-      "change_pct": -1.28129
+      "price": 33.04,
+      "change_pct": -0.27165754999999997
     },
     {
       "ticker": "LSTR",
@@ -1957,8 +1957,8 @@
       "last_seen": "2026-11-02",
       "signal_count": 1,
       "sector": "Industrials",
-      "price": 147.28,
-      "change_pct": 1.34874
+      "price": 146.93,
+      "change_pct": -0.23764671999999998
     },
     {
       "ticker": "ENPH",
@@ -1967,8 +1967,8 @@
       "last_seen": "2026-11-02",
       "signal_count": 1,
       "sector": "Technology",
-      "price": 21.87,
-      "change_pct": -0.364464
+      "price": 21.45,
+      "change_pct": -1.9204393
     },
     {
       "ticker": "OCFC",
@@ -1977,8 +1977,8 @@
       "last_seen": "2026-11-02",
       "signal_count": 1,
       "sector": "Financials",
-      "price": 15.79,
-      "change_pct": -0.8788469999999999
+      "price": 15.75,
+      "change_pct": -0.25332465
     },
     {
       "ticker": "RAPP",
@@ -1987,8 +1987,8 @@
       "last_seen": "2026-10-30",
       "signal_count": 6,
       "sector": "Healthcare",
-      "price": 22.94,
-      "change_pct": -0.9071229999999999
+      "price": 23.35,
+      "change_pct": 1.7872704
     },
     {
       "ticker": "TFC",
@@ -1997,8 +1997,8 @@
       "last_seen": "2026-10-29",
       "signal_count": 2,
       "sector": "Financials",
-      "price": 41.87,
-      "change_pct": -0.5463169999999999
+      "price": 41.88,
+      "change_pct": 0.023888549999999998
     },
     {
       "ticker": "HBAN",
@@ -2007,8 +2007,8 @@
       "last_seen": "2026-10-29",
       "signal_count": 2,
       "sector": "Financials",
-      "price": 13.34,
-      "change_pct": 0.8314480000000001
+      "price": 13.25,
+      "change_pct": -0.67466376
     },
     {
       "ticker": "SCQCU",
@@ -2027,8 +2027,8 @@
       "last_seen": "2026-10-29",
       "signal_count": 1,
       "sector": "Industrials",
-      "price": 96.11,
-      "change_pct": 1.6176800000000002
+      "price": 96.65,
+      "change_pct": 0.5618572
     },
     {
       "ticker": "RCT",
@@ -2037,8 +2037,8 @@
       "last_seen": "2026-10-28",
       "signal_count": 3,
       "sector": "Technology",
-      "price": 1.05,
-      "change_pct": 0.9615376
+      "price": 1.115,
+      "change_pct": 6.190482
     },
     {
       "ticker": "ACN",
@@ -2047,8 +2047,8 @@
       "last_seen": "2026-10-28",
       "signal_count": 3,
       "sector": "Technology",
-      "price": 218.71,
-      "change_pct": -1.5485
+      "price": 224.915,
+      "change_pct": 2.837084
     },
     {
       "ticker": "SRRK",
@@ -2057,8 +2057,8 @@
       "last_seen": "2026-10-27",
       "signal_count": 4,
       "sector": "Healthcare",
-      "price": 44.65,
-      "change_pct": -0.022387599
+      "price": 44.36,
+      "change_pct": -0.6494981200000001
     },
     {
       "ticker": "PLUR",
@@ -2067,8 +2067,8 @@
       "last_seen": "2026-10-27",
       "signal_count": 1,
       "sector": "Healthcare",
-      "price": 1.04,
-      "change_pct": -1.8867908
+      "price": 1.06,
+      "change_pct": 1.9230751000000001
     },
     {
       "ticker": "AIOK",
@@ -2077,8 +2077,8 @@
       "last_seen": "2026-10-27",
       "signal_count": 2,
       "sector": "Energy",
-      "price": 6.27,
-      "change_pct": -0.947866
+      "price": 6.13,
+      "change_pct": -2.2328528
     },
     {
       "ticker": "THRM",
@@ -2087,8 +2087,8 @@
       "last_seen": "2026-10-26",
       "signal_count": 2,
       "sector": "Consumer Discretionary",
-      "price": 28.16,
-      "change_pct": 4.10351
+      "price": 27.52,
+      "change_pct": -2.2727251
     },
     {
       "ticker": "RENT",
@@ -2097,8 +2097,8 @@
       "last_seen": "2026-10-23",
       "signal_count": 2,
       "sector": "Consumer Discretionary",
-      "price": 1.16,
-      "change_pct": 1.7543799999999998
+      "price": 1.28,
+      "change_pct": 10.344828
     },
     {
       "ticker": "IAM",
@@ -2107,8 +2107,8 @@
       "last_seen": "2026-10-19",
       "signal_count": 1,
       "sector": "Healthcare",
-      "price": 23.56,
-      "change_pct": -4.149719999999999
+      "price": 21.3736,
+      "change_pct": -9.280134
     },
     {
       "ticker": "CTY",
@@ -2117,8 +2117,8 @@
       "last_seen": "2026-10-19",
       "signal_count": 1,
       "sector": "Healthcare",
-      "price": 24.42,
-      "change_pct": -18.1087
+      "price": 25.0,
+      "change_pct": 2.375102
     },
     {
       "ticker": "CNXU",
@@ -2127,8 +2127,8 @@
       "last_seen": "2026-10-19",
       "signal_count": 1,
       "sector": "Healthcare",
-      "price": 1.21,
-      "change_pct": -6.923070000000001
+      "price": 1.155,
+      "change_pct": -4.545459999999999
     },
     {
       "ticker": "PEP",
@@ -2137,8 +2137,8 @@
       "last_seen": "2026-10-16",
       "signal_count": 4,
       "sector": "Consumer Staples",
-      "price": 136.83,
-      "change_pct": -1.8224799999999999
+      "price": 138.14,
+      "change_pct": 0.9573906
     },
     {
       "ticker": "FLSC",
@@ -2147,8 +2147,8 @@
       "last_seen": "2026-10-15",
       "signal_count": 1,
       "sector": "Financials",
-      "price": 10.35,
-      "change_pct": -1.1461306
+      "price": 10.645,
+      "change_pct": 2.8502421
     },
     {
       "ticker": "INBX",
@@ -2157,8 +2157,8 @@
       "last_seen": "2026-10-14",
       "signal_count": 17,
       "sector": "Healthcare",
-      "price": 76.87,
-      "change_pct": 4.41456
+      "price": 76.99,
+      "change_pct": 0.15610136
     },
     {
       "ticker": "TDIC",
@@ -2167,8 +2167,8 @@
       "last_seen": "2026-10-14",
       "signal_count": 1,
       "sector": "Communication Services",
-      "price": 1.42,
-      "change_pct": 0.709219
+      "price": 1.41,
+      "change_pct": -0.7042246999999999
     },
     {
       "ticker": "ONMD",
@@ -2177,8 +2177,8 @@
       "last_seen": "2026-10-13",
       "signal_count": 3,
       "sector": "Healthcare",
-      "price": 6.29,
-      "change_pct": 1.2882399
+      "price": 6.23,
+      "change_pct": -0.9538941000000001
     },
     {
       "ticker": "AVO",
@@ -2187,8 +2187,8 @@
       "last_seen": "2026-10-13",
       "signal_count": 2,
       "sector": "Consumer Staples",
-      "price": 11.21,
-      "change_pct": -3.7768200000000003
+      "price": 11.095,
+      "change_pct": -1.0258677
     },
     {
       "ticker": "CTNT",
@@ -2197,8 +2197,8 @@
       "last_seen": "2026-10-13",
       "signal_count": 1,
       "sector": "Industrials",
-      "price": 1.3,
-      "change_pct": 3.9999960000000003
+      "price": 1.43,
+      "change_pct": 9.160306
     },
     {
       "ticker": "RTSN",
@@ -2207,8 +2207,8 @@
       "last_seen": "2026-10-13",
       "signal_count": 2,
       "sector": "Healthcare",
-      "price": 9.85,
-      "change_pct": -7.77153
+      "price": 9.8,
+      "change_pct": -0.5076161
     },
     {
       "ticker": "FEAM",
@@ -2217,8 +2217,8 @@
       "last_seen": "2026-10-13",
       "signal_count": 1,
       "sector": "Materials",
-      "price": 3.69,
-      "change_pct": -5.1413897
+      "price": 4.185,
+      "change_pct": 13.414629999999999
     },
     {
       "ticker": "GGR",
@@ -2227,8 +2227,8 @@
       "last_seen": "2026-10-09",
       "signal_count": 2,
       "sector": "Consumer Discretionary",
-      "price": 1.59,
-      "change_pct": 0.63291104
+      "price": 1.63,
+      "change_pct": 2.5157208
     },
     {
       "ticker": "IMMR",
@@ -2237,8 +2237,8 @@
       "last_seen": "2026-10-08",
       "signal_count": 1,
       "sector": "Technology",
-      "price": 9.43,
-      "change_pct": 0.0
+      "price": 9.4345,
+      "change_pct": 0.047714054
     },
     {
       "ticker": "NXH",
@@ -2247,8 +2247,8 @@
       "last_seen": "2026-10-06",
       "signal_count": 1,
       "sector": "Consumer Discretionary",
-      "price": 1.18,
-      "change_pct": -7.086620000000001
+      "price": 1.145,
+      "change_pct": -2.9660990000000003
     },
     {
       "ticker": "HRL",
@@ -2257,8 +2257,8 @@
       "last_seen": "2026-10-06",
       "signal_count": 1,
       "sector": "Consumer Staples",
-      "price": 18.41,
-      "change_pct": 0.546152
+      "price": 18.57,
+      "change_pct": 0.8690921
     },
     {
       "ticker": "ACCV",
@@ -2267,8 +2267,8 @@
       "last_seen": "2026-10-05",
       "signal_count": 3,
       "sector": "Industrials",
-      "price": 14.23,
-      "change_pct": 0.636487
+      "price": 13.78,
+      "change_pct": -3.162332
     },
     {
       "ticker": "VCIG",
@@ -2277,8 +2277,8 @@
       "last_seen": "2026-10-05",
       "signal_count": 1,
       "sector": "Industrials",
-      "price": 1.65,
-      "change_pct": 4.7619
+      "price": 1.67,
+      "change_pct": 1.2121201
     },
     {
       "ticker": "NYAX",
@@ -2287,8 +2287,8 @@
       "last_seen": "2026-10-02",
       "signal_count": 9,
       "sector": "Technology",
-      "price": 49.5,
-      "change_pct": -2.7313799999999997
+      "price": 50.87,
+      "change_pct": 2.7676746
     },
     {
       "ticker": "FGBI",
@@ -2297,8 +2297,8 @@
       "last_seen": "2026-10-02",
       "signal_count": 1,
       "sector": "Financials",
-      "price": 8.79,
-      "change_pct": -0.7900638999999999
+      "price": 8.81,
+      "change_pct": 0.2275365
     },
     {
       "ticker": "SLBT",
@@ -2307,8 +2307,8 @@
       "last_seen": "2026-10-01",
       "signal_count": 1,
       "sector": "Healthcare",
-      "price": 0.2743,
-      "change_pct": -8.56667
+      "price": 0.249,
+      "change_pct": -9.1899775
     },
     {
       "ticker": "ORCL",
@@ -2317,8 +2317,8 @@
       "last_seen": "2026-10-01",
       "signal_count": 1,
       "sector": "Technology",
-      "price": 120.98,
-      "change_pct": 0.431682
+      "price": 118.7,
+      "change_pct": -1.8846143
     },
     {
       "ticker": "XENE",
@@ -2327,8 +2327,8 @@
       "last_seen": "2026-10-01",
       "signal_count": 2,
       "sector": "Healthcare",
-      "price": 51.53,
-      "change_pct": -1.16993
+      "price": 52.2,
+      "change_pct": 1.3002174
     },
     {
       "ticker": "FUND",
@@ -2337,8 +2337,8 @@
       "last_seen": "2026-10-01",
       "signal_count": 4,
       "sector": "Financials",
-      "price": 8.57,
-      "change_pct": 1.7814680999999999
+      "price": 8.5682,
+      "change_pct": -0.02099864
     },
     {
       "ticker": "TKLF",
@@ -2347,8 +2347,8 @@
       "last_seen": "2026-10-01",
       "signal_count": 1,
       "sector": "Consumer Discretionary",
-      "price": 1.91,
-      "change_pct": -13.181799999999999
+      "price": 1.9,
+      "change_pct": -0.5235597
     },
     {
       "ticker": "ADRX",
@@ -2357,8 +2357,8 @@
       "last_seen": "2026-09-30",
       "signal_count": 10,
       "sector": "Healthcare",
-      "price": 15.16,
-      "change_pct": -5.0125297
+      "price": 15.265,
+      "change_pct": 0.6926154
     },
     {
       "ticker": "HGBL",
@@ -2367,8 +2367,8 @@
       "last_seen": "2026-09-29",
       "signal_count": 1,
       "sector": "Financials",
-      "price": 1.01,
-      "change_pct": -0.9803910000000001
+      "price": 1.0195,
+      "change_pct": 0.9405967
     },
     {
       "ticker": "QTEX",
@@ -2377,8 +2377,8 @@
       "last_seen": "2026-09-29",
       "signal_count": 1,
       "sector": "Technology",
-      "price": 0.7887,
-      "change_pct": -2.92923
+      "price": 0.78445,
+      "change_pct": -0.5392362
     },
     {
       "ticker": "DMRA",
@@ -2387,8 +2387,8 @@
       "last_seen": "2026-09-28",
       "signal_count": 1,
       "sector": "Healthcare",
-      "price": 33.53,
-      "change_pct": 0.7814800000000001
+      "price": 33.52,
+      "change_pct": -0.029819033999999998
     },
     {
       "ticker": "ZUMZ",
@@ -2397,8 +2397,8 @@
       "last_seen": "2026-09-28",
       "signal_count": 1,
       "sector": "Consumer Discretionary",
-      "price": 11.25,
-      "change_pct": 1.7179001
+      "price": 10.96,
+      "change_pct": -2.5732030999999997
     },
     {
       "ticker": "NCT",
@@ -2407,8 +2407,8 @@
       "last_seen": "2026-09-25",
       "signal_count": 1,
       "sector": "Industrials",
-      "price": 7.705,
-      "change_pct": -4.285717399999999
+      "price": 7.69,
+      "change_pct": 0.0
     },
     {
       "ticker": "ANIX",
@@ -2417,8 +2417,8 @@
       "last_seen": "2026-09-25",
       "signal_count": 1,
       "sector": "Healthcare",
-      "price": 1.89,
-      "change_pct": -3.07693
+      "price": 1.96,
+      "change_pct": 3.7037063000000003
     },
     {
       "ticker": "UXIN",
@@ -2427,8 +2427,8 @@
       "last_seen": "2026-09-24",
       "signal_count": 1,
       "sector": "Consumer Discretionary",
-      "price": 0.8275,
-      "change_pct": 3.0253999
+      "price": 0.7863,
+      "change_pct": -4.9788494000000005
     },
     {
       "ticker": "AIAI",
@@ -2437,8 +2437,8 @@
       "last_seen": "2026-09-23",
       "signal_count": 1,
       "sector": "Industrials",
-      "price": 0.4703,
-      "change_pct": 7.32542
+      "price": 0.4533,
+      "change_pct": -3.614712
     },
     {
       "ticker": "BCBP",
@@ -2447,8 +2447,8 @@
       "last_seen": "2026-09-22",
       "signal_count": 1,
       "sector": "Financials",
-      "price": 8.01,
-      "change_pct": -0.37313101
+      "price": 8.0799,
+      "change_pct": 0.8726536
     },
     {
       "ticker": "SAIC",
@@ -2457,8 +2457,8 @@
       "last_seen": "2026-09-22",
       "signal_count": 1,
       "sector": "Technology",
-      "price": 150.29,
-      "change_pct": -1.4104
+      "price": 151.11,
+      "change_pct": 0.5456167
     },
     {
       "ticker": "VFF",
@@ -2467,8 +2467,8 @@
       "last_seen": "2026-09-22",
       "signal_count": 1,
       "sector": "Consumer Staples",
-      "price": 2.15,
-      "change_pct": -1.82648
+      "price": 2.2,
+      "change_pct": 2.3255792
     },
     {
       "ticker": "GRAB",
@@ -2477,8 +2477,8 @@
       "last_seen": "2026-09-21",
       "signal_count": 2,
       "sector": "Technology",
-      "price": 2.69,
-      "change_pct": -1.10294
+      "price": 2.695,
+      "change_pct": 0.18586899
     },
     {
       "ticker": "GSAT",
@@ -2487,8 +2487,8 @@
       "last_seen": "2026-09-21",
       "signal_count": 1,
       "sector": "Communication Services",
-      "price": 87.25,
-      "change_pct": -0.5131089999999999
+      "price": 87.5,
+      "change_pct": 0.28653294
     },
     {
       "ticker": "CRM",
@@ -2497,8 +2497,8 @@
       "last_seen": "2026-09-21",
       "signal_count": 1,
       "sector": "Technology",
-      "price": 155.35,
-      "change_pct": -1.4651800499999998
+      "price": 154.88,
+      "change_pct": -0.30255318
     },
     {
       "ticker": "ELOG",
@@ -2507,8 +2507,8 @@
       "last_seen": "2026-09-18",
       "signal_count": 1,
       "sector": "Industrials",
-      "price": 2.74,
-      "change_pct": -1.08303
+      "price": 2.7652,
+      "change_pct": 0.919704
     },
     {
       "ticker": "COO",
@@ -2517,8 +2517,8 @@
       "last_seen": "2026-09-17",
       "signal_count": 5,
       "sector": "Healthcare",
-      "price": 57.99,
-      "change_pct": -0.068924896
+      "price": 58.08,
+      "change_pct": 0.15519944
     },
     {
       "ticker": "SBLK",
@@ -2527,8 +2527,8 @@
       "last_seen": "2026-09-17",
       "signal_count": 6,
       "sector": "Industrials",
-      "price": 28.06,
-      "change_pct": 0.971567
+      "price": 28.0201,
+      "change_pct": -0.14219467
     },
     {
       "ticker": "XBP",
@@ -2537,8 +2537,8 @@
       "last_seen": "2026-09-17",
       "signal_count": 1,
       "sector": "Technology",
-      "price": 2.59,
-      "change_pct": -7.5
+      "price": 2.63,
+      "change_pct": 1.5444092
     },
     {
       "ticker": "LSAK",
@@ -2547,8 +2547,8 @@
       "last_seen": "2026-09-17",
       "signal_count": 1,
       "sector": "Technology",
-      "price": 3.7,
-      "change_pct": -4.63918
+      "price": 3.69,
+      "change_pct": -0.2666664
     },
     {
       "ticker": "TENX",
@@ -2557,8 +2557,8 @@
       "last_seen": "2026-09-17",
       "signal_count": 1,
       "sector": "Healthcare",
-      "price": 1.06,
-      "change_pct": -0.93459
+      "price": 1.05,
+      "change_pct": -0.9433954
     },
     {
       "ticker": "CELH",
@@ -2567,8 +2567,8 @@
       "last_seen": "2026-09-16",
       "signal_count": 4,
       "sector": "Consumer Staples",
-      "price": 34.06,
-      "change_pct": -4.86033
+      "price": 34.12,
+      "change_pct": 0.17615254
     },
     {
       "ticker": "FOX",
@@ -2577,8 +2577,8 @@
       "last_seen": "2026-09-16",
       "signal_count": 1,
       "sector": "Communication Services",
-      "price": 64.13,
-      "change_pct": 4.87326
+      "price": 65.37,
+      "change_pct": 1.9335812
     },
     {
       "ticker": "TLAC",
@@ -2587,8 +2587,8 @@
       "last_seen": "2026-09-16",
       "signal_count": 1,
       "sector": "Financials",
-      "price": 9.89,
-      "change_pct": 0.2026389
+      "price": 9.87,
+      "change_pct": 0.0
     },
     {
       "ticker": "HCAT",
@@ -2597,8 +2597,8 @@
       "last_seen": "2026-09-16",
       "signal_count": 1,
       "sector": "Healthcare",
-      "price": 1.25,
-      "change_pct": -2.34375
+      "price": 1.305,
+      "change_pct": 4.399996
     },
     {
       "ticker": "ARE",
@@ -2607,8 +2607,8 @@
       "last_seen": "2026-09-15",
       "signal_count": 2,
       "sector": "Real Estate",
-      "price": 39.38,
-      "change_pct": 2.49871
+      "price": 39.01,
+      "change_pct": -0.9395702
     },
     {
       "ticker": "GIII",
@@ -2617,8 +2617,8 @@
       "last_seen": "2026-09-15",
       "signal_count": 1,
       "sector": "Consumer Discretionary",
-      "price": 26.39,
-      "change_pct": -0.18911199
+      "price": 26.06,
+      "change_pct": -1.2504734
     },
     {
       "ticker": "FCEL",
@@ -2627,8 +2627,8 @@
       "last_seen": "2026-09-15",
       "signal_count": 1,
       "sector": "Industrials",
-      "price": 6.835,
-      "change_pct": -2.42684
+      "price": 6.46,
+      "change_pct": -5.4864667
     },
     {
       "ticker": "NAMS",
@@ -2637,8 +2637,8 @@
       "last_seen": "2026-09-15",
       "signal_count": 1,
       "sector": "Healthcare",
-      "price": 23.97,
-      "change_pct": 0.62972098
+      "price": 24.07,
+      "change_pct": 0.41718976999999996
     },
     {
       "ticker": "LMB",
@@ -2647,8 +2647,8 @@
       "last_seen": "2026-09-15",
       "signal_count": 2,
       "sector": "Industrials",
-      "price": 57.8,
-      "change_pct": -0.24162799999999998
+      "price": 57.615,
+      "change_pct": -0.32006500000000004
     },
     {
       "ticker": "CROX",
@@ -2657,8 +2657,8 @@
       "last_seen": "2026-09-14",
       "signal_count": 2,
       "sector": "Consumer Discretionary",
-      "price": 144.07,
-      "change_pct": -0.31826698999999997
+      "price": 143.3225,
+      "change_pct": -0.5188539
     },
     {
       "ticker": "PMTS",
@@ -2667,8 +2667,8 @@
       "last_seen": "2026-09-14",
       "signal_count": 2,
       "sector": "Financials",
-      "price": 27.87,
-      "change_pct": 0.432435
+      "price": 28.0,
+      "change_pct": 0.46644835
     },
     {
       "ticker": "HLMN",
@@ -2677,8 +2677,8 @@
       "last_seen": "2026-09-14",
       "signal_count": 1,
       "sector": "Industrials",
-      "price": 7.11,
-      "change_pct": -2.60274
+      "price": 7.075,
+      "change_pct": -0.49226900000000007
     },
     {
       "ticker": "DVN",
@@ -2687,8 +2687,8 @@
       "last_seen": "2026-09-14",
       "signal_count": 1,
       "sector": "Energy",
-      "price": 42.06,
-      "change_pct": 2.7608098
+      "price": 43.16,
+      "change_pct": 2.6153078
     },
     {
       "ticker": "TMDX",
@@ -2697,8 +2697,8 @@
       "last_seen": "2026-09-14",
       "signal_count": 1,
       "sector": "Healthcare",
-      "price": 95.535,
-      "change_pct": 1.08454
+      "price": 97.79,
+      "change_pct": 2.3603885
     },
     {
       "ticker": "DOMH",
@@ -2707,8 +2707,8 @@
       "last_seen": "2026-09-14",
       "signal_count": 4,
       "sector": "Financials",
-      "price": 0.8001,
-      "change_pct": -2.49817
+      "price": 0.7924,
+      "change_pct": -0.9623829
     },
     {
       "ticker": "RLMD",
@@ -2717,8 +2717,8 @@
       "last_seen": "2026-09-11",
       "signal_count": 4,
       "sector": "Healthcare",
-      "price": 3.48,
-      "change_pct": 6.422020000000001
+      "price": 3.44,
+      "change_pct": -1.1494242
     },
     {
       "ticker": "GLOO",
@@ -2727,8 +2727,8 @@
       "last_seen": "2026-09-11",
       "signal_count": 1,
       "sector": "Technology",
-      "price": 2.04,
-      "change_pct": -4.6729002
+      "price": 2.1,
+      "change_pct": 2.9411739
     },
     {
       "ticker": "MO",
@@ -2737,8 +2737,8 @@
       "last_seen": "2026-09-11",
       "signal_count": 1,
       "sector": "Consumer Staples",
-      "price": 75.8,
-      "change_pct": -0.7723479999999999
+      "price": 75.7461,
+      "change_pct": -0.071106723
     },
     {
       "ticker": "UBER",
@@ -2747,8 +2747,8 @@
       "last_seen": "2026-09-10",
       "signal_count": 3,
       "sector": "Technology",
-      "price": 60.42,
-      "change_pct": 0.986121
+      "price": 61.015,
+      "change_pct": 0.9847753000000001
     },
     {
       "ticker": "PRTS",
@@ -2758,7 +2758,7 @@
       "signal_count": 8,
       "sector": "Consumer Discretionary",
       "price": 6.61,
-      "change_pct": -2.36337
+      "change_pct": 0.0
     },
     {
       "ticker": "GRCE",
@@ -2768,7 +2768,7 @@
       "signal_count": 1,
       "sector": "Healthcare",
       "price": 2.11,
-      "change_pct": -3.21102
+      "change_pct": 0.0
     },
     {
       "ticker": "BWFG",
@@ -2777,8 +2777,8 @@
       "last_seen": "2026-09-09",
       "signal_count": 3,
       "sector": "Financials",
-      "price": 63.74,
-      "change_pct": 0.758779
+      "price": 63.04,
+      "change_pct": -1.0982126
     },
     {
       "ticker": "GWAV",
@@ -2787,8 +2787,8 @@
       "last_seen": "2026-09-09",
       "signal_count": 1,
       "sector": "Industrials",
-      "price": 1.4966,
-      "change_pct": -6.462499500000001
+      "price": 1.6499,
+      "change_pct": 10.243212399999999
     },
     {
       "ticker": "ALMS",
@@ -2797,8 +2797,8 @@
       "last_seen": "2026-09-09",
       "signal_count": 4,
       "sector": "Healthcare",
-      "price": 3.54,
-      "change_pct": -9.230770000000001
+      "price": 3.5299,
+      "change_pct": -0.28529952000000003
     },
     {
       "ticker": "KRMD",
@@ -2807,8 +2807,8 @@
       "last_seen": "2026-09-09",
       "signal_count": 1,
       "sector": "Healthcare",
-      "price": 3.6,
-      "change_pct": -1.09891
+      "price": 3.74,
+      "change_pct": 3.8997244
     },
     {
       "ticker": "PAMT",
@@ -2817,8 +2817,8 @@
       "last_seen": "2026-09-08",
       "signal_count": 1,
       "sector": "Industrials",
-      "price": 7.97,
-      "change_pct": 1.52866
+      "price": 7.92,
+      "change_pct": -0.62734904
     },
     {
       "ticker": "TSN",
@@ -2827,8 +2827,8 @@
       "last_seen": "2026-09-08",
       "signal_count": 1,
       "sector": "Consumer Staples",
-      "price": 62.22,
-      "change_pct": -0.41613
+      "price": 62.585,
+      "change_pct": 0.58662463
     },
     {
       "ticker": "MSCI",
@@ -2837,8 +2837,8 @@
       "last_seen": "2026-09-04",
       "signal_count": 1,
       "sector": "Financials",
-      "price": 637.0,
-      "change_pct": 0.190318
+      "price": 643.57,
+      "change_pct": 1.0313983
     },
     {
       "ticker": "ATRA",
@@ -2847,8 +2847,8 @@
       "last_seen": "2026-09-04",
       "signal_count": 1,
       "sector": "Healthcare",
-      "price": 8.56,
-      "change_pct": -7.65912
+      "price": 8.2665,
+      "change_pct": -3.428738
     },
     {
       "ticker": "AON",
@@ -2857,8 +2857,8 @@
       "last_seen": "2026-09-03",
       "signal_count": 6,
       "sector": "Financials",
-      "price": 319.74,
-      "change_pct": -0.0843785
+      "price": 323.42,
+      "change_pct": 1.1509424000000001
     },
     {
       "ticker": "HONA",
@@ -2867,8 +2867,8 @@
       "last_seen": "2026-09-03",
       "signal_count": 1,
       "sector": "Industrials",
-      "price": 171.525,
-      "change_pct": 0.0904469
+      "price": 170.13,
+      "change_pct": -0.8132861
     },
     {
       "ticker": "VST",
@@ -2877,8 +2877,8 @@
       "last_seen": "2026-09-02",
       "signal_count": 3,
       "sector": "Utilities",
-      "price": 148.9,
-      "change_pct": 6.4636
+      "price": 147.875,
+      "change_pct": -0.5342383
     },
     {
       "ticker": "NIVF",
@@ -2887,8 +2887,8 @@
       "last_seen": "2026-09-02",
       "signal_count": 4,
       "sector": "Healthcare",
-      "price": 0.0141,
-      "change_pct": -17.5439
+      "price": 0.0095,
+      "change_pct": -32.394367
     },
     {
       "ticker": "BAER",
@@ -2897,8 +2897,8 @@
       "last_seen": "2026-09-02",
       "signal_count": 2,
       "sector": "Industrials",
-      "price": 0.1865,
-      "change_pct": -9.3780406
+      "price": 0.1787,
+      "change_pct": -4.1755876999999995
     },
     {
       "ticker": "LINE",
@@ -2907,8 +2907,8 @@
       "last_seen": "2026-09-01",
       "signal_count": 2,
       "sector": "Real Estate",
-      "price": 29.83,
-      "change_pct": -1.35582
+      "price": 29.54,
+      "change_pct": -0.9718466
     },
     {
       "ticker": "AUGO",
@@ -2917,8 +2917,8 @@
       "last_seen": "2026-09-01",
       "signal_count": 5,
       "sector": "Materials",
-      "price": 67.18,
-      "change_pct": 1.03775
+      "price": 68.055,
+      "change_pct": 1.3024709
     },
     {
       "ticker": "WALD",
@@ -2937,8 +2937,8 @@
       "last_seen": "2026-09-01",
       "signal_count": 1,
       "sector": "Technology",
-      "price": 0.75,
-      "change_pct": -7.4074104
+      "price": 0.735,
+      "change_pct": -1.9999980000000002
     },
     {
       "ticker": "HWKN",
@@ -2947,8 +2947,8 @@
       "last_seen": "2026-08-31",
       "signal_count": 2,
       "sector": "Materials",
-      "price": 142.86,
-      "change_pct": -0.195612
+      "price": 141.26,
+      "change_pct": -1.1199819
     },
     {
       "ticker": "PETZ",
@@ -2958,7 +2958,7 @@
       "signal_count": 1,
       "sector": "Real Estate",
       "price": 1.08,
-      "change_pct": -0.9174303
+      "change_pct": 0.0
     },
     {
       "ticker": "BLNE",
@@ -2967,8 +2967,8 @@
       "last_seen": "2026-08-31",
       "signal_count": 1,
       "sector": "Financials",
-      "price": 0.262,
-      "change_pct": 10.083999500000001
+      "price": 0.2673,
+      "change_pct": 2.0229066
     },
     {
       "ticker": "CVBF",
@@ -2977,8 +2977,8 @@
       "last_seen": "2026-08-31",
       "signal_count": 1,
       "sector": "Financials",
-      "price": 19.54,
-      "change_pct": 0.5661380500000001
+      "price": 19.455,
+      "change_pct": -0.43501016
     },
     {
       "ticker": "GO",
@@ -2987,8 +2987,8 @@
       "last_seen": "2026-08-31",
       "signal_count": 1,
       "sector": "Consumer Staples",
-      "price": 11.15,
-      "change_pct": -2.4497
+      "price": 10.95,
+      "change_pct": -1.7937204000000002
     },
     {
       "ticker": "REFI",
@@ -2997,8 +2997,8 @@
       "last_seen": "2026-08-28",
       "signal_count": 3,
       "sector": "Real Estate",
-      "price": 8.92,
-      "change_pct": 1.71037
+      "price": 8.9599,
+      "change_pct": 0.44730749999999997
     },
     {
       "ticker": "IMTX",
@@ -3007,8 +3007,8 @@
       "last_seen": "2026-08-27",
       "signal_count": 1,
       "sector": "Healthcare",
-      "price": 6.69,
-      "change_pct": 5.520500200000001
+      "price": 6.66,
+      "change_pct": -0.4477643
     },
     {
       "ticker": "WELL",
@@ -3017,8 +3017,8 @@
       "last_seen": "2026-08-27",
       "signal_count": 4,
       "sector": "Real Estate",
-      "price": 255.56,
-      "change_pct": 0.8245540000000001
+      "price": 258.34,
+      "change_pct": 1.0878067
     },
     {
       "ticker": "RGNX",
@@ -3028,7 +3028,7 @@
       "signal_count": 2,
       "sector": "Healthcare",
       "price": 7.07,
-      "change_pct": 0.56898897
+      "change_pct": 0.0
     },
     {
       "ticker": "CINF",
@@ -3037,8 +3037,8 @@
       "last_seen": "2026-08-27",
       "signal_count": 1,
       "sector": "Financials",
-      "price": 177.13,
-      "change_pct": 0.317153
+      "price": 178.04,
+      "change_pct": 0.51374044
     },
     {
       "ticker": "RDVT",
@@ -3047,8 +3047,8 @@
       "last_seen": "2026-08-27",
       "signal_count": 1,
       "sector": "Technology",
-      "price": 72.62,
-      "change_pct": -0.8871220000000001
+      "price": 71.75,
+      "change_pct": -1.1986811
     },
     {
       "ticker": "IPGP",
@@ -3057,8 +3057,8 @@
       "last_seen": "2026-08-27",
       "signal_count": 1,
       "sector": "Technology",
-      "price": 68.2,
-      "change_pct": -1.15942005
+      "price": 66.69,
+      "change_pct": -2.2140682
     },
     {
       "ticker": "AMT",
@@ -3067,8 +3067,8 @@
       "last_seen": "2026-08-25",
       "signal_count": 1,
       "sector": "Real Estate",
-      "price": 199.07,
-      "change_pct": 0.40856097
+      "price": 200.65,
+      "change_pct": 0.7936838999999999
     },
     {
       "ticker": "GRML",
@@ -3077,8 +3077,8 @@
       "last_seen": "2026-08-25",
       "signal_count": 1,
       "sector": "Materials",
-      "price": 3.79,
-      "change_pct": -5.0125297
+      "price": 3.985,
+      "change_pct": 5.2101403
     },
     {
       "ticker": "EPSN",
@@ -3087,8 +3087,8 @@
       "last_seen": "2026-08-25",
       "signal_count": 1,
       "sector": "Energy",
-      "price": 5.11,
-      "change_pct": 0.392927
+      "price": 5.15,
+      "change_pct": 0.7827781
     },
     {
       "ticker": "ABCL",
@@ -3097,8 +3097,8 @@
       "last_seen": "2026-08-24",
       "signal_count": 4,
       "sector": "Healthcare",
-      "price": 11.45,
-      "change_pct": -2.17856
+      "price": 11.37,
+      "change_pct": -0.6986893
     },
     {
       "ticker": "CORZ",
@@ -3107,8 +3107,8 @@
       "last_seen": "2026-08-24",
       "signal_count": 2,
       "sector": "Technology",
-      "price": 11.32,
-      "change_pct": -5.351170000000001
+      "price": 11.0198,
+      "change_pct": -2.6519391999999997
     },
     {
       "ticker": "ODYS",
@@ -3117,8 +3117,8 @@
       "last_seen": "2026-08-24",
       "signal_count": 3,
       "sector": "Technology",
-      "price": 1.63,
-      "change_pct": 0.6110717499999999
+      "price": 1.62,
+      "change_pct": 0.0
     },
     {
       "ticker": "TMCI",
@@ -3127,8 +3127,8 @@
       "last_seen": "2026-08-24",
       "signal_count": 1,
       "sector": "Healthcare",
-      "price": 5.68,
-      "change_pct": 4.60405
+      "price": 5.805,
+      "change_pct": 2.2007043
     },
     {
       "ticker": "PODD",
@@ -3137,8 +3137,8 @@
       "last_seen": "2026-08-24",
       "signal_count": 1,
       "sector": "Healthcare",
-      "price": 142.37,
-      "change_pct": 3.3464
+      "price": 139.985,
+      "change_pct": -1.6752086999999998
     },
     {
       "ticker": "BFC",
@@ -3147,8 +3147,8 @@
       "last_seen": "2026-08-24",
       "signal_count": 1,
       "sector": "Financials",
-      "price": 116.67,
-      "change_pct": -0.681028
+      "price": 115.755,
+      "change_pct": -0.7842640999999999
     },
     {
       "ticker": "VERI",
@@ -3157,8 +3157,8 @@
       "last_seen": "2026-08-24",
       "signal_count": 1,
       "sector": "Technology",
-      "price": 0.2265,
-      "change_pct": -14.496
+      "price": 0.2583,
+      "change_pct": 14.039735
     },
     {
       "ticker": "KEEL",
@@ -3167,8 +3167,8 @@
       "last_seen": "2026-08-21",
       "signal_count": 3,
       "sector": "Technology",
-      "price": 1.415,
-      "change_pct": -6.9079
+      "price": 1.385,
+      "change_pct": -2.1201394
     },
     {
       "ticker": "DXST",
@@ -3177,8 +3177,8 @@
       "last_seen": "2026-08-21",
       "signal_count": 1,
       "sector": "Industrials",
-      "price": 0.651,
-      "change_pct": -36.1765
+      "price": 0.5984,
+      "change_pct": -8.0798805
     },
     {
       "ticker": "INV",
@@ -3198,7 +3198,7 @@
       "signal_count": 1,
       "sector": "Financials",
       "price": 2.7,
-      "change_pct": -1.8181798999999998
+      "change_pct": 0.0
     },
     {
       "ticker": "MOBI",
@@ -3207,8 +3207,8 @@
       "last_seen": "2026-08-20",
       "signal_count": 4,
       "sector": "Healthcare",
-      "price": 18.63,
-      "change_pct": -9.4312094
+      "price": 18.96,
+      "change_pct": 1.8042639999999999
     },
     {
       "ticker": "RAIN",
@@ -3217,8 +3217,8 @@
       "last_seen": "2026-08-20",
       "signal_count": 1,
       "sector": "Industrials",
-      "price": 0.5181,
-      "change_pct": 5.30488
+      "price": 0.5141,
+      "change_pct": -0.77205324
     },
     {
       "ticker": "FFIN",
@@ -3227,8 +3227,8 @@
       "last_seen": "2026-08-20",
       "signal_count": 1,
       "sector": "Financials",
-      "price": 25.11,
-      "change_pct": -0.47562000000000004
+      "price": 25.075,
+      "change_pct": -0.13938609
     },
     {
       "ticker": "CCHH",
@@ -3247,8 +3247,8 @@
       "last_seen": "2026-08-19",
       "signal_count": 1,
       "sector": "Industrials",
-      "price": 1.76,
-      "change_pct": -1.1235945
+      "price": 1.69,
+      "change_pct": -4.519769500000001
     },
     {
       "ticker": "MFP",
@@ -3257,8 +3257,8 @@
       "last_seen": "2026-08-19",
       "signal_count": 1,
       "sector": "Industrials",
-      "price": 50.91,
-      "change_pct": 2.35223
+      "price": 51.435,
+      "change_pct": 1.0312346
     },
     {
       "ticker": "GLPI",
@@ -3267,8 +3267,8 @@
       "last_seen": "2026-08-19",
       "signal_count": 1,
       "sector": "Real Estate",
-      "price": 37.22,
-      "change_pct": 0.134525
+      "price": 37.372,
+      "change_pct": 0.40838374
     },
     {
       "ticker": "LBGJ",
@@ -3277,8 +3277,8 @@
       "last_seen": "2026-08-19",
       "signal_count": 1,
       "sector": "Industrials",
-      "price": 2.97,
-      "change_pct": 0.5076179999999999
+      "price": 3.46,
+      "change_pct": 16.498314999999998
     },
     {
       "ticker": "LIEN",
@@ -3287,8 +3287,8 @@
       "last_seen": "2026-08-19",
       "signal_count": 2,
       "sector": "Financials",
-      "price": 8.41,
-      "change_pct": 1.44753
+      "price": 8.49,
+      "change_pct": 0.9512477
     },
     {
       "ticker": "DMLP",
@@ -3297,8 +3297,8 @@
       "last_seen": "2026-08-19",
       "signal_count": 1,
       "sector": "Energy",
-      "price": 25.54,
-      "change_pct": -0.35114398
+      "price": 25.935,
+      "change_pct": 1.5465878
     },
     {
       "ticker": "SGRY",
@@ -3307,8 +3307,8 @@
       "last_seen": "2026-08-19",
       "signal_count": 1,
       "sector": "Healthcare",
-      "price": 27.24,
-      "change_pct": 0.553708
+      "price": 27.105,
+      "change_pct": -0.49559553
     },
     {
       "ticker": "CDNL",
@@ -3317,8 +3317,8 @@
       "last_seen": "2026-08-18",
       "signal_count": 13,
       "sector": "Industrials",
-      "price": 5.99,
-      "change_pct": -5.669290200000001
+      "price": 5.92,
+      "change_pct": -1.1686092000000001
     },
     {
       "ticker": "ASND",
@@ -3327,8 +3327,8 @@
       "last_seen": "2026-08-18",
       "signal_count": 2,
       "sector": "Healthcare",
-      "price": 267.91,
-      "change_pct": -1.04894
+      "price": 266.22,
+      "change_pct": -0.6308098
     },
     {
       "ticker": "ENSC",
@@ -3337,8 +3337,8 @@
       "last_seen": "2026-08-18",
       "signal_count": 2,
       "sector": "Healthcare",
-      "price": 0.351,
-      "change_pct": -0.113824
+      "price": 0.3713,
+      "change_pct": 5.783476299999999
     },
     {
       "ticker": "ASST",
@@ -3347,8 +3347,8 @@
       "last_seen": "2026-08-18",
       "signal_count": 1,
       "sector": "Financials",
-      "price": 9.4,
-      "change_pct": 0.0
+      "price": 9.84,
+      "change_pct": 4.6808567000000005
     },
     {
       "ticker": "VRCA",
@@ -3357,8 +3357,8 @@
       "last_seen": "2026-08-18",
       "signal_count": 1,
       "sector": "Healthcare",
-      "price": 3.315,
-      "change_pct": 3.2710299999999997
+      "price": 3.2,
+      "change_pct": -3.46908
     },
     {
       "ticker": "APTV",
@@ -3367,8 +3367,8 @@
       "last_seen": "2026-08-17",
       "signal_count": 5,
       "sector": "Consumer Discretionary",
-      "price": 37.59,
-      "change_pct": 3.69655
+      "price": 37.3,
+      "change_pct": -0.7714842000000001
     },
     {
       "ticker": "BTDR",
@@ -3377,8 +3377,8 @@
       "last_seen": "2026-08-17",
       "signal_count": 2,
       "sector": "Technology",
-      "price": 3.12,
-      "change_pct": -9.0379104
+      "price": 2.905,
+      "change_pct": -6.891023000000001
     },
     {
       "ticker": "APLM",
@@ -3387,8 +3387,8 @@
       "last_seen": "2026-08-17",
       "signal_count": 5,
       "sector": "Healthcare",
-      "price": 17.5422,
-      "change_pct": 0.41328436
+      "price": 17.67,
+      "change_pct": 0.72852885
     },
     {
       "ticker": "MDXH",
@@ -3397,8 +3397,8 @@
       "last_seen": "2026-08-17",
       "signal_count": 1,
       "sector": "Healthcare",
-      "price": 1.71,
-      "change_pct": 10.3226006
+      "price": 1.9688,
+      "change_pct": 15.036888000000001
     },
     {
       "ticker": "MLAB",
@@ -3407,8 +3407,8 @@
       "last_seen": "2026-08-17",
       "signal_count": 2,
       "sector": "Technology",
-      "price": 154.45,
-      "change_pct": 1.40503
+      "price": 152.42,
+      "change_pct": -1.3143403999999999
     },
     {
       "ticker": "FOCL",
@@ -3417,8 +3417,8 @@
       "last_seen": "2026-08-17",
       "signal_count": 1,
       "sector": "Healthcare",
-      "price": 2.74,
-      "change_pct": 3.00752
+      "price": 2.79,
+      "change_pct": 1.8248158
     },
     {
       "ticker": "OTLK",
@@ -3427,8 +3427,8 @@
       "last_seen": "2026-08-14",
       "signal_count": 1,
       "sector": "Healthcare",
-      "price": 0.3813,
-      "change_pct": -8.120479399999999
+      "price": 0.3718,
+      "change_pct": -2.4656102
     },
     {
       "ticker": "EVGN",
@@ -3437,8 +3437,8 @@
       "last_seen": "2026-08-13",
       "signal_count": 2,
       "sector": "Healthcare",
-      "price": 0.251,
-      "change_pct": -8.959019999999999
+      "price": 0.2585,
+      "change_pct": 2.9880568
     },
     {
       "ticker": "ATTO",
@@ -3447,8 +3447,8 @@
       "last_seen": "2026-08-13",
       "signal_count": 2,
       "sector": "Healthcare",
-      "price": 17.85,
-      "change_pct": -1.10802995
+      "price": 17.435,
+      "change_pct": -2.324935
     },
     {
       "ticker": "CEG",
@@ -3457,8 +3457,8 @@
       "last_seen": "2026-08-13",
       "signal_count": 1,
       "sector": "Utilities",
-      "price": 280.73,
-      "change_pct": 2.5797501
+      "price": 280.97,
+      "change_pct": 0.085487915
     },
     {
       "ticker": "EMBC",
@@ -3467,8 +3467,8 @@
       "last_seen": "2026-08-13",
       "signal_count": 2,
       "sector": "Healthcare",
-      "price": 7.91,
-      "change_pct": 5.46666
+      "price": 7.975,
+      "change_pct": 0.8217454000000001
     },
     {
       "ticker": "MTCH",
@@ -3477,8 +3477,8 @@
       "last_seen": "2026-08-13",
       "signal_count": 1,
       "sector": "Communication Services",
-      "price": 43.97,
-      "change_pct": 3.62951
+      "price": 43.735,
+      "change_pct": -0.53476077
     },
     {
       "ticker": "PFE",
@@ -3487,8 +3487,8 @@
       "last_seen": "2026-08-12",
       "signal_count": 3,
       "sector": "Healthcare",
-      "price": 26.11,
-      "change_pct": 1.24079
+      "price": 26.295,
+      "change_pct": 0.7085387000000001
     },
     {
       "ticker": "BLSM",
@@ -3497,8 +3497,8 @@
       "last_seen": "2026-08-12",
       "signal_count": 3,
       "sector": "Healthcare",
-      "price": 12.8,
-      "change_pct": 9.4953
+      "price": 12.85,
+      "change_pct": 0.3906265
     },
     {
       "ticker": "GLIBK",
@@ -3507,8 +3507,8 @@
       "last_seen": "2026-08-12",
       "signal_count": 4,
       "sector": "Communication Services",
-      "price": 23.16,
-      "change_pct": 2.20653
+      "price": 22.81,
+      "change_pct": -1.511228
     },
     {
       "ticker": "AME",
@@ -3517,8 +3517,8 @@
       "last_seen": "2026-08-12",
       "signal_count": 1,
       "sector": "Industrials",
-      "price": 241.49,
-      "change_pct": 0.6208359999999999
+      "price": 237.55,
+      "change_pct": -1.6315386
     },
     {
       "ticker": "PTLO",
@@ -3527,8 +3527,8 @@
       "last_seen": "2026-08-12",
       "signal_count": 1,
       "sector": "Consumer Discretionary",
-      "price": 5.24,
-      "change_pct": -6.595370000000001
+      "price": 5.125,
+      "change_pct": -2.1946523
     },
     {
       "ticker": "ACDC",
@@ -3538,7 +3538,7 @@
       "signal_count": 2,
       "sector": "Energy",
       "price": 3.46,
-      "change_pct": -0.574712
+      "change_pct": 0.0
     },
     {
       "ticker": "ALTO",
@@ -3547,8 +3547,8 @@
       "last_seen": "2026-08-12",
       "signal_count": 1,
       "sector": "Materials",
-      "price": 2.85,
-      "change_pct": -4.6822799999999996
+      "price": 2.875,
+      "change_pct": 0.8771963
     },
     {
       "ticker": "BTMD",
@@ -3557,8 +3557,8 @@
       "last_seen": "2026-08-12",
       "signal_count": 1,
       "sector": "Healthcare",
-      "price": 0.771,
-      "change_pct": 0.8634251000000001
+      "price": 0.779,
+      "change_pct": 1.0376078
     },
     {
       "ticker": "Q",
@@ -3567,8 +3567,8 @@
       "last_seen": "2026-08-12",
       "signal_count": 1,
       "sector": "Technology",
-      "price": 114.5,
-      "change_pct": -1.02861
+      "price": 109.26,
+      "change_pct": -4.576417
     },
     {
       "ticker": "BRVE",
@@ -3577,8 +3577,8 @@
       "last_seen": "2026-08-11",
       "signal_count": 8,
       "sector": "Healthcare",
-      "price": 37.18,
-      "change_pct": 0.296738
+      "price": 37.5,
+      "change_pct": 0.8606769000000001
     },
     {
       "ticker": "FISV",
@@ -3587,8 +3587,8 @@
       "last_seen": "2026-08-11",
       "signal_count": 1,
       "sector": null,
-      "price": 48.72,
-      "change_pct": -0.510517
+      "price": 49.15,
+      "change_pct": 0.8827763000000001
     },
     {
       "ticker": "NVR",
@@ -3597,8 +3597,8 @@
       "last_seen": "2026-08-11",
       "signal_count": 1,
       "sector": "Consumer Discretionary",
-      "price": 4834.72,
-      "change_pct": -0.462818
+      "price": 4802.75,
+      "change_pct": -0.661263
     },
     {
       "ticker": "CAPS",
@@ -3607,8 +3607,8 @@
       "last_seen": "2026-08-11",
       "signal_count": 1,
       "sector": "Materials",
-      "price": 0.7958,
-      "change_pct": 2.02564
+      "price": 0.7805,
+      "change_pct": -1.9225907
     },
     {
       "ticker": "LTGO",
@@ -3617,8 +3617,8 @@
       "last_seen": "2026-08-10",
       "signal_count": 1,
       "sector": "Healthcare",
-      "price": 11.56,
-      "change_pct": -2.28233
+      "price": 11.59,
+      "change_pct": 0.25951326999999996
     },
     {
       "ticker": "VEON",
@@ -3627,8 +3627,8 @@
       "last_seen": "2026-08-10",
       "signal_count": 2,
       "sector": "Communication Services",
-      "price": 75.375,
-      "change_pct": -1.2963999
+      "price": 73.7601,
+      "change_pct": -2.1424858
     },
     {
       "ticker": "PRCT",
@@ -3637,8 +3637,8 @@
       "last_seen": "2026-08-10",
       "signal_count": 1,
       "sector": "Healthcare",
-      "price": 30.14,
-      "change_pct": 3.0427301
+      "price": 29.98,
+      "change_pct": -0.53085554
     },
     {
       "ticker": "AHCO",
@@ -3647,8 +3647,8 @@
       "last_seen": "2026-08-10",
       "signal_count": 3,
       "sector": "Healthcare",
-      "price": 7.61,
-      "change_pct": 0.7947009999999999
+      "price": 7.64,
+      "change_pct": 0.39421464
     },
     {
       "ticker": "MATW",
@@ -3657,8 +3657,8 @@
       "last_seen": "2026-08-10",
       "signal_count": 1,
       "sector": "Industrials",
-      "price": 19.22,
-      "change_pct": -0.67184
+      "price": 18.8,
+      "change_pct": -2.1852244
     },
     {
       "ticker": "MBLY",
@@ -3667,8 +3667,8 @@
       "last_seen": "2026-08-10",
       "signal_count": 1,
       "sector": "Consumer Discretionary",
-      "price": 4.9,
-      "change_pct": 2.0833299
+      "price": 4.765,
+      "change_pct": -2.7579207
     },
     {
       "ticker": "GBFH",
@@ -3677,8 +3677,8 @@
       "last_seen": "2026-08-07",
       "signal_count": 7,
       "sector": "Financials",
-      "price": 13.27,
-      "change_pct": -7.7831805
+      "price": 13.31,
+      "change_pct": 0.30143152
     },
     {
       "ticker": "TLSA",
@@ -3687,8 +3687,8 @@
       "last_seen": "2026-08-06",
       "signal_count": 2,
       "sector": "Healthcare",
-      "price": 0.766,
-      "change_pct": -6.20791
+      "price": 0.751,
+      "change_pct": -1.935482
     },
     {
       "ticker": "REBN",
@@ -3697,8 +3697,8 @@
       "last_seen": "2026-08-06",
       "signal_count": 1,
       "sector": "Consumer Discretionary",
-      "price": 0.7158,
-      "change_pct": 0.816903
+      "price": 0.6647,
+      "change_pct": -7.1388679999999995
     },
     {
       "ticker": "ETR",
@@ -3707,8 +3707,8 @@
       "last_seen": "2026-08-06",
       "signal_count": 1,
       "sector": "Utilities",
-      "price": 103.65,
-      "change_pct": 0.47498799999999997
+      "price": 103.725,
+      "change_pct": 0.07235596
     },
     {
       "ticker": "BSX",
@@ -3717,8 +3717,8 @@
       "last_seen": "2026-08-05",
       "signal_count": 1,
       "sector": "Healthcare",
-      "price": 45.54,
-      "change_pct": 1.17752
+      "price": 46.17,
+      "change_pct": 1.3833932
     },
     {
       "ticker": "XIIIU",
@@ -3737,8 +3737,8 @@
       "last_seen": "2026-08-05",
       "signal_count": 1,
       "sector": "Real Estate",
-      "price": 33.13,
-      "change_pct": 8.7656
+      "price": 32.7,
+      "change_pct": -1.2979182
     },
     {
       "ticker": "IR",
@@ -3747,8 +3747,8 @@
       "last_seen": "2026-08-05",
       "signal_count": 1,
       "sector": "Industrials",
-      "price": 85.04,
-      "change_pct": 1.8687101000000002
+      "price": 84.755,
+      "change_pct": -0.33514071
     },
     {
       "ticker": "TSCO",
@@ -3757,8 +3757,8 @@
       "last_seen": "2026-08-05",
       "signal_count": 1,
       "sector": "Consumer Discretionary",
-      "price": 34.66,
-      "change_pct": -2.2560598
+      "price": 34.49,
+      "change_pct": -0.49047368
     },
     {
       "ticker": "JBL",
@@ -3767,8 +3767,8 @@
       "last_seen": "2026-08-05",
       "signal_count": 1,
       "sector": "Technology",
-      "price": 311.46,
-      "change_pct": -0.47929497
+      "price": 301.35,
+      "change_pct": -3.245998
     }
   ]
 }

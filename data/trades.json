@@ -7172,5 +7172,27 @@
     "stop": "",
     "event": "SKIPPED - market cap $127,717,000 < $1B; avg volume 436,384 < 500K",
     "filing_url": "https://www.sec.gov/Archives/edgar/data/1424204/000162828026080377/0001628280-26-080377-index.htm"
+  },
+  {
+    "timestamp": "2026-12-22T08:14:29.221764+00:00",
+    "date": "2026-12-21",
+    "ticker": "CRH",
+    "insider": "Buckley Peter J.",
+    "entry": "$87.08",
+    "size": "22 sh ($1,916)",
+    "stop": "$74.02",
+    "event": "ENTRY",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/849395/000119312526505334/0001193125-26-505334-index.htm"
+  },
+  {
+    "timestamp": "2026-12-22T08:14:30.022087+00:00",
+    "date": "2026-12-21",
+    "ticker": "MCHP",
+    "insider": "Sanghi Steve",
+    "entry": "$64.97",
+    "size": "30 sh ($1,949)",
+    "stop": "$55.22",
+    "event": "ENTRY",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/827054/000118192826000044/0001181928-26-000044-index.htm"
   }
 ]

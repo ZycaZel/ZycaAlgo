@@ -1,0 +1,32 @@
+{
+  "date": "2026-12-21",
+  "qualifying_buys": [
+    {
+      "ticker": "CRH",
+      "company": "CRH PUBLIC LTD CO",
+      "cik": "0000849395",
+      "insider": "Buckley Peter J.",
+      "title": "See Remarks",
+      "shares": 62799.0,
+      "price": 85.01,
+      "total": 5338542.99,
+      "txn_date": "2026-12-17",
+      "date_filed": "2026-12-21",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/849395/000119312526505334/0001193125-26-505334-index.htm"
+    },
+    {
+      "ticker": "MCHP",
+      "company": "MICROCHIP TECHNOLOGY INC",
+      "cik": "0000827054",
+      "insider": "Sanghi Steve",
+      "title": "President, CEO and Chair of Bd, Director",
+      "shares": 30000.0,
+      "price": 63.8,
+      "total": 1914000.0,
+      "txn_date": "2026-12-18",
+      "date_filed": "2026-12-21",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/827054/000118192826000044/0001181928-26-000044-index.htm"
+    }
+  ],
+  "cluster_tickers": {}
+}

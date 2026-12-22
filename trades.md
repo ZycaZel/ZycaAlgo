@@ -654,3 +654,5 @@
 | 2026-12-18 | LX | Xiao Wenjie |  |  |  | SKIPPED - market cap unknown (no shares-outstanding data) | https://www.sec.gov/Archives/edgar/data/1708259/000119312526503318/0001193125-26-503318-index.htm |
 | 2026-12-18 | ELUT | RAKIN KEVIN |  |  |  | SKIPPED - market cap unknown (no shares-outstanding data); avg volume 101,969 < 500K | https://www.sec.gov/Archives/edgar/data/1184421/000110465926139192/0001104659-26-139192-index.htm |
 | 2026-12-18 | TLSI | Stansky Michael P |  |  |  | SKIPPED - market cap $127,717,000 < $1B; avg volume 436,384 < 500K | https://www.sec.gov/Archives/edgar/data/1424204/000162828026080377/0001628280-26-080377-index.htm |
+| 2026-12-21 | CRH | Buckley Peter J. | $87.08 | 22 sh ($1,916) | $74.02 | ENTRY | https://www.sec.gov/Archives/edgar/data/849395/000119312526505334/0001193125-26-505334-index.htm |
+| 2026-12-21 | MCHP | Sanghi Steve | $64.97 | 30 sh ($1,949) | $55.22 | ENTRY | https://www.sec.gov/Archives/edgar/data/827054/000118192826000044/0001181928-26-000044-index.htm |

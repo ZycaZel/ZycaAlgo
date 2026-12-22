@@ -76,8 +76,8 @@
     "entry_price": 17.365,
     "qty": 110,
     "mode": "trailing",
-    "stop_price": 18.11,
-    "high_water_mark": 20.1175,
+    "stop_price": 18.72,
+    "high_water_mark": 20.8,
     "insider": "Kennedy Joseph Jude",
     "filing_url": "https://www.sec.gov/Archives/edgar/data/1806159/000131472726000106/0001314727-26-000106-index.htm",
     "buy_order_id": "6ab99551-b2b5-409e-a528-eb1ea0abec35",
@@ -88,8 +88,8 @@
     "entry_price": 7.11,
     "qty": 270,
     "mode": "trailing",
-    "stop_price": 7.51,
-    "high_water_mark": 8.35,
+    "stop_price": 7.58,
+    "high_water_mark": 8.42,
     "insider": "Cardinale Gerald J.",
     "filing_url": "https://www.sec.gov/Archives/edgar/data/1447258/000089534526000491/0000895345-26-000491-index.htm",
     "buy_order_id": "fdd0cff8-2640-4ffa-8750-80024fe937c6",
@@ -261,6 +261,30 @@
     "insider": "Fouts John Louis",
     "filing_url": "https://www.sec.gov/Archives/edgar/data/1048268/000203945426000009/0002039454-26-000009-index.htm",
     "buy_order_id": "c7e4f6a1-6411-485b-acbf-85ccae6890b6",
+    "stop_order_id": "9f9171fe-b4c3-473d-abc9-72e8881fb387"
+  },
+  "CRH": {
+    "entry_date": "2026-12-21",
+    "entry_price": 87.08,
+    "qty": 22,
+    "mode": "initial_stop",
+    "stop_price": 74.02,
+    "high_water_mark": 87.08,
+    "insider": "Buckley Peter J.",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/849395/000119312526505334/0001193125-26-505334-index.htm",
+    "buy_order_id": "ba6e628a-9e6f-4306-96fc-d83440647c49",
+    "stop_order_id": null
+  },
+  "MCHP": {
+    "entry_date": "2026-12-21",
+    "entry_price": 64.97,
+    "qty": 30,
+    "mode": "initial_stop",
+    "stop_price": 55.22,
+    "high_water_mark": 64.97,
+    "insider": "Sanghi Steve",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/827054/000118192826000044/0001181928-26-000044-index.htm",
+    "buy_order_id": "8e5cf52f-86ea-4c4f-970b-558b5fb0e966",
     "stop_order_id": null
   }
 }

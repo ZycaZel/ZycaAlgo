@@ -286,5 +286,41 @@
     "filing_url": "https://www.sec.gov/Archives/edgar/data/827054/000118192826000044/0001181928-26-000044-index.htm",
     "buy_order_id": "8e5cf52f-86ea-4c4f-970b-558b5fb0e966",
     "stop_order_id": "7989cd4b-f710-4db9-bc6e-a43c9b2c3a55"
+  },
+  "KOD": {
+    "entry_date": "2026-12-22",
+    "entry_price": 110.8,
+    "qty": 17,
+    "mode": "initial_stop",
+    "stop_price": 94.18,
+    "high_water_mark": 110.8,
+    "insider": "BAKER BROS. ADVISORS LP",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1087939/000119312526506870/0001193125-26-506870-index.htm",
+    "buy_order_id": "59483b90-15a8-46d1-b860-3a5dde991179",
+    "stop_order_id": "274de1c8-140c-4b74-8e69-99218b8f7aa3"
+  },
+  "DMRA": {
+    "entry_date": "2026-12-22",
+    "entry_price": 33.12,
+    "qty": 58,
+    "mode": "initial_stop",
+    "stop_price": 28.15,
+    "high_water_mark": 33.12,
+    "insider": "Fairmount Funds Management LLC",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1663607/000110465926140122/0001104659-26-140122-index.htm",
+    "buy_order_id": "342cfd3e-6ac9-4c5e-8f76-6999a574c366",
+    "stop_order_id": "6eb260bf-905b-48d7-83f9-12de7c2cc523"
+  },
+  "GBDC": {
+    "entry_date": "2026-12-22",
+    "entry_price": 11.635,
+    "qty": 166,
+    "mode": "initial_stop",
+    "stop_price": 9.89,
+    "high_water_mark": 11.635,
+    "insider": "Rival Anita J.",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1476765/000147676526000098/0001476765-26-000098-index.htm",
+    "buy_order_id": "a7018149-d349-4151-aa50-3f4aa13d2dd4",
+    "stop_order_id": "886a0185-215c-4147-beae-5afef91db2c5"
   }
 }

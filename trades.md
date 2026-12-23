@@ -656,3 +656,8 @@
 | 2026-12-18 | TLSI | Stansky Michael P |  |  |  | SKIPPED - market cap $127,717,000 < $1B; avg volume 436,384 < 500K | https://www.sec.gov/Archives/edgar/data/1424204/000162828026080377/0001628280-26-080377-index.htm |
 | 2026-12-21 | CRH | Buckley Peter J. | $87.08 | 22 sh ($1,916) | $74.02 | ENTRY | https://www.sec.gov/Archives/edgar/data/849395/000119312526505334/0001193125-26-505334-index.htm |
 | 2026-12-21 | MCHP | Sanghi Steve | $64.97 | 30 sh ($1,949) | $55.22 | ENTRY | https://www.sec.gov/Archives/edgar/data/827054/000118192826000044/0001181928-26-000044-index.htm |
+| 2026-12-22 | KOD | BAKER BROS. ADVISORS LP | $110.80 | 17 sh ($1,884) | $94.18 | ENTRY | https://www.sec.gov/Archives/edgar/data/1087939/000119312526506870/0001193125-26-506870-index.htm |
+| 2026-12-22 | DMRA | Fairmount Funds Management LLC | $33.12 | 58 sh ($1,921) | $28.15 | ENTRY | https://www.sec.gov/Archives/edgar/data/1663607/000110465926140122/0001104659-26-140122-index.htm |
+| 2026-12-22 | GBDC | Rival Anita J. | $11.63 | 166 sh ($1,931) | $9.89 | ENTRY | https://www.sec.gov/Archives/edgar/data/1476765/000147676526000098/0001476765-26-000098-index.htm |
+| 2026-12-22 | AOUT | Gluchowski Gregory J. Jr. |  |  |  | SKIPPED - market cap $222,125,625 < $1B; avg volume 201,264 < 500K | https://www.sec.gov/Archives/edgar/data/1645593/000164559326000004/0001645593-26-000004-index.htm |
+| 2026-12-22 | LX | Xiao Wenjie |  |  |  | SKIPPED - market cap unknown (no shares-outstanding data) | https://www.sec.gov/Archives/edgar/data/1708259/000119312526506905/0001193125-26-506905-index.htm |

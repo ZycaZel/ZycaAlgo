@@ -7194,5 +7194,60 @@
     "stop": "$55.22",
     "event": "ENTRY",
     "filing_url": "https://www.sec.gov/Archives/edgar/data/827054/000118192826000044/0001181928-26-000044-index.htm"
+  },
+  {
+    "timestamp": "2026-12-23T15:26:47.773450+00:00",
+    "date": "2026-12-22",
+    "ticker": "KOD",
+    "insider": "BAKER BROS. ADVISORS LP",
+    "entry": "$110.80",
+    "size": "17 sh ($1,884)",
+    "stop": "$94.18",
+    "event": "ENTRY",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1087939/000119312526506870/0001193125-26-506870-index.htm"
+  },
+  {
+    "timestamp": "2026-12-23T15:26:49.162632+00:00",
+    "date": "2026-12-22",
+    "ticker": "DMRA",
+    "insider": "Fairmount Funds Management LLC",
+    "entry": "$33.12",
+    "size": "58 sh ($1,921)",
+    "stop": "$28.15",
+    "event": "ENTRY",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1663607/000110465926140122/0001104659-26-140122-index.htm"
+  },
+  {
+    "timestamp": "2026-12-23T15:26:49.964559+00:00",
+    "date": "2026-12-22",
+    "ticker": "GBDC",
+    "insider": "Rival Anita J.",
+    "entry": "$11.63",
+    "size": "166 sh ($1,931)",
+    "stop": "$9.89",
+    "event": "ENTRY",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1476765/000147676526000098/0001476765-26-000098-index.htm"
+  },
+  {
+    "timestamp": "2026-12-23T15:26:50.714722+00:00",
+    "date": "2026-12-22",
+    "ticker": "AOUT",
+    "insider": "Gluchowski Gregory J. Jr.",
+    "entry": "",
+    "size": "",
+    "stop": "",
+    "event": "SKIPPED - market cap $222,125,625 < $1B; avg volume 201,264 < 500K",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1645593/000164559326000004/0001645593-26-000004-index.htm"
+  },
+  {
+    "timestamp": "2026-12-23T15:26:51.276768+00:00",
+    "date": "2026-12-22",
+    "ticker": "LX",
+    "insider": "Xiao Wenjie",
+    "entry": "",
+    "size": "",
+    "stop": "",
+    "event": "SKIPPED - market cap unknown (no shares-outstanding data)",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1708259/000119312526506905/0001193125-26-506905-index.htm"
   }
 ]

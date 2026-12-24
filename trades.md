@@ -661,3 +661,9 @@
 | 2026-12-22 | GBDC | Rival Anita J. | $11.63 | 166 sh ($1,931) | $9.89 | ENTRY | https://www.sec.gov/Archives/edgar/data/1476765/000147676526000098/0001476765-26-000098-index.htm |
 | 2026-12-22 | AOUT | Gluchowski Gregory J. Jr. |  |  |  | SKIPPED - market cap $222,125,625 < $1B; avg volume 201,264 < 500K | https://www.sec.gov/Archives/edgar/data/1645593/000164559326000004/0001645593-26-000004-index.htm |
 | 2026-12-22 | LX | Xiao Wenjie |  |  |  | SKIPPED - market cap unknown (no shares-outstanding data) | https://www.sec.gov/Archives/edgar/data/1708259/000119312526506905/0001193125-26-506905-index.htm |
+| 2026-12-23 | PRLD | ORBIMED ADVISORS LLC |  |  |  | SKIPPED - market cap $359,517,290 < $1B; avg volume 467,803 < 500K | https://www.sec.gov/Archives/edgar/data/1055951/000094787126001130/0000947871-26-001130-index.htm |
+| 2026-12-23 | GLNG | Troim Tor Olav |  |  |  | SKIPPED - at 30-position cap (conviction 8/10) | https://www.sec.gov/Archives/edgar/data/1207179/000170963026000007/0001709630-26-000007-index.htm |
+| 2026-12-23 | GLSI | Hallock Kenneth |  |  |  | SKIPPED - market cap $232,356,033 < $1B; avg volume 311,885 < 500K | https://www.sec.gov/Archives/edgar/data/1799788/000149315226057972/0001493152-26-057972-index.htm |
+| 2026-12-23 | ESOA | REYNOLDS MARSHALL T |  |  |  | SKIPPED - market cap $172,492,578 < $1B; avg volume 130,109 < 500K | https://www.sec.gov/Archives/edgar/data/1057350/000110465926140490/0001104659-26-140490-index.htm |
+| 2026-12-23 | RCT | Senn Nikolaus Beat |  |  |  | SKIPPED - market cap $73,167,258 < $1B | https://www.sec.gov/Archives/edgar/data/2027360/000149315226058093/0001493152-26-058093-index.htm |
+| 2026-12-23 | FBLG | Lewis Jon Slade |  |  |  | SKIPPED - market cap $293,057 < $1B | https://www.sec.gov/Archives/edgar/data/1958777/000149315226058134/0001493152-26-058134-index.htm |

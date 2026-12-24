@@ -1,0 +1,145 @@
+{
+  "date": "2026-12-23",
+  "qualifying_buys": [
+    {
+      "ticker": "PRLD",
+      "company": "Prelude Therapeutics Inc",
+      "cik": "0001678660",
+      "insider": "ORBIMED ADVISORS LLC",
+      "title": "Director",
+      "shares": 1250000.0,
+      "price": 4.0,
+      "total": 5000000.0,
+      "txn_date": "2026-12-21",
+      "date_filed": "2026-12-23",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1055951/000094787126001130/0000947871-26-001130-index.htm"
+    },
+    {
+      "ticker": "PRLD",
+      "company": "Prelude Therapeutics Inc",
+      "cik": "0001678660",
+      "insider": "Bonita David P",
+      "title": "Director",
+      "shares": 1250000.0,
+      "price": 4.0,
+      "total": 5000000.0,
+      "txn_date": "2026-12-21",
+      "date_filed": "2026-12-23",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1572451/000094787126001131/0000947871-26-001131-index.htm"
+    },
+    {
+      "ticker": "GLNG",
+      "company": "GOLAR LNG LTD",
+      "cik": "0001207179",
+      "insider": "Troim Tor Olav",
+      "title": "Director",
+      "shares": 100000.0,
+      "price": 45.22,
+      "total": 4522000.0,
+      "txn_date": "2026-12-22",
+      "date_filed": "2026-12-23",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1207179/000170963026000007/0001709630-26-000007-index.htm"
+    },
+    {
+      "ticker": "PRLD",
+      "company": "Prelude Therapeutics Inc",
+      "cik": "0001678660",
+      "insider": "ORBIMED ADVISORS LLC",
+      "title": "Director",
+      "shares": 750000.0,
+      "price": 4.0,
+      "total": 3000000.0,
+      "txn_date": "2026-12-21",
+      "date_filed": "2026-12-23",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1055951/000094787126001130/0000947871-26-001130-index.htm"
+    },
+    {
+      "ticker": "PRLD",
+      "company": "Prelude Therapeutics Inc",
+      "cik": "0001678660",
+      "insider": "Bonita David P",
+      "title": "Director",
+      "shares": 750000.0,
+      "price": 4.0,
+      "total": 3000000.0,
+      "txn_date": "2026-12-21",
+      "date_filed": "2026-12-23",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1572451/000094787126001131/0000947871-26-001131-index.htm"
+    },
+    {
+      "ticker": "GLSI",
+      "company": "Greenwich LifeSciences, Inc.",
+      "cik": "0001799788",
+      "insider": "Hallock Kenneth",
+      "title": "CEO and CFO, Director",
+      "shares": 62305.0,
+      "price": 16.05,
+      "total": 999995.25,
+      "txn_date": "2026-12-21",
+      "date_filed": "2026-12-23",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1799788/000149315226057972/0001493152-26-057972-index.htm"
+    },
+    {
+      "ticker": "ESOA",
+      "company": "Energy Services of America CORP",
+      "cik": "0001357971",
+      "insider": "REYNOLDS MARSHALL T",
+      "title": "Director",
+      "shares": 100000.0,
+      "price": 8.65,
+      "total": 865000.0,
+      "txn_date": "2026-12-21",
+      "date_filed": "2026-12-23",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1057350/000110465926140490/0001104659-26-140490-index.htm"
+    },
+    {
+      "ticker": "GLNG",
+      "company": "GOLAR LNG LTD",
+      "cik": "0001207179",
+      "insider": "Staubo Karl Fredrik",
+      "title": "Chief Executive Officer",
+      "shares": 15000.0,
+      "price": 45.0,
+      "total": 675000.0,
+      "txn_date": "2026-12-22",
+      "date_filed": "2026-12-23",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1207179/000211734226000004/0002117342-26-000004-index.htm"
+    },
+    {
+      "ticker": "RCT",
+      "company": "RedCloud Holdings plc",
+      "cik": "0002027360",
+      "insider": "Senn Nikolaus Beat",
+      "title": "Director",
+      "shares": 113781.0,
+      "price": 3.5,
+      "total": 398233.5,
+      "txn_date": "2026-12-10",
+      "date_filed": "2026-12-23",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/2027360/000149315226058093/0001493152-26-058093-index.htm"
+    },
+    {
+      "ticker": "FBLG",
+      "company": "FibroBiologics, Inc.",
+      "cik": "0001958777",
+      "insider": "Lewis Jon Slade",
+      "title": "Director",
+      "shares": 2851711.0,
+      "price": 0.0553,
+      "total": 157699.6183,
+      "txn_date": "2026-12-17",
+      "date_filed": "2026-12-23",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1958777/000149315226058134/0001493152-26-058134-index.htm"
+    }
+  ],
+  "cluster_tickers": {
+    "PRLD": [
+      "Bonita David P",
+      "ORBIMED ADVISORS LLC"
+    ],
+    "GLNG": [
+      "Staubo Karl Fredrik",
+      "Troim Tor Olav"
+    ]
+  }
+}

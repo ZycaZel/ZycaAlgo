@@ -669,3 +669,9 @@
 | 2026-12-23 | ESOA | REYNOLDS MARSHALL T |  |  |  | SKIPPED - market cap $172,492,578 < $1B; avg volume 130,109 < 500K | https://www.sec.gov/Archives/edgar/data/1057350/000110465926140490/0001104659-26-140490-index.htm |
 | 2026-12-23 | RCT | Senn Nikolaus Beat |  |  |  | SKIPPED - market cap $73,167,258 < $1B | https://www.sec.gov/Archives/edgar/data/2027360/000149315226058093/0001493152-26-058093-index.htm |
 | 2026-12-23 | FBLG | Lewis Jon Slade |  |  |  | SKIPPED - market cap $293,057 < $1B | https://www.sec.gov/Archives/edgar/data/1958777/000149315226058134/0001493152-26-058134-index.htm |
+| 2026-12-23 | PRLD | ORBIMED ADVISORS LLC |  |  |  | SKIPPED - market cap $349,108,104 < $1B; avg volume 468,453 < 500K | https://www.sec.gov/Archives/edgar/data/1055951/000094787126001130/0000947871-26-001130-index.htm |
+| 2026-12-23 | GLNG | Troim Tor Olav |  |  |  | SKIPPED - at 30-position cap (conviction 8/10) | https://www.sec.gov/Archives/edgar/data/1207179/000170963026000007/0001709630-26-000007-index.htm |
+| 2026-12-23 | GLSI | Hallock Kenneth |  |  |  | SKIPPED - market cap $233,677,071 < $1B; avg volume 312,536 < 500K | https://www.sec.gov/Archives/edgar/data/1799788/000149315226057972/0001493152-26-057972-index.htm |
+| 2026-12-23 | ESOA | REYNOLDS MARSHALL T |  |  |  | SKIPPED - market cap $168,883,152 < $1B; avg volume 183,170 < 500K | https://www.sec.gov/Archives/edgar/data/1057350/000110465926140490/0001104659-26-140490-index.htm |
+| 2026-12-23 | RCT | Senn Nikolaus Beat |  |  |  | SKIPPED - market cap $75,902,483 < $1B | https://www.sec.gov/Archives/edgar/data/2027360/000149315226058093/0001493152-26-058093-index.htm |
+| 2026-12-23 | FBLG | Lewis Jon Slade |  |  |  | SKIPPED - market cap $287,663 < $1B | https://www.sec.gov/Archives/edgar/data/1958777/000149315226058134/0001493152-26-058134-index.htm |

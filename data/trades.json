@@ -7337,5 +7337,71 @@
     "stop": "",
     "event": "SKIPPED - market cap $293,057 < $1B",
     "filing_url": "https://www.sec.gov/Archives/edgar/data/1958777/000149315226058134/0001493152-26-058134-index.htm"
+  },
+  {
+    "timestamp": "2026-12-26T14:37:04.629038+00:00",
+    "date": "2026-12-23",
+    "ticker": "PRLD",
+    "insider": "ORBIMED ADVISORS LLC",
+    "entry": "",
+    "size": "",
+    "stop": "",
+    "event": "SKIPPED - market cap $349,108,104 < $1B; avg volume 468,453 < 500K",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1055951/000094787126001130/0000947871-26-001130-index.htm"
+  },
+  {
+    "timestamp": "2026-12-26T14:37:05.015130+00:00",
+    "date": "2026-12-23",
+    "ticker": "GLNG",
+    "insider": "Troim Tor Olav",
+    "entry": "",
+    "size": "",
+    "stop": "",
+    "event": "SKIPPED - at 30-position cap (conviction 8/10)",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1207179/000170963026000007/0001709630-26-000007-index.htm"
+  },
+  {
+    "timestamp": "2026-12-26T14:37:05.301445+00:00",
+    "date": "2026-12-23",
+    "ticker": "GLSI",
+    "insider": "Hallock Kenneth",
+    "entry": "",
+    "size": "",
+    "stop": "",
+    "event": "SKIPPED - market cap $233,677,071 < $1B; avg volume 312,536 < 500K",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1799788/000149315226057972/0001493152-26-057972-index.htm"
+  },
+  {
+    "timestamp": "2026-12-26T14:37:06.648838+00:00",
+    "date": "2026-12-23",
+    "ticker": "ESOA",
+    "insider": "REYNOLDS MARSHALL T",
+    "entry": "",
+    "size": "",
+    "stop": "",
+    "event": "SKIPPED - market cap $168,883,152 < $1B; avg volume 183,170 < 500K",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1057350/000110465926140490/0001104659-26-140490-index.htm"
+  },
+  {
+    "timestamp": "2026-12-26T14:37:06.929002+00:00",
+    "date": "2026-12-23",
+    "ticker": "RCT",
+    "insider": "Senn Nikolaus Beat",
+    "entry": "",
+    "size": "",
+    "stop": "",
+    "event": "SKIPPED - market cap $75,902,483 < $1B",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/2027360/000149315226058093/0001493152-26-058093-index.htm"
+  },
+  {
+    "timestamp": "2026-12-26T14:37:07.317670+00:00",
+    "date": "2026-12-23",
+    "ticker": "FBLG",
+    "insider": "Lewis Jon Slade",
+    "entry": "",
+    "size": "",
+    "stop": "",
+    "event": "SKIPPED - market cap $287,663 < $1B",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1958777/000149315226058134/0001493152-26-058134-index.htm"
   }
 ]

@@ -7108,6 +7108,28 @@
     "filing_url": "https://www.sec.gov/Archives/edgar/data/314489/000031448926000090/0000314489-26-000090-index.htm"
   },
   {
+    "timestamp": "2026-12-18T14:30:00+00:00",
+    "date": "2026-12-17",
+    "ticker": "LIF",
+    "insider": "Antonoff Lauren",
+    "entry": "$39.66",
+    "size": "49 sh ($1,943)",
+    "stop": "$33.71",
+    "event": "ENTRY",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1581760/000158176026000219/0001581760-26-000219-index.htm"
+  },
+  {
+    "timestamp": "2026-12-18T14:30:00+00:00",
+    "date": "2026-12-17",
+    "ticker": "TFSL",
+    "insider": "Weir Daniel F",
+    "entry": "$14.31",
+    "size": "136 sh ($1,946)",
+    "stop": "$12.16",
+    "event": "ENTRY",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1381668/000193666326000012/0001936663-26-000012-index.htm"
+  },
+  {
     "timestamp": "2026-12-19T13:47:51.580888+00:00",
     "date": "2026-12-18",
     "ticker": "IESC",

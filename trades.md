@@ -648,6 +648,8 @@
 | 2026-12-16 | INTR | Horacio Stel Santiago |  |  |  | SKIPPED - market cap $910,659,333 < $1B | https://www.sec.gov/Archives/edgar/data/1864163/000207097926000314/0002070979-26-000314-index.htm |
 | 2026-12-16 | LX | Xiao Wenjie |  |  |  | SKIPPED - market cap unknown (no shares-outstanding data) | https://www.sec.gov/Archives/edgar/data/1708259/000119312526499433/0001193125-26-499433-index.htm |
 | 2026-12-16 | BUSE | Jensen Karen M | $24.47 | 79 sh ($1,933) | $20.80 | ENTRY | https://www.sec.gov/Archives/edgar/data/314489/000031448926000090/0000314489-26-000090-index.htm |
+| 2026-12-17 | LIF | Antonoff Lauren | $39.66 | 49 sh ($1,943) | $33.71 | ENTRY | https://www.sec.gov/Archives/edgar/data/1581760/000158176026000219/0001581760-26-000219-index.htm |
+| 2026-12-17 | TFSL | Weir Daniel F | $14.31 | 136 sh ($1,946) | $12.16 | ENTRY | https://www.sec.gov/Archives/edgar/data/1381668/000193666326000012/0001936663-26-000012-index.htm |
 | 2026-12-18 | IESC | Fouts John Louis | $184.02 | 10 sh ($1,840) | $156.42 | ENTRY | https://www.sec.gov/Archives/edgar/data/1048268/000203945426000009/0002039454-26-000009-index.htm |
 | 2026-12-18 | LIS | Liebenberg Christo Johannes |  |  |  | SKIPPED - market cap unknown (no shares-outstanding data) | https://www.sec.gov/Archives/edgar/data/1973276/000149315226057295/0001493152-26-057295-index.htm |
 | 2026-12-18 | BBCI | LOO SEE YUEN |  |  |  | SKIPPED - market cap unknown (no shares-outstanding data); avg volume 169,905 < 500K | https://www.sec.gov/Archives/edgar/data/1986694/000149315226057312/0001493152-26-057312-index.htm |

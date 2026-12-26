@@ -503,6 +503,13 @@ def manage_exits():
     today = datetime.now(timezone.utc).date()
     changed = False
 
+    # Open at the broker but not in the state file: nothing below will trail or
+    # time-stop these, so name them in the log instead of skipping them silently.
+    untracked = sorted(set(positions) - set(state))
+    if untracked:
+        print(f"  [warn] {len(untracked)} open position(s) missing from the state "
+              f"file, so not managed: {', '.join(untracked)}")
+
     manage_errors = []
     for ticker, info in list(state.items()):
       # One ticker's broker error must not abort the pass and leave every
@@ -630,14 +637,19 @@ def weekly_summary():
         lines.append("| Ticker | Insider | Entry | Current | Return | Mode |")
         lines.append("|---|---|---:|---:|---:|---|")
         for ticker, p in positions.items():
+            # A position can be open at Alpaca but missing from the state file
+            # (a run that bought it and then failed before committing). Use the
+            # broker's own average entry price for it: this report crashing on
+            # such a row is what stopped two Fridays of data being saved.
             info = state.get(ticker, {})
-            entry = info.get("entry_price")
+            entry = info.get("entry_price") or float(p.get("avg_entry_price") or 0) or None
             current = float(p["current_price"])
-            ret = (current - entry) / entry if entry else None
-            ret_str = f"{ret:+.1%}" if ret is not None else "n/a"
+            entry_str = f"${entry:,.2f}" if entry else "n/a"
+            ret_str = f"{(current - entry) / entry:+.1%}" if entry else "n/a"
+            mode = info.get("mode", "n/a") if ticker in state else "untracked"
             lines.append(
                 f"| {ticker} | {info.get('insider', 'n/a')} | "
-                f"${entry:,.2f} | ${current:,.2f} | {ret_str} | {info.get('mode', 'n/a')} |"
+                f"{entry_str} | ${current:,.2f} | {ret_str} | {mode} |"
             )
 
     # Win rate / avg return / by-insider performance come from closed trades

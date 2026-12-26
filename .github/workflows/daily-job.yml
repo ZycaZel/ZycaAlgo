@@ -96,6 +96,7 @@ jobs:
         run: python insider_buys.py
 
       - name: Publish today's scan to data/latest.json
+        id: publish
         working-directory: scripts
         run: |
           latest=$(ls -t insider-buys-*.json | head -n 1)
@@ -197,6 +198,10 @@ jobs:
           fi
 
       - name: Commit updated data
+        # Runs even if a step after the scan failed. Orders are real by then:
+        # skipping the commit loses the record of what was bought, and the
+        # position is never managed again. The job still ends red either way.
+        if: ${{ !cancelled() && steps.publish.outcome == 'success' }}
         run: |
           git config user.name "zycaalgo-bot"
           git config user.email "actions@users.noreply.github.com"

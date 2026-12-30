@@ -677,3 +677,5 @@
 | 2026-12-23 | FBLG | Lewis Jon Slade |  |  |  | SKIPPED - market cap $287,663 < $1B | https://www.sec.gov/Archives/edgar/data/1958777/000149315226058134/0001493152-26-058134-index.htm |
 | 2026-12-28 | NA | Richards Paul |  |  |  | SKIPPED - market cap $22,363,688 < $1B; avg volume 22,991 < 500K | https://www.sec.gov/Archives/edgar/data/1755755/000143774926040764/0001437749-26-040764-index.htm |
 | 2026-12-28 | GEMI | Winklevoss Capital Fund, LLC |  |  |  | SKIPPED - market cap unknown (no shares-outstanding data) | https://www.sec.gov/Archives/edgar/data/2055592/000110465926141053/0001104659-26-141053-index.htm |
+| 2026-12-28 | NA | Richards Paul |  |  |  | SKIPPED - market cap $22,363,688 < $1B; avg volume 22,060 < 500K | https://www.sec.gov/Archives/edgar/data/1755755/000143774926040764/0001437749-26-040764-index.htm |
+| 2026-12-28 | GEMI | Winklevoss Capital Fund, LLC |  |  |  | SKIPPED - market cap unknown (no shares-outstanding data) | https://www.sec.gov/Archives/edgar/data/2055592/000110465926141053/0001104659-26-141053-index.htm |

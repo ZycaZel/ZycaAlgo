@@ -7425,5 +7425,27 @@
     "stop": "",
     "event": "SKIPPED - market cap unknown (no shares-outstanding data)",
     "filing_url": "https://www.sec.gov/Archives/edgar/data/2055592/000110465926141053/0001104659-26-141053-index.htm"
+  },
+  {
+    "timestamp": "2026-12-30T15:42:26.858288+00:00",
+    "date": "2026-12-28",
+    "ticker": "NA",
+    "insider": "Richards Paul",
+    "entry": "",
+    "size": "",
+    "stop": "",
+    "event": "SKIPPED - market cap $22,363,688 < $1B; avg volume 22,060 < 500K",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1755755/000143774926040764/0001437749-26-040764-index.htm"
+  },
+  {
+    "timestamp": "2026-12-30T15:42:27.099696+00:00",
+    "date": "2026-12-28",
+    "ticker": "GEMI",
+    "insider": "Winklevoss Capital Fund, LLC",
+    "entry": "",
+    "size": "",
+    "stop": "",
+    "event": "SKIPPED - market cap unknown (no shares-outstanding data)",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/2055592/000110465926141053/0001104659-26-141053-index.htm"
   }
 ]

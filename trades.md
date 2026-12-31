@@ -679,3 +679,6 @@
 | 2026-12-28 | GEMI | Winklevoss Capital Fund, LLC |  |  |  | SKIPPED - market cap unknown (no shares-outstanding data) | https://www.sec.gov/Archives/edgar/data/2055592/000110465926141053/0001104659-26-141053-index.htm |
 | 2026-12-28 | NA | Richards Paul |  |  |  | SKIPPED - market cap $22,363,688 < $1B; avg volume 22,060 < 500K | https://www.sec.gov/Archives/edgar/data/1755755/000143774926040764/0001437749-26-040764-index.htm |
 | 2026-12-28 | GEMI | Winklevoss Capital Fund, LLC |  |  |  | SKIPPED - market cap unknown (no shares-outstanding data) | https://www.sec.gov/Archives/edgar/data/2055592/000110465926141053/0001104659-26-141053-index.htm |
+| 2026-12-30 | KYMR | BAKER BROS. ADVISORS LP |  |  |  | SKIPPED - at 30-position cap (conviction 5/10) | https://www.sec.gov/Archives/edgar/data/1087939/000119312526515534/0001193125-26-515534-index.htm |
+| 2026-12-30 | FUND | GEORGE W WHITNEY |  |  |  | SKIPPED - market cap unknown (no shares-outstanding data); avg volume 40,017 < 500K | https://www.sec.gov/Archives/edgar/data/825202/000119312526515397/0001193125-26-515397-index.htm |
+| 2026-12-30 | STRL | ROSE B ANDREW |  |  |  | SKIPPED - at 30-position cap (conviction 3/10) | https://www.sec.gov/Archives/edgar/data/874238/000087423826000130/0000874238-26-000130-index.htm |

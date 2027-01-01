@@ -418,3 +418,40 @@ Equity: $97,132.94 | Open positions: 21
 | XENE | MORTIMER IAN | $38.52 | $42.29 | +9.8% | initial_stop |
 
 For closed-trade win rate and per-insider performance, see trades.md.
+# ZycaAlgo Weekly Summary - 2027-01-01
+
+Equity: $96,282.65 | Open positions: 29
+
+| Ticker | Insider | Entry | Current | Return | Mode |
+|---|---|---:|---:|---:|---|
+| ABSI | VAN HOUTEN FRANS | $7.96 | $7.80 | -2.1% | initial_stop |
+| ACN | Sweet Julie Spellman | $243.06 | $234.04 | -3.7% | initial_stop |
+| ADEA | MOLONEY DANIEL M | $15.94 | $17.41 | +9.2% | initial_stop |
+| AME | Stanage Nick L | $258.57 | $235.20 | -9.0% | initial_stop |
+| APA | Joung Chansoo | $38.88 | $42.64 | +9.7% | initial_stop |
+| ATEC | Pelizzon David R | $7.74 | $7.74 | +0.1% | initial_stop |
+| AVO | Gonzalez Luis A | $11.82 | $11.02 | -6.8% | initial_stop |
+| BUSE | Jensen Karen M | $24.47 | $24.56 | +0.4% | initial_stop |
+| CGON | Kuan Arthur | $81.22 | $72.58 | -10.6% | initial_stop |
+| CRH | Buckley Peter J. | $87.08 | $85.27 | -2.1% | initial_stop |
+| DMRA | Fairmount Funds Management LLC | $33.12 | $32.54 | -1.8% | initial_stop |
+| DOX | Gardner Adrian | $43.56 | $46.80 | +7.4% | initial_stop |
+| FIVN | Ramakrishna Sudhakar | $26.57 | $27.07 | +1.9% | initial_stop |
+| GBDC | Rival Anita J. | $11.63 | $11.60 | -0.3% | initial_stop |
+| GEV | ANGEL STEPHEN F | $706.17 | $796.68 | +12.8% | trailing |
+| HSIC | DANIEL WILLIAM K | $84.75 | $83.75 | -1.2% | initial_stop |
+| IESC | Fouts John Louis | $184.02 | $168.00 | -8.7% | initial_stop |
+| KDP | Newlands William A | $32.42 | $33.01 | +1.8% | initial_stop |
+| KOD | BAKER BROS. ADVISORS LP | $110.80 | $109.69 | -1.0% | initial_stop |
+| LIF | Antonoff Lauren | $39.66 | $38.90 | -1.9% | initial_stop |
+| MCHP | Sanghi Steve | $64.97 | $65.04 | +0.1% | initial_stop |
+| MGM | Meister Keith A. | $32.55 | $31.79 | -2.3% | initial_stop |
+| NTRS | SMITH DAVID BYRON JR | $153.93 | $153.14 | -0.5% | initial_stop |
+| PEP | POHLAD ROBERT C | $131.50 | $139.26 | +5.9% | initial_stop |
+| SKYD | Cardinale Gerald J. | $7.11 | $8.03 | +12.9% | trailing |
+| SONO | Kennedy Joseph Jude | $17.36 | $19.31 | +11.2% | trailing |
+| TFSL | Weir Daniel F | $14.31 | $13.63 | -4.8% | initial_stop |
+| TRLN | n/a | $20.65 | $23.14 | +12.1% | untracked |
+| TRMD | Smith Simon Mackenzie | $35.41 | $40.23 | +13.6% | initial_stop |
+
+For closed-trade win rate and per-insider performance, see trades.md.

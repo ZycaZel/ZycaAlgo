@@ -11,18 +11,6 @@
     "buy_order_id": "21b45afb-fa1b-413c-881e-28e94ece02a4",
     "stop_order_id": "2408edd4-8ce6-437b-a892-21202c4c964a"
   },
-  "XENE": {
-    "entry_date": "2026-10-01",
-    "entry_price": 38.52,
-    "qty": 50,
-    "mode": "trailing",
-    "stop_price": 49.16,
-    "high_water_mark": 54.62,
-    "insider": "MORTIMER IAN",
-    "filing_url": "https://www.sec.gov/Archives/edgar/data/1619961/000119312526409999/0001193125-26-409999-index.htm",
-    "buy_order_id": "40eb80eb-7450-4789-9122-b0e38f857e29",
-    "stop_order_id": "d4bc1586-0832-44ab-9629-88700b18bdca"
-  },
   "AVO": {
     "entry_date": "2026-10-13",
     "entry_price": 11.82,
@@ -346,5 +334,17 @@
     "filing_url": "https://www.sec.gov/Archives/edgar/data/1476765/000147676526000098/0001476765-26-000098-index.htm",
     "buy_order_id": "a7018149-d349-4151-aa50-3f4aa13d2dd4",
     "stop_order_id": "886a0185-215c-4147-beae-5afef91db2c5"
+  },
+  "NESR": {
+    "entry_date": "2026-12-31",
+    "entry_price": 21.19,
+    "qty": 90,
+    "mode": "initial_stop",
+    "stop_price": 18.01,
+    "high_water_mark": 21.19,
+    "insider": "Al-Nowais Yousif Mohammed Ali Nasser",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1698514/000094787126001151/0000947871-26-001151-index.htm",
+    "buy_order_id": "7349985a-501b-4fbb-960f-50da45beaeb4",
+    "stop_order_id": null
   }
 }

@@ -1,0 +1,84 @@
+{
+  "date": "2026-12-31",
+  "qualifying_buys": [
+    {
+      "ticker": "NESR",
+      "company": "National Energy Services Reunited Corp.",
+      "cik": "0001698514",
+      "insider": "Al-Nowais Yousif Mohammed Ali Nasser",
+      "title": "Director",
+      "shares": 238478.0,
+      "price": 21.4961,
+      "total": 5126346.935799999,
+      "txn_date": "2026-12-30",
+      "date_filed": "2026-12-31",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1698514/000094787126001151/0000947871-26-001151-index.htm"
+    },
+    {
+      "ticker": "NESR",
+      "company": "National Energy Services Reunited Corp.",
+      "cik": "0001698514",
+      "insider": "Al-Nowais Yousif Mohammed Ali Nasser",
+      "title": "Director",
+      "shares": 229975.0,
+      "price": 21.7414,
+      "total": 4999978.465,
+      "txn_date": "2026-12-29",
+      "date_filed": "2026-12-31",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1698514/000094787126001151/0000947871-26-001151-index.htm"
+    },
+    {
+      "ticker": "BBTX",
+      "company": "Bambusa Therapeutics, Inc.",
+      "cik": "0002044950",
+      "insider": "RA CAPITAL MANAGEMENT, L.P.",
+      "title": "Director",
+      "shares": 87103.0,
+      "price": 14.79,
+      "total": 1288253.3699999999,
+      "txn_date": "2026-12-30",
+      "date_filed": "2026-12-31",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1315082/000123191926001805/0001231919-26-001805-index.htm"
+    },
+    {
+      "ticker": "BBTX",
+      "company": "Bambusa Therapeutics, Inc.",
+      "cik": "0002044950",
+      "insider": "RA CAPITAL MANAGEMENT, L.P.",
+      "title": "Director",
+      "shares": 24646.0,
+      "price": 14.17,
+      "total": 349233.82,
+      "txn_date": "2026-12-31",
+      "date_filed": "2026-12-31",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1315082/000123191926001805/0001231919-26-001805-index.htm"
+    },
+    {
+      "ticker": "BBTX",
+      "company": "Bambusa Therapeutics, Inc.",
+      "cik": "0002044950",
+      "insider": "RA CAPITAL MANAGEMENT, L.P.",
+      "title": "Director",
+      "shares": 15000.0,
+      "price": 14.99,
+      "total": 224850.0,
+      "txn_date": "2026-12-31",
+      "date_filed": "2026-12-31",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1315082/000123191926001805/0001231919-26-001805-index.htm"
+    },
+    {
+      "ticker": "CRVO",
+      "company": "CervoMed Inc.",
+      "cik": "0001053691",
+      "insider": "Gregoire Sylvie",
+      "title": "Director",
+      "shares": 76319.0,
+      "price": 1.53,
+      "total": 116768.07,
+      "txn_date": "2026-11-18",
+      "date_filed": "2026-12-31",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1053691/000143774926040983/0001437749-26-040983-index.htm"
+    }
+  ],
+  "cluster_tickers": {}
+}

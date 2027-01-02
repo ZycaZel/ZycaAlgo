@@ -686,3 +686,5 @@
 | 2026-12-31 | NESR | Al-Nowais Yousif Mohammed Ali Nasser | $21.19 | 90 sh ($1,907) | $18.01 | ENTRY | https://www.sec.gov/Archives/edgar/data/1698514/000094787126001151/0000947871-26-001151-index.htm |
 | 2026-12-31 | BBTX | RA CAPITAL MANAGEMENT, L.P. |  |  |  | SKIPPED - market cap $718,290,672 < $1B; avg volume 310,503 < 500K | https://www.sec.gov/Archives/edgar/data/1315082/000123191926001805/0001231919-26-001805-index.htm |
 | 2026-12-31 | CRVO | Gregoire Sylvie |  |  |  | SKIPPED - market cap $24,054,379 < $1B; avg volume 362,362 < 500K | https://www.sec.gov/Archives/edgar/data/1053691/000143774926040983/0001437749-26-040983-index.htm |
+| 2026-12-31 | BBTX | RA CAPITAL MANAGEMENT, L.P. |  |  |  | SKIPPED - market cap $718,290,672 < $1B; avg volume 317,679 < 500K | https://www.sec.gov/Archives/edgar/data/1315082/000123191926001805/0001231919-26-001805-index.htm |
+| 2026-12-31 | CRVO | Gregoire Sylvie |  |  |  | SKIPPED - market cap $24,054,379 < $1B; avg volume 310,325 < 500K | https://www.sec.gov/Archives/edgar/data/1053691/000143774926040983/0001437749-26-040983-index.htm |

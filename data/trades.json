@@ -7524,5 +7524,27 @@
     "stop": "",
     "event": "SKIPPED - market cap $24,054,379 < $1B; avg volume 362,362 < 500K",
     "filing_url": "https://www.sec.gov/Archives/edgar/data/1053691/000143774926040983/0001437749-26-040983-index.htm"
+  },
+  {
+    "timestamp": "2027-01-02T14:58:45.438780+00:00",
+    "date": "2026-12-31",
+    "ticker": "BBTX",
+    "insider": "RA CAPITAL MANAGEMENT, L.P.",
+    "entry": "",
+    "size": "",
+    "stop": "",
+    "event": "SKIPPED - market cap $718,290,672 < $1B; avg volume 317,679 < 500K",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1315082/000123191926001805/0001231919-26-001805-index.htm"
+  },
+  {
+    "timestamp": "2027-01-02T14:58:45.738876+00:00",
+    "date": "2026-12-31",
+    "ticker": "CRVO",
+    "insider": "Gregoire Sylvie",
+    "entry": "",
+    "size": "",
+    "stop": "",
+    "event": "SKIPPED - market cap $24,054,379 < $1B; avg volume 310,325 < 500K",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1053691/000143774926040983/0001437749-26-040983-index.htm"
   }
 ]
